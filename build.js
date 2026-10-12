@@ -1,0 +1,121 @@
+import { existsSync } from "@std/fs";
+
+function getThresholdYear(country) {
+  if (country && country.startsWith("JP")) {
+    return 1968;
+  } else {
+    return 1925;
+  }
+}
+
+function filterCopyright(data) {
+  return data.filter((info) => {
+    const thresholdYear = getThresholdYear(info.country);
+    const thresholdCentury = Math.floor(thresholdYear / 100);
+    const born = parseInt(info.born);
+    if (data.maintainer) {
+      if (data.composer == data.maintainer) return true;
+      if (data.arranger == data.maintainer) return true;
+    }
+    if (born < 100) {
+      if (born > thresholdCentury) return false;
+    } else {
+      if (born > thresholdYear) return false;
+    }
+    const died = parseInt(info.died);
+    if (died < 100) {
+      if (died <= thresholdCentury) return true;
+    } else {
+      if (died <= thresholdYear) return true;
+    }
+    if (!born && !died) return true;
+    return false;
+  });
+}
+
+function minify(db) {
+  db.forEach((info) => {
+    for (const [k, v] of Object.entries(info)) {
+      if (!v || v == "") {
+        delete info[k];
+      }
+    }
+  });
+  return db;
+}
+
+function getDirName(filePath) {
+  const dir = filePath.split("/")[1];
+  if (filePath.endsWith("list.json")) {
+    return dir;
+  } else {
+    return dir.slice(0, -5);  // remove ".json"
+  }
+}
+
+function complementTable(info, data) {
+  const country = info.country;
+  const composer = info.composer;
+  const maintainer = info.maintainer;
+  const web = info.web;
+  const license = info.license;
+  data.forEach((datum) => {
+    if (!datum.country && country) datum.country = country;
+    if (!datum.composer && composer) datum.composer = composer;
+    if (!datum.maintainer && maintainer) datum.maintainer = maintainer;
+    if (!datum.web) datum.web = web;
+    if (!datum.license) datum.license = license;
+  });
+}
+
+function getCollections() {
+  const json = Deno.readTextFileSync("docs/collections.json");
+  const data = JSON.parse(json);
+  const collections = new Map();
+  data.forEach((datum) => {
+    collections.set(datum.id, datum);
+  });
+  return collections;
+}
+
+const collections = getCollections();
+const jsonFiles = [
+  // mutopia は旧 crawl の vendor/mutopia/list.json を廃し、.ly から直接作った
+  // vendor/mutopia.json を読む（生成: tools/extract_mutopia.ts）。
+  "vendor/mutopia.json",
+  "vendor/lilypond-songs.json",
+  "vendor/music-abc.json",
+  "vendor/tunebook-abc.json",
+  "vendor/ABC_TuneBooks.json",
+  "vendor/Lieder.json",
+  "vendor/StringQuartets.json",
+];
+jsonFiles.forEach((jsonFile) => {
+  console.log(jsonFile);
+  const dir = getDirName(jsonFile);
+  const json = Deno.readTextFileSync(jsonFile);
+  const originalData = JSON.parse(json);
+  const data = structuredClone(originalData);
+  complementTable(collections.get(dir), data);
+  const usefulData = filterCopyright(data);
+  const fileSet = new Set(usefulData.map((datum) => datum.file));
+  const filtered = originalData.filter((datum) => fileSet.has(datum.file));
+  minify(filtered);
+  // MID tree: entries pointing at an existing .mid. (OpenScore collections also
+  // carry .mxl-only entries — StringQuartets has no MIDI upstream — those
+  // belong to the MXL tree alone.)
+  const midFiltered = filtered.filter((info) =>
+    info.file.endsWith(".mid") && existsSync(`docs/mid/${info.file}`)
+  );
+  const midResult = JSON.stringify(midFiltered, null, "\t");
+  Deno.mkdirSync(`docs/mid/json/${dir}`, { recursive: true });
+  Deno.writeTextFileSync(`docs/mid/json/${dir}/list.json`, midResult);
+  // MXL tree: same entries, file -> .mxl (direct .mxl entries pass through),
+  // only where the .mxl exists
+  const mxlFiltered = filtered
+    .map((info) => ({ ...info, file: info.file.replace(/\.mid$/, ".mxl") }))
+    .filter((info) => existsSync(`docs/mxl/${info.file}`));
+  const mxlResult = JSON.stringify(mxlFiltered, null, "\t");
+  Deno.mkdirSync(`docs/mxl/json/${dir}`, { recursive: true });
+  Deno.writeTextFileSync(`docs/mxl/json/${dir}/list.json`, mxlResult);
+});

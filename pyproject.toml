@@ -1,0 +1,19 @@
+[project]
+name = "sheetmusic-db"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "marmooo", email = "marmooo@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ly-to-musicxml>=0.1.1",
+]
+
+[project.scripts]
+sheetmusic-db = "sheetmusic_db:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"

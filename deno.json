@@ -1,0 +1,12 @@
+{
+  "imports": {
+    "@std/fs": "jsr:@std/fs@^1.0.24",
+    "@std/path": "jsr:@std/path@^1.0.8",
+    "@std/streams": "jsr:@std/streams@^1.1.1",
+    "abcjs": "npm:abcjs@^6.6.4",
+    "adm-zip": "npm:adm-zip@^0.6.0",
+    "midi-file": "npm:midi-file@^1.2.4",
+    "node-html-parser": "npm:node-html-parser@^9.0.0",
+    "zx": "npm:zx@^8.8.5-lite"
+  }
+}

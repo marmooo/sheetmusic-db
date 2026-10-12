@@ -1,0 +1,48 @@
+#!/bin/sh
+set -eu
+
+# 1. OpenScore (Lieder / StringQuartets):
+#    a) generate missing .mid from .mscx/.mscz with MuseScore (mscore — required,
+#       see README.md; skipped with a warning when unavailable), then
+#    b) copy .mid/.mxl into docs/{mid,mxl}/<coll> preserving relative paths.
+#       .mxl archives get the spec-required leading `mimetype` entry added when
+#       missing (upstream MuseScore exports lack it).
+#    Note: StringQuartets ships no MIDI upstream — it depends on step a).
+deno run -A tools/generate_openscore_midi.ts
+deno run -A tools/copy_openscore.ts
+
+# 1c. Refresh the score-index json (regenerated from the current vendor state,
+#     so newly generated MIDI files are picked up as .mid entries).
+deno run -A vendor/extract_openscore.ts ./vendor/Lieder vendor/Lieder.json
+deno run -A vendor/extract_openscore.ts ./vendor/StringQuartets vendor/StringQuartets.json
+
+# 1d. Mutopia: .ly -> .mid with LilyPond (lilypond は PATH 上に必要。
+#     README.md 参照。無ければエラーで止まるので、無い環境では手でコメントアウト)。
+#     冪等（生成済みの .mid はスキップ）。失敗は mutopia-midi-failures.log に
+#     記録され build は止まらない。準備（前処理ツリー + convert-ly）は
+#     vendor/.mutopia-tmp/tree にキャッシュされ、--reprepare で作り直す。
+deno run -A tools/generate_mutopia_midi.ts --workers "${MUTOPIA_WORKERS:-4}"
+
+# 1e. Mutopia のスコア索引 json（.mid の有無を反映するため generate の後に呼ぶ）。
+deno run -A tools/extract_mutopia.ts
+
+# 2. MusicXML (.mxl) for ABC-sourced works only (idempotent; failures are
+#    logged to mxl-failures.log and do not abort the build).
+#    LilyPond-sourced collections (mutopia, lilypond-songs) are MIDI-only:
+#    ly-to-musicxml output fails the sheet-music quality bar — beams are
+#    dropped entirely and most works get overfilled measures / skipped voices
+#    (lilypond-songs included). See MXL-STATUS.md "最終決定 (2026-10-10)".
+#    To re-attempt after a higher-fidelity converter exists, add the collection
+#    ids back to --collections below (all code remains in place).
+python3 tools/build_mxl.py --collections music-abc,tunebook-abc,ABC_TuneBooks --workers "${MXL_WORKERS:-4}"
+
+# 3. JSON trees: docs/mid/json (MIDI entries) and docs/mxl/json (MusicXML
+#    entries, restricted to works whose .mxl was built or copied above).
+deno run -A build.js
+
+# 4. MIDI-derived annotations (time/difficulty/bpm/instruments), mirrored to
+#    the mxl tree.
+deno run -A annotation.js
+
+# 5. Localise composer names into en/ja for both trees.
+deno run -A localize.js

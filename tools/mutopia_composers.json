@@ -1,0 +1,1363 @@
+{
+	"AbtF": {
+		"composer": "Franz Wilhelm Abt",
+		"born": "1819",
+		"died": "1885"
+	},
+	"AdamA": {
+		"composer": "Adolphe-Charles Adam",
+		"born": "1803",
+		"died": "1856"
+	},
+	"AdamsS": {
+		"composer": "Stephen Adams",
+		"born": "1844",
+		"died": "1913"
+	},
+	"AlbenizIMF": {
+		"composer": "Isaac Albéniz",
+		"born": "1860",
+		"died": "1909"
+	},
+	"AlkanCV": {
+		"composer": "Charles-Valentin Alkan",
+		"born": "1813",
+		"died": "1888"
+	},
+	"AlyabyevA": {
+		"composer": "Alexander Alyabyev",
+		"born": "1787",
+		"died": "1851"
+	},
+	"AmendolaA": {
+		"composer": "Andrea Amendola"
+	},
+	"AndreJ": {
+		"composer": "Johann André",
+		"born": "1741",
+		"died": "1799"
+	},
+	"ArbeauT": {
+		"composer": "Thoinot Arbeau",
+		"born": "1520",
+		"died": "1595"
+	},
+	"ArchangelskyA": {
+		"composer": "Alexander Arkhangelsky",
+		"born": "1846",
+		"died": "1924"
+	},
+	"AriostiOA": {
+		"composer": "Attilio Ariosti",
+		"born": "1666",
+		"died": "1729"
+	},
+	"ArneT": {
+		"composer": "Thomas Arne",
+		"born": "1710",
+		"died": "1778"
+	},
+	"AscherJ": {
+		"composer": "Joseph Ascher",
+		"born": "1829",
+		"died": "1869"
+	},
+	"BachCPE": {
+		"composer": "Carl Philipp Emanuel Bach",
+		"born": "1714",
+		"died": "1788"
+	},
+	"BachJS": {
+		"composer": "Johann Sebastian Bach",
+		"born": "1685",
+		"died": "1750"
+	},
+	"BainJLM": {
+		"composer": "James Leith Macbeth Bain",
+		"born": "1860",
+		"died": "1925"
+	},
+	"BaltzarT": {
+		"composer": "Thomas Baltzar",
+		"born": "1630",
+		"died": "1663"
+	},
+	"BanchieriA": {
+		"composer": "Adriano Banchieri",
+		"born": "1568",
+		"died": "1634"
+	},
+	"BanisterJ": {
+		"composer": "John Banister",
+		"born": "1630",
+		"died": "1679"
+	},
+	"BanksJK": {
+		"composer": "J. K. Banks",
+		"born": "1987"
+	},
+	"BarbellaE": {
+		"composer": "Emmanuele Barbella",
+		"born": "1718",
+		"died": "1777"
+	},
+	"BeethovenLv": {
+		"composer": "Ludwig van Beethoven",
+		"born": "1770",
+		"died": "1827"
+	},
+	"BendaJA": {
+		"composer": "Georg Benda",
+		"born": "1722",
+		"died": "1795"
+	},
+	"BenoitP": {
+		"composer": "Peter Benoit",
+		"born": "1834",
+		"died": "1901"
+	},
+	"BishopHR": {
+		"composer": "Henry Bishop",
+		"born": "1786",
+		"died": "1855"
+	},
+	"BizetG": {
+		"composer": "Georges Bizet",
+		"born": "1838",
+		"died": "1875"
+	},
+	"BlissPP": {
+		"composer": "Philip Bliss",
+		"born": "1838",
+		"died": "1876"
+	},
+	"BlumenthalJ": {
+		"composer": "Jacques Blumenthal",
+		"born": "1829",
+		"died": "1908"
+	},
+	"BortnianskyD": {
+		"composer": "Dmitry Bortniansky",
+		"born": "1751",
+		"died": "1825"
+	},
+	"BradburyWB": {
+		"composer": "William Batchelder Bradbury",
+		"born": "1816",
+		"died": "1868"
+	},
+	"BrahmsJ": {
+		"composer": "Johannes Brahms",
+		"born": "1833",
+		"died": "1897"
+	},
+	"BreyC": {
+		"composer": "Carter Brey",
+		"born": "1954"
+	},
+	"BrownCJ": {
+		"composer": "C. J. Brown",
+		"born": "1947",
+		"died": "2016"
+	},
+	"BruchM": {
+		"composer": "Max Bruch",
+		"born": "1838",
+		"died": "1920"
+	},
+	"BurgmullerJFF": {
+		"composer": "Friedrich Burgmüller",
+		"born": "1806",
+		"died": "1874"
+	},
+	"BuxtehudeD": {
+		"composer": "Dieterich Buxtehude",
+		"born": "1637",
+		"died": "1707"
+	},
+	"CarcassiM": {
+		"composer": "Matteo Carcassi",
+		"born": "1792",
+		"died": "1853"
+	},
+	"CareyH": {
+		"composer": "Henry Carey",
+		"born": "1687",
+		"died": "1743"
+	},
+	"CarulliF": {
+		"composer": "Ferdinando Carulli",
+		"born": "1770",
+		"died": "1841"
+	},
+	"CaudiosoD": {
+		"composer": "Domenico Caudioso"
+	},
+	"CavalliniE": {
+		"composer": "Ernesto Cavallini",
+		"born": "1807",
+		"died": "1874"
+	},
+	"CecereC": {
+		"composer": "Carlo Cecere",
+		"born": "1706",
+		"died": "1761"
+	},
+	"CeresiniG": {
+		"composer": "Giovanni Ceresini",
+		"born": "1584",
+		"died": "1659"
+	},
+	"ChabrierEA": {
+		"composer": "Emmanuel Chabrier",
+		"born": "1841",
+		"died": "1894"
+	},
+	"CharpentierMA": {
+		"composer": "Marc-Antoine Charpentier",
+		"born": "1643",
+		"died": "1704"
+	},
+	"ChopinFF": {
+		"composer": "Frédéric Chopin",
+		"born": "1810",
+		"died": "1849"
+	},
+	"Claribel": {
+		"composer": "Charlotte Alington Barnard",
+		"born": "1830",
+		"died": "1869"
+	},
+	"ClarkFS": {
+		"composer": "Frederick Scotson Clark",
+		"born": "1840",
+		"died": "1883"
+	},
+	"ClementiM": {
+		"composer": "Muzio Clementi",
+		"born": "1752",
+		"died": "1832"
+	},
+	"CocchiG": {
+		"composer": "Gioacchino Cocchi",
+		"born": "1712",
+		"died": "1796"
+	},
+	"ComeauO": {
+		"composer": "Otis Comeau",
+		"born": "1924",
+		"died": "1971"
+	},
+	"CorelliA": {
+		"composer": "Arcangelo Corelli",
+		"born": "1653",
+		"died": "1713"
+	},
+	"CorneliusP": {
+		"composer": "Peter Cornelius",
+		"born": "1824",
+		"died": "1874"
+	},
+	"CosteN": {
+		"composer": "Napoléon Coste",
+		"born": "1805",
+		"died": "1883"
+	},
+	"CouperinF": {
+		"composer": "François Couperin",
+		"born": "1668",
+		"died": "1733"
+	},
+	"CroftW": {
+		"composer": "William Croft",
+		"born": "1678",
+		"died": "1727"
+	},
+	"CrottiA": {
+		"composer": "Arcangelo Crotti",
+		"died": "1606"
+	},
+	"CrugerJ": {
+		"composer": "Johann Crüger",
+		"born": "1598",
+		"died": "1662"
+	},
+	"DandrieuJ": {
+		"composer": "Jean-François Dandrieu",
+		"born": "1682",
+		"died": "1738"
+	},
+	"DebussyC": {
+		"composer": "Claude Debussy",
+		"born": "1862",
+		"died": "1918"
+	},
+	"DelmetP": {
+		"composer": "Paul Delmet",
+		"born": "1862",
+		"died": "1904"
+	},
+	"DiabelliA": {
+		"composer": "Anton Diabelli",
+		"born": "1781",
+		"died": "1858"
+	},
+	"DickinsonCJ": {
+		"composer": "Charles John Dickinson",
+		"born": "1822",
+		"died": "1883"
+	},
+	"DoaneWH": {
+		"composer": "William Howard Doane",
+		"born": "1832",
+		"died": "1915"
+	},
+	"DonizettiG": {
+		"composer": "Gaetano Donizetti",
+		"born": "1797",
+		"died": "1848"
+	},
+	"DoonanSC": {
+		"composer": "Stephen Charles Doonan",
+		"born": "1952"
+	},
+	"DowlandJ": {
+		"composer": "John Dowland",
+		"born": "1563",
+		"died": "1626"
+	},
+	"DukasP": {
+		"composer": "Paul Abraham Dukas",
+		"born": "1865",
+		"died": "1935"
+	},
+	"DussekJL": {
+		"composer": "Jan Ladislav Dussek",
+		"born": "1760",
+		"died": "1812"
+	},
+	"DuyseFv": {
+		"composer": "Florimond Van Duyse",
+		"born": "1843",
+		"died": "1910"
+	},
+	"DvorakA": {
+		"composer": "Antonín Dvořák",
+		"born": "1841",
+		"died": "1904"
+	},
+	"DykesJB": {
+		"composer": "John Bacchus Dykes",
+		"born": "1823",
+		"died": "1876"
+	},
+	"EcclesH": {
+		"composer": "Henry Eccles",
+		"born": "1670",
+		"died": "1742"
+	},
+	"EllorJ": {
+		"composer": "James Ellor",
+		"born": "1819",
+		"died": "1899"
+	},
+	"ElveyGJ": {
+		"composer": "George Job Elvey",
+		"born": "1816",
+		"died": "1893"
+	},
+	"EmmettDD": {
+		"composer": "Dan Emmett",
+		"born": "1815",
+		"died": "1904"
+	},
+	"FarinelM": {
+		"composer": "Michel Farinel",
+		"born": "1649",
+		"died": "1726"
+	},
+	"FaureG": {
+		"composer": "Gabriel Urbain Fauré",
+		"born": "1845",
+		"died": "1924"
+	},
+	"FischerJKF": {
+		"composer": "Johann Caspar Ferdinand Fischer",
+		"born": "1656",
+		"died": "1746"
+	},
+	"FosterSC": {
+		"composer": "Stephen Foster",
+		"born": "1826",
+		"died": "1864"
+	},
+	"FranckC": {
+		"composer": "César Franck",
+		"born": "1822",
+		"died": "1890"
+	},
+	"FranzR": {
+		"composer": "Robert Franz",
+		"born": "1815",
+		"died": "1892"
+	},
+	"FriedrichII": {
+		"composer": "Friedrich II",
+		"born": "1712",
+		"died": "1786"
+	},
+	"FrobergerJJ": {
+		"composer": "Friedrich II",
+		"born": "1712",
+		"died": "1786"
+	},
+	"FuchsR": {
+		"composer": "Robert Fuchs",
+		"born": "1847",
+		"died": "1927"
+	},
+	"GabelloneG": {
+		"composer": "Gaspare Gabellone",
+		"born": "1727",
+		"died": "1796"
+	},
+	"GalileiV": {
+		"composer": "Vincenzo Galilei",
+		"born": "1520",
+		"died": "1591"
+	},
+	"GastoldiG": {
+		"composer": "Giovanni Giacomo Gastoldi",
+		"born": "1554",
+		"died": "1609"
+	},
+	"GauntlettHJ": {
+		"composer": "Henry Gauntlett",
+		"born": "1805",
+		"died": "1876"
+	},
+	"GershwinG": {
+		"composer": "George Gershwin",
+		"born": "1898",
+		"died": "1937"
+	},
+	"GervasioGB": {
+		"composer": "Giovanni Battista Gervasio",
+		"born": "1725",
+		"died": "1785"
+	},
+	"GesualdoC": {
+		"composer": "Carlo Gesualdo",
+		"born": "1566",
+		"died": "1613"
+	},
+	"GiardiniFd": {
+		"composer": "Felice Giardini",
+		"born": "1716",
+		"died": "1796"
+	},
+	"GibbonsO": {
+		"composer": "Orlando Gibbons",
+		"born": "1583",
+		"died": "1625"
+	},
+	"GigoutE": {
+		"composer": "Eugène Gigout",
+		"born": "1844",
+		"died": "1925"
+	},
+	"GiordanoG": {
+		"composer": "Giuseppe Giordani",
+		"born": "1751",
+		"died": "1798"
+	},
+	"GiulianiM": {
+		"composer": "Mauro Giuliani",
+		"born": "1781",
+		"died": "1829"
+	},
+	"GiulianoG": {
+		"composer": "G. Giuliano",
+		"born": "18th",
+		"died": "18th"
+	},
+	"GlaserCG": {
+		"composer": "Carl Gotthelf Gläser",
+		"born": "1784",
+		"died": "1829"
+	},
+	"GlazunovA": {
+		"composer": "Alexander Glazunov",
+		"born": "1865",
+		"died": "1936"
+	},
+	"GloverCW": {
+		"composer": "Charles William Glover",
+		"born": "1797",
+		"died": "1868"
+	},
+	"GossJ": {
+		"composer": "John Goss",
+		"born": "1800",
+		"died": "1880"
+	},
+	"GossecFJ": {
+		"composer": "François-Joseph Gossec",
+		"born": "1734",
+		"died": "1829"
+	},
+	"GottschalkLM": {
+		"composer": "Louis Moreau Gottschalk",
+		"born": "1829",
+		"died": "1869"
+	},
+	"GounodC": {
+		"composer": "Charles Gounod",
+		"born": "1818",
+		"died": "1893"
+	},
+	"GrandiA": {
+		"composer": "Alessandro Grandi",
+		"born": "1590",
+		"died": "1630"
+	},
+	"GreatorexHW": {
+		"composer": "Henry Wellington Greatorex",
+		"born": "1816",
+		"died": "1858"
+	},
+	"GreiterM": {
+		"composer": "Matthias Greitter",
+		"born": "1495",
+		"died": "1550"
+	},
+	"GriegE": {
+		"composer": "Edvard Grieg",
+		"born": "1843",
+		"died": "1907"
+	},
+	"GrignyNd": {
+		"composer": "Nicolas de Grigny",
+		"born": "1672",
+		"died": "1703"
+	},
+	"GruberFX": {
+		"composer": "Franz Xaver Gruber",
+		"born": "1787",
+		"died": "1863"
+	},
+	"HandelGF": {
+		"composer": "George Frideric Handel",
+		"born": "1685",
+		"died": "1759"
+	},
+	"HasseJA": {
+		"composer": "Johann Adolph Hasse",
+		"born": "1699",
+		"died": "1783"
+	},
+	"HastingsT": {
+		"composer": "Thomas Hastings",
+		"born": "1784",
+		"died": "1872"
+	},
+	"HattonJ": {
+		"composer": "John Warrington Hatton",
+		"born": "1710",
+		"died": "1793"
+	},
+	"HaydnFJ": {
+		"composer": "Joseph Haydn",
+		"born": "1732",
+		"died": "1809"
+	},
+	"HaydnJM": {
+		"composer": "Michael Haydn",
+		"born": "1737",
+		"died": "1806"
+	},
+	"HildachE": {
+		"composer": "Eugen Hildach",
+		"born": "1849",
+		"died": "1924"
+	},
+	"HolstGT": {
+		"composer": "Gustav Holst",
+		"born": "1874",
+		"died": "1934"
+	},
+	"HoretzkyF": {
+		"composer": "Felix Horetzky",
+		"born": "1796",
+		"died": "1870"
+	},
+	"HorsleyCE": {
+		"composer": "Charles Edward Horsley",
+		"born": "1822",
+		"died": "1876"
+	},
+	"HughesJ": {
+		"composer": "John Hughes",
+		"born": "1873",
+		"died": "1932"
+	},
+	"HullahJ": {
+		"composer": "John Pyke Hullah",
+		"born": "1812",
+		"died": "1884"
+	},
+	"HumperdinckE": {
+		"composer": "Engelbert Humperdinck",
+		"born": "1854",
+		"died": "1921"
+	},
+	"IlievGK": {
+		"composer": "Grigor Iliev"
+	},
+	"InallsJ": {
+		"composer": "Jeremiah Ingalls",
+		"born": "1764",
+		"died": "1838?"
+	},
+	"Ippolitov-IvanovM": {
+		"composer": "Mikhail Ippolitov-Ivanov",
+		"born": "1859",
+		"died": "1935"
+	},
+	"JamesJ": {
+		"composer": "James James",
+		"born": "1832",
+		"died": "1902"
+	},
+	"JanequinC": {
+		"composer": "Clément Janequin",
+		"born": "1485",
+		"died": "1558"
+	},
+	"JapartJ": {
+		"composer": "Jean Japart",
+		"born": "1474",
+		"died": "1507"
+	},
+	"JarmanT": {
+		"composer": "Thomas Jarman",
+		"born": "1776",
+		"died": "1861"
+	},
+	"JeffreysJ": {
+		"composer": "John Jeffreys",
+		"born": "1718",
+		"died": "1798"
+	},
+	"JohnsonD": {
+		"composer": "Daniel Johnson"
+	},
+	"JoplinS": {
+		"composer": "Scott Joplin",
+		"born": "1868",
+		"died": "1917"
+	},
+	"JudeWH": {
+		"composer": "W. H. Jude",
+		"born": "1851",
+		"died": "1922"
+	},
+	"KiallmarkGF": {
+		"composer": "George Kiallmark",
+		"born": "1804",
+		"died": "1887"
+	},
+	"KnappPP": {
+		"composer": "Phoebe Knapp",
+		"born": "1839",
+		"died": "1908"
+	},
+	"KnjzeF": {
+		"composer": "František Max Kníže",
+		"born": "1784",
+		"died": "1840"
+	},
+	"KocherC": {
+		"composer": "Konrad Kocher",
+		"born": "1786",
+		"died": "1872"
+	},
+	"KoenigJB": {
+		"composer": "Johann Balthasar König",
+		"born": "1691",
+		"died": "1758"
+	},
+	"KoppraschG": {
+		"composer": "Georg Kopprasch",
+		"born": "1800",
+		"died": "1850"
+	},
+	"KopylovA": {
+		"composer": "Alexander Kopylov",
+		"born": "1854",
+		"died": "1911"
+	},
+	"Kruetzer": {
+		"composer": "Rodolphe Kreutzer",
+		"born": "1766",
+		"died": "1831"
+	},
+	"KuhlauF": {
+		"composer": "Friedrich Kuhlau",
+		"born": "1786",
+		"died": "1832"
+	},
+	"KuhnauJ": {
+		"composer": "Johann Kuhnau",
+		"born": "1660",
+		"died": "1722"
+	},
+	"KuhnelA": {
+		"composer": "August Kühnel",
+		"born": "1645",
+		"died": "1700"
+	},
+	"KumarR": {
+		"composer": "Ramana Kumar",
+		"born": "1988"
+	},
+	"LaloE": {
+		"composer": "Édouard Lalo",
+		"born": "1823",
+		"died": "1892"
+	},
+	"LassusOd": {
+		"composer": "Orlande de Lassus",
+		"born": "1532",
+		"died": "1594"
+	},
+	"LeoL": {
+		"composer": "Leonardo Leo",
+		"born": "1694",
+		"died": "1744"
+	},
+	"LisztF": {
+		"composer": "Franz Liszt",
+		"born": "1811",
+		"died": "1886"
+	},
+	"LowryR": {
+		"composer": "Robert Lowry",
+		"born": "1826",
+		"died": "1899"
+	},
+	"LullyJB": {
+		"composer": "Jean-Baptiste Lully",
+		"born": "1632",
+		"died": "1687"
+	},
+	"LutherM": {
+		"composer": "Martin Luther",
+		"born": "1483",
+		"died": "1546"
+	},
+	"MagnenatS": {
+		"composer": "Stephane Magnenat",
+		"born": "1980"
+	},
+	"MajorJ": {
+		"composer": "John Major"
+	},
+	"ManciniF": {
+		"composer": "Francesco Mancini",
+		"born": "1672",
+		"died": "1737"
+	},
+	"MannAH": {
+		"composer": "Arthur Henry Mann",
+		"born": "1850",
+		"died": "1929"
+	},
+	"MarcelloB": {
+		"composer": "Benedetto Marcello",
+		"born": "1686",
+		"died": "1739"
+	},
+	"MarenzioL": {
+		"composer": "Luca Marenzio",
+		"born": "1553?",
+		"died": "1599"
+	},
+	"MarshSB": {
+		"composer": "Simeon Butler Marsh",
+		"born": "1798",
+		"died": "1875"
+	},
+	"MasonL": {
+		"composer": "Lowell Mason",
+		"born": "1792",
+		"died": "1872"
+	},
+	"MatiegkaWT": {
+		"composer": "Wenzel Thomas Matiegka",
+		"born": "1773",
+		"died": "1830"
+	},
+	"MehulEN": {
+		"composer": "Étienne Méhul",
+		"born": "1763",
+		"died": "1817"
+	},
+	"Mendelssohn-BartholdyF": {
+		"composer": "Felix Mendelssohn",
+		"born": "1809",
+		"died": "1847"
+	},
+	"MercadanteS": {
+		"composer": "Saverio Mercadante",
+		"born": "1795",
+		"died": "1870"
+	},
+	"MertzJK": {
+		"composer": "Johann Kaspar Mertz",
+		"born": "1806",
+		"died": "1856"
+	},
+	"MessiterAH": {
+		"composer": "Arthur Henry Messiter",
+		"born": "1834",
+		"died": "1916"
+	},
+	"MethfesselA": {
+		"composer": "Albert Methfessel",
+		"born": "1785",
+		"died": "1869"
+	},
+	"MilanL": {
+		"composer": "Luis de Milán",
+		"born": "1500",
+		"died": "1561"
+	},
+	"MinkusLA": {
+		"composer": "Ludwig Minkus",
+		"born": "1826",
+		"died": "1917"
+	},
+	"MonkWH": {
+		"composer": "William Henry Monk",
+		"born": "1823",
+		"died": "1889"
+	},
+	"MonteverdiC": {
+		"composer": "Claudio Monteverdi",
+		"born": "1567",
+		"died": "1643"
+	},
+	"MooreT": {
+		"composer": "Thomas Moore",
+		"born": "1779",
+		"died": "1852"
+	},
+	"MorelandC": {
+		"composer": "Julius C. Moreland",
+		"born": "1844",
+		"died": "1918"
+	},
+	"MozartWA": {
+		"composer": "Wolfgang Amadeus Mozart",
+		"born": "1756",
+		"died": "1791"
+	},
+	"MuellerAE": {
+		"composer": "August Eberhard Müller",
+		"born": "1767",
+		"died": "1817"
+	},
+	"MuellerW": {
+		"composer": "Wenzel Müller",
+		"born": "1767",
+		"died": "1835"
+	},
+	"MuffatG": {
+		"composer": "Georg Muffat",
+		"born": "1653",
+		"died": "1704"
+	},
+	"MullenJW": {
+		"composer": "John W. Mullen",
+		"born": "20th",
+		"died": "20th"
+	},
+	"MurrayJR": {
+		"composer": "James Ramsey Murray",
+		"born": "1841",
+		"died": "1905"
+	},
+	"MussorgskyM": {
+		"composer": "Modest Mussorgsky",
+		"born": "1839",
+		"died": "1881"
+	},
+	"NaujalisJ": {
+		"composer": "Juozas Naujalis",
+		"born": "1869",
+		"died": "1934"
+	},
+	"NeithardtA": {
+		"composer": "August Neithardt",
+		"born": "1793",
+		"died": "1861"
+	},
+	"NeumarkG": {
+		"composer": "Georg Neumark",
+		"born": "1621",
+		"died": "1681"
+	},
+	"NicolaiP": {
+		"composer": "Philipp Nicolai",
+		"born": "1556",
+		"died": "1608"
+	},
+	"NielsenCA": {
+		"composer": "Carl Nielsen",
+		"born": "1865",
+		"died": "1931"
+	},
+	"PachelbelJ": {
+		"composer": "Johann Pachelbel",
+		"born": "1653",
+		"died": "1706"
+	},
+	"PaganiniN": {
+		"composer": "Niccolò Paganini",
+		"born": "1782",
+		"died": "1840"
+	},
+	"PapezikR": {
+		"composer": "Radan Papezik",
+		"born": "1974"
+	},
+	"PeaceAL": {
+		"composer": "Albert Lister Peace",
+		"born": "1844",
+		"died": "1912"
+	},
+	"PeaseAH": {
+		"composer": "Alfred Pease",
+		"born": "1838",
+		"died": "1882"
+	},
+	"PejacsevichD": {
+		"composer": "Dora Pejačević",
+		"born": "1885",
+		"died": "1923"
+	},
+	"PergolesiGB": {
+		"composer": "Giovanni Battista Pergolesi",
+		"born": "1710",
+		"died": "1736"
+	},
+	"PezeliusJ": {
+		"composer": "Johann Christoph Pezel",
+		"born": "1639",
+		"died": "1694"
+	},
+	"PleyelIJ": {
+		"composer": "Ignaz Pleyel",
+		"born": "1757",
+		"died": "1831"
+	},
+	"PorporaN": {
+		"composer": "Nicola Porpora",
+		"born": "1686",
+		"died": "1768"
+	},
+	"Powlwheel": {
+		"composer": "Mr. Powlwheel",
+		"born": "17th",
+		"died": "17th"
+	},
+	"PresJd": {
+		"composer": "Josquin des Prez",
+		"born": "1450?",
+		"died": "1521"
+	},
+	"PriuliG": {
+		"composer": "Giovanni Priuli",
+		"born": "1575",
+		"died": "1626"
+	},
+	"PurcellH": {
+		"composer": "Henry Purcell",
+		"born": "1659",
+		"died": "1695"
+	},
+	"QuantzJJ": {
+		"composer": "Henry Purcell",
+		"born": "1659",
+		"died": "1695"
+	},
+	"RameauJP": {
+		"composer": "Jean-Philippe Rameau",
+		"born": "1683",
+		"died": "1764"
+	},
+	"Reddings": {
+		"composer": "Mr. Reddings"
+	},
+	"RednerLH": {
+		"composer": "Lewis Redner",
+		"born": "1831",
+		"died": "1908"
+	},
+	"RegerM": {
+		"composer": "Max Reger",
+		"born": "1873",
+		"died": "1916"
+	},
+	"RiesF": {
+		"composer": "Ferdinand Ries",
+		"born": "1784",
+		"died": "1838"
+	},
+	"Rimsky-KorsakovN": {
+		"composer": "Nikolai Rimsky-Korsakov",
+		"born": "1844",
+		"died": "1908"
+	},
+	"RitterC": {
+		"composer": "Christian Ritter",
+		"born": "1645?",
+		"died": "1725?"
+	},
+	"RoberdayF": {
+		"composer": "François Roberday",
+		"born": "1624",
+		"died": "1680"
+	},
+	"RootGF": {
+		"composer": "George Frederick Root",
+		"born": "1820",
+		"died": "1895"
+	},
+	"RossiniG": {
+		"composer": "Gioachino Rossini",
+		"born": "1792",
+		"died": "1868"
+	},
+	"RoyerJNP": {
+		"composer": "Joseph-Nicolas-Pancrace Royer",
+		"born": "1703",
+		"died": "1755"
+	},
+	"RudorffE": {
+		"composer": "Ernst Rudorff",
+		"born": "1840",
+		"died": "1916"
+	},
+	"Saint-SaensC": {
+		"composer": "Camille Saint-Saëns",
+		"born": "1835",
+		"died": "1921"
+	},
+	"SancesGF": {
+		"composer": "Giovanni Felice Sances",
+		"born": "1624?",
+		"died": "1679"
+	},
+	"SanzG": {
+		"composer": "Gaspar Sanz",
+		"born": "1640",
+		"died": "1710"
+	},
+	"SardainL": {
+		"composer": "Ludovic Sardain",
+		"born": "1979"
+	},
+	"SatieE": {
+		"composer": "Erik Satie",
+		"born": "1866",
+		"died": "1925"
+	},
+	"ScarlattiD": {
+		"composer": "Domenico Scarlatti",
+		"born": "1685",
+		"died": "1757"
+	},
+	"ScheidemannH": {
+		"composer": "Heinrich Scheidemann",
+		"born": "1595",
+		"died": "1663"
+	},
+	"SchmelzerJH": {
+		"composer": "Johann Heinrich Schmelzer",
+		"born": "1623?",
+		"died": "1680"
+	},
+	"SchopJ": {
+		"composer": "Johann Schop",
+		"born": "1590",
+		"died": "1644"
+	},
+	"SchreckG": {
+		"composer": "Gustav Schreck",
+		"born": "1849",
+		"died": "1918"
+	},
+	"SchubertF": {
+		"composer": "Franz Schubert",
+		"born": "1797",
+		"died": "1828"
+	},
+	"SchulzJAP": {
+		"composer": "Johann Abraham Peter Schulz",
+		"born": "1747",
+		"died": "1800"
+	},
+	"SchumannR": {
+		"composer": "Robert Schumann",
+		"born": "1810",
+		"died": "1856"
+	},
+	"ScottCHF": {
+		"composer": "Clara H. Scott",
+		"born": "1841",
+		"died": "1897"
+	},
+	"ScriabinA": {
+		"composer": "Alexander Scriabin",
+		"born": "1872",
+		"died": "1915"
+	},
+	"SherwinWF": {
+		"composer": "William Fisk Sherwin",
+		"born": "1826",
+		"died": "1888"
+	},
+	"SidwellA": {
+		"composer": "Andrew Sidwell",
+		"born": "1989"
+	},
+	"SilcherF": {
+		"composer": "Friedrich Silcher",
+		"born": "1789",
+		"died": "1860"
+	},
+	"SittH": {
+		"composer": "Hans Sitt",
+		"born": "1850",
+		"died": "1922"
+	},
+	"SmartHT": {
+		"composer": "Henry Smart",
+		"born": "1813",
+		"died": "1879"
+	},
+	"SorF": {
+		"composer": "Fernando Sor",
+		"born": "1778",
+		"died": "1839"
+	},
+	"SousaJP": {
+		"composer": "John Philip Sousa",
+		"born": "1854",
+		"died": "1932"
+	},
+	"Spagnoletti": {
+		"composer": "Sigr Spagnoletti"
+	},
+	"SpeerD": {
+		"composer": "Daniel Speer",
+		"born": "1636",
+		"died": "1707"
+	},
+	"StainerJ": {
+		"composer": "Franz Strauss",
+		"born": "1822",
+		"died": "1905"
+	},
+	"StraussF": {
+		"composer": "Franz Strauss",
+		"born": "1822",
+		"died": "1905"
+	},
+	"StraussJJ": {
+		"composer": "Johann Strauss II",
+		"born": "1825",
+		"died": "1899"
+	},
+	"SullivanA": {
+		"composer": "Arthur Sullivan",
+		"born": "1842",
+		"died": "1900"
+	},
+	"SuterH": {
+		"composer": "Hermann Suter",
+		"born": "1870",
+		"died": "1926"
+	},
+	"SzervacA": {
+		"composer": "Attila Szervác",
+		"born": "1973"
+	},
+	"TallisT": {
+		"composer": "Thomas Tallis",
+		"born": "1505",
+		"died": "1585"
+	},
+	"TarregaF": {
+		"composer": "Francisco Tárrega",
+		"born": "1852",
+		"died": "1909"
+	},
+	"TchaikovskyPI": {
+		"composer": "Pyotr Ilyich Tchaikovsky",
+		"born": "1840",
+		"died": "1893"
+	},
+	"TelemannGP": {
+		"composer": "Georg Philipp Telemann",
+		"born": "1681",
+		"died": "1767"
+	},
+	"TeschnerM": {
+		"composer": "Melchior Teschner",
+		"born": "1584",
+		"died": "1635"
+	},
+	"TiddemanM": {
+		"composer": "Maria Tiddeman",
+		"born": "1837",
+		"died": "1909"
+	},
+	"TitelouzeJ": {
+		"composer": "Jean Titelouze",
+		"born": "1563?",
+		"died": "1633"
+	},
+	"TourjeeLE": {
+		"composer": "Lizzie Tourjée",
+		"born": "1858",
+		"died": "1913"
+	},
+	"TownerDB": {
+		"composer": "Daniel B. Towner",
+		"born": "1850",
+		"died": "1919"
+	},
+	"Traditional": {
+		"composer": "Traditional"
+	},
+	"TurpinT": {
+		"composer": "Tom Turpin",
+		"born": "1871",
+		"died": "1922"
+	},
+	"UgolinoV": {
+		"composer": "Vito Ugolino"
+	},
+	"ValentiniG": {
+		"composer": "Giovanni Valentini",
+		"born": "1582",
+		"died": "1649"
+	},
+	"ValvasensiLG": {
+		"composer": "Lazaro Valvasensi",
+		"born": "1585",
+		"died": "1661"
+	},
+	"VeliumovA": {
+		"composer": "A. Veliumov",
+		"born": "20th",
+		"died": "20th"
+	},
+	"VerdiG": {
+		"composer": "Giuseppe Verdi",
+		"born": "1813",
+		"died": "1901"
+	},
+	"VictoriaTLd": {
+		"composer": "Tomás Luis de Victoria",
+		"born": "1548",
+		"died": "1611"
+	},
+	"VinciL": {
+		"composer": "Leonardo Vinci",
+		"born": "1690",
+		"died": "1730"
+	},
+	"VitaliF": {
+		"composer": "Filippo Vitali",
+		"born": "1590",
+		"died": "1654"
+	},
+	"VivaldiA": {
+		"composer": "Antonio Vivaldi",
+		"born": "1678",
+		"died": "1741"
+	},
+	"VolkmannR": {
+		"composer": "Robert Volkmann",
+		"born": "1815",
+		"died": "1883"
+	},
+	"WadeJF": {
+		"composer": "John Francis Wade",
+		"born": "1711",
+		"died": "1786"
+	},
+	"WanhalJ": {
+		"composer": "Johann Baptist Wanhal",
+		"born": "1739",
+		"died": "1813"
+	},
+	"WeckmannM": {
+		"composer": "Matthias Weckmann",
+		"born": "1616",
+		"died": "1674"
+	},
+	"WeelkesT": {
+		"composer": "Thomas Weelkes",
+		"born": "1576",
+		"died": "1623"
+	},
+	"WernerH": {
+		"composer": "Heinrich Werner",
+		"born": "1800",
+		"died": "1833"
+	},
+	"WidorC": {
+		"composer": "Charles-Marie Widor",
+		"born": "1844",
+		"died": "1937"
+	},
+	"WilliamsR": {
+		"composer": "Robert Williams",
+		"born": "1782",
+		"died": "1818"
+	},
+	"WilliamsRH": {
+		"composer": "Robert Herbert Williams",
+		"born": "1805",
+		"died": "1876"
+	},
+	"WillisRS": {
+		"composer": "Richard Storrs Willis",
+		"born": "1819",
+		"died": "1900"
+	},
+	"WittCF": {
+		"composer": "Christian Friedrich Witt",
+		"born": "1660",
+		"died": "1716"
+	},
+	"WyethJ": {
+		"composer": "John Wyeth",
+		"born": "1770",
+		"died": "1858"
+	},
+	"Yaniewicz": {
+		"composer": "Feliks Janiewicz",
+		"born": "1762",
+		"died": "1848"
+	},
+	"ZanoniM": {
+		"composer": "Michele Zanoni",
+		"born": "1964"
+	}
+}

@@ -1,0 +1,23 @@
+version = 1
+revision = 5
+requires-python = ">=3.12"
+
+[[package]]
+name = "ly-to-musicxml"
+version = "0.1.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/a4/da/05255e67cbc3db5fffc4a8f2d9f8a934296c1b7ae4191adee0cd4d5d5a4f/ly_to_musicxml-0.1.1.tar.gz", hash = "sha256:8ca3bc5286ad8e8cf130ccb9c7bb09d3147273aa9cf8da1f5bdf6a9f63311e4c", size = 18146, upload-time = "2026-05-02T06:14:33.814Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/4f/91/bb9d8f2e75dbbe15e031ba82700563453d124a983ef0a202d8b947106a4b/ly_to_musicxml-0.1.1-py3-none-any.whl", hash = "sha256:be14f4194e38f48d7f540615ee85a5a69ded84cb9df72713e7b74c67ab593417", size = 21333, upload-time = "2026-05-02T06:14:32.343Z" },
+]
+
+[[package]]
+name = "sheetmusic-db"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "ly-to-musicxml" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "ly-to-musicxml", specifier = ">=0.1.1" }]

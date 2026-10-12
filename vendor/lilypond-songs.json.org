@@ -1,0 +1,1366 @@
+[
+	{
+		"ly": "lilypond-songs/Anthems for Christmas Day/01.ly",
+		"file": "lilypond-songs/0001.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"An Anthem for Christmas Day\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"Luke II.\"}}",
+		"composer0": "\\markup\\oldStyleNum\"William Knapp (1698–1768)\""
+	},
+	{
+		"ly": "lilypond-songs/Anthems for Christmas Day/02.ly",
+		"file": "lilypond-songs/0002.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"An Hymn for Christmas Day\"}}",
+		"composer0": "\\markup\\oldStyleNum\"William Knapp (1698–1768)\""
+	},
+	{
+		"ly": "lilypond-songs/Anthems for Christmas Day/03.ly",
+		"file": "lilypond-songs/0003.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"An Hymn for Christmas Day\"}}",
+		"composer0": "\\markup\\oldStyleNum\"William Knapp (1698–1768)\""
+	},
+	{
+		"ly": "lilypond-songs/Anthems for Christmas Day/04.ly",
+		"file": "lilypond-songs/0004.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"A Christmas Carrol\"}}",
+		"composer0": "\\markup\\oldStyleNum\"William Knapp (1698–1768)\""
+	},
+	{
+		"ly": "lilypond-songs/Anthems for Christmas Day/05.ly",
+		"file": "lilypond-songs/0005.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"A Carrol\"}}",
+		"composer0": "\\markup\\oldStyleNum\"William Knapp (1698–1768)\""
+	},
+	{
+		"ly": "lilypond-songs/Anthems for Christmas Day/06.ly",
+		"file": "lilypond-songs/0006.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"A Christmas Hymn\"}}",
+		"composer0": "\\markup\\oldStyleNum\"William Knapp (1698–1768)\""
+	},
+	{
+		"ly": "lilypond-songs/Anthems for Christmas Day/07.ly",
+		"file": "lilypond-songs/0007.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"An Hymn to be sung between the Epistle and Gospel\"}}",
+		"composer0": "\\markup\\oldStyleNum\"William Knapp (1698–1768)\""
+	},
+	{
+		"ly": "lilypond-songs/Anthems for Christmas Day/08.ly",
+		"file": "lilypond-songs/0008.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"An Hymn for Christmas Day\"}}",
+		"composer0": "\\markup\\oldStyleNum\"William Knapp (1698–1768)\""
+	},
+	{
+		"ly": "lilypond-songs/Anthems for Christmas Day/09.ly",
+		"file": "lilypond-songs/0009.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"A Christmas Hymn\"}}",
+		"composer0": "\\markup\\oldStyleNum\"William Knapp (1698–1768)\""
+	},
+	{
+		"ly": "lilypond-songs/Civil War/Aura Lea.ly",
+		"file": "lilypond-songs/0010.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Aura Lea\"}}"
+	},
+	{
+		"ly": "lilypond-songs/Civil War/Aura Lee.ly",
+		"file": "lilypond-songs/0011.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Aura Lea\"}}"
+	},
+	{
+		"ly": "lilypond-songs/Civil War/Beautiful Dreamer.ly",
+		"file": "lilypond-songs/0012.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Beautiful Dreamer\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Stephen C. Foster\""
+	},
+	{
+		"ly": "lilypond-songs/Civil War/Dixie.ly",
+		"file": "lilypond-songs/0013.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Dixie\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Dan Emmett (1815–1904)\""
+	},
+	{
+		"ly": "lilypond-songs/Civil War/Goober Peas-wip.ly",
+		"file": "lilypond-songs/0014.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Goober Peas\"}}"
+	},
+	{
+		"ly": "lilypond-songs/Civil War/Oh! Susanna.ly",
+		"file": "lilypond-songs/0015.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Oh! Susanna\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Stephen C. Foster\""
+	},
+	{
+		"ly": "lilypond-songs/Civil War/The Battle Cry of Freedom (Confederate).ly",
+		"file": "lilypond-songs/0016.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Battle Cry of Freedom\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(Confederate Version)\"}}",
+		"composer0": "\\markup\\oldStyleNum\"George Frederick Root (1825–1895)\""
+	},
+	{
+		"ly": "lilypond-songs/Civil War/The Battle Cry of Freedom.ly",
+		"file": "lilypond-songs/0017.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Battle Cry of Freedom\"}}",
+		"composer0": "\\markup\\oldStyleNum\"George Frederick Root (1825–1895)\""
+	},
+	{
+		"ly": "lilypond-songs/Civil War/The Battle Hymn of the Republic.ly",
+		"file": "lilypond-songs/0018.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Battle Hymn of the Republic\"}}",
+		"composer0": "\\markup\\oldStyleNum\"William Steffe (1830–1890)\""
+	},
+	{
+		"ly": "lilypond-songs/Civil War/The Bonnie Blue Flag.ly",
+		"file": "lilypond-songs/0019.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Bonnie Blue Flag\"}}",
+		"composer0": "\\markup\\oldStyleNum{\"Folk Song,\" \\italic \"The Irish Jaunting Car\"}"
+	},
+	{
+		"ly": "lilypond-songs/Civil War/The Old Folks at Home.ly",
+		"file": "lilypond-songs/0020.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Old Folks at Home\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Stephen Foster (1826–1864)\""
+	},
+	{
+		"ly": "lilypond-songs/Civil War/Tramp! Tramp! Tramp!.ly",
+		"file": "lilypond-songs/0021.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Tramp! Tramp! Tramp!\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"The Prisoner’s Hope\"}}",
+		"composer0": "\\markup\\oldStyleNum\"George Frederick Root (1825–1895)\""
+	},
+	{
+		"ly": "lilypond-songs/Civil War/When Johnny Comes Marching Home.ly",
+		"file": "lilypond-songs/0022.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"When Johnny Comes Marching Home\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Louis Lambert\""
+	},
+	{
+		"ly": "lilypond-songs/Hymns/Abide with me.ly",
+		"file": "lilypond-songs/0023.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Abide with me\"}}",
+		"composer0": "\\markup\\oldStyleNum\"William Henry Monk (1823–1889)\""
+	},
+	{
+		"ly": "lilypond-songs/Hymns/At the Lamb’s High Feast We Sing.ly",
+		"file": "lilypond-songs/0024.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"At the Lamb’s High Feast We Sing\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Jacob Hintze (1622–1702)\""
+	},
+	{
+		"ly": "lilypond-songs/Hymns/Be Still, My Soul.ly",
+		"file": "lilypond-songs/0025.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Be Still, My Soul\"}}",
+		"composer0": "\\markup\\oldStyleNum{\\concat{\\italic\"Finlandia\" \", Jean Sibelius (1865–1957)\"}}"
+	},
+	{
+		"ly": "lilypond-songs/Hymns/Lead Kindly Light.ly",
+		"file": "lilypond-songs/0026.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Lead Kindly Light\"}}",
+		"composer0": "\\markup\\oldStyleNum\"John Bacchus Dykes (1823–1876)\""
+	},
+	{
+		"ly": "lilypond-songs/Hymns/Oh, happy is the man that hears.ly",
+		"file": "lilypond-songs/0027.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Oh, happy is the man that hears\"}}",
+		"composer0": "\\markup\\oldStyleNum\"George Frideric Handel (1685–1759)\""
+	},
+	{
+		"ly": "lilypond-songs/Hymns/Regina Cæli.ly",
+		"file": "lilypond-songs/0028.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Regina Cæli\"}}",
+		"composer0": "\\markup\"G P da Palestrina (c. 1526–1594)\""
+	},
+	{
+		"ly": "lilypond-songs/Hymns/The Strife is Oer.ly",
+		"file": "lilypond-songs/0029.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The strife is o’er\"}}",
+		"composer0": "\\markup\\oldStyleNum\"William Henry Monk (1823–1889)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/A British Tar.ly",
+		"file": "lilypond-songs/0030.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"A British Tar\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Arthur Sullivan (1842–1900)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/A Capital Ship.ly",
+		"file": "lilypond-songs/0031.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"A Capital Ship\"}}",
+		"composer0": "\\markup\\oldStyleNum\"English Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/A Hot Time in the Old Town.ly",
+		"file": "lilypond-songs/0032.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"A Hot Time in the Old Town\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Theodore August Metz, 1896\""
+	},
+	{
+		"ly": "lilypond-songs/ly/A Life on the Ocean Wave.ly",
+		"file": "lilypond-songs/0033.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"A Life on the Ocean Wave\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Henry Russell (1813–1900)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/A Warrior Bold.ly",
+		"file": "lilypond-songs/0034.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"A Warrior Bold\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Stephen Adams (1841–1913)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Abide with me.ly",
+		"file": "lilypond-songs/0035.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Abide with me\"}}",
+		"composer0": "\\markup\\oldStyleNum\"William Henry Monk (1823–1889)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/All Hail the Power of Jesus’ Name.ly",
+		"file": "lilypond-songs/0036.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"All Hail the Power of Jesus’ Name\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Edward Perronet (1721–1792)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/All People That on Earth Do Dwell.ly",
+		"file": "lilypond-songs/0037.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"All People That on Earth Do Dwell\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Louis Bourgeois (1510-1561)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Am I Not Fondly Thine Own.ly",
+		"file": "lilypond-songs/0038.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Am I Not Fondly Thine Own\"}}",
+		"composer0": "\\markup\\oldStyleNum\"German Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/America the Beautiful.ly",
+		"file": "lilypond-songs/0039.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"America the Beautiful\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Samuel Augustus Ward (1847–1903)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/America.ly",
+		"file": "lilypond-songs/0040.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"America\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Traditional\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Angel Band.ly",
+		"file": "lilypond-songs/0041.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Angel Band\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Jefferson Hascall (1807–1887)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Annie Laurie.ly",
+		"file": "lilypond-songs/0042.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Annie Laurie\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Lady John Scott (1810–1900)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/At the Lamb’s High Feast We Sing.ly",
+		"file": "lilypond-songs/0043.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"At the Lamb’s High Feast We Sing\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Jacob Hintze (1622–1702)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Auld Lang Syne.ly",
+		"file": "lilypond-songs/0044.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Auld Lang Syne\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Traditional\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Be Still, My Soul.ly",
+		"file": "lilypond-songs/0045.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Be Still, My Soul\"}}",
+		"composer0": "\\markup\\oldStyleNum{\\concat{\\italic\"Finlandia\" \", Jean Sibelius (1865–1957)\"}}"
+	},
+	{
+		"ly": "lilypond-songs/ly/Beautiful Home of the Soul.ly",
+		"file": "lilypond-songs/0046.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"There’s a land ’mid the stars\"}}",
+		"composer0": "\\markup\\oldStyleNum\"R. A. Glenn\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Boating Song.ly",
+		"file": "lilypond-songs/0047.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Boating Song\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Algernon Drummond\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Bonnie Charlie.ly",
+		"file": "lilypond-songs/0048.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Bonnie Charlie\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Lady Nairne\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Bonnie Doon.ly",
+		"file": "lilypond-songs/0049.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Bonnie Doon\"}}",
+		"composer0": "\\markup\\oldStyleNum{\"Scotch Air,\" \\italic\"The Caledonian Hunt’s Delight\"}"
+	},
+	{
+		"ly": "lilypond-songs/ly/Bonnie Dundee.ly",
+		"file": "lilypond-songs/0050.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Bonnie Dundee\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Old Scotch Air\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Bride Bells.ly",
+		"file": "lilypond-songs/0051.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Bride Bells\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Joseph Leopold Röckel (1838–1923)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Brightly dawns our wedding day.ly",
+		"file": "lilypond-songs/0052.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Brightly dawns our wedding day\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Arthur Sullivan (1842–1900)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/By the Sad Sea Waves.ly",
+		"file": "lilypond-songs/0053.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"By the Sad Sea Waves\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Sir Julius Benedict (1804–1885)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Castles in the Air.ly",
+		"file": "lilypond-songs/0054.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Castles in the Air\"}}",
+		"composer0": "\\markup\\oldStyleNum\\italic\"Bonnie Jean o’ Aberdeen\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Catch Round the Table.ly",
+		"file": "lilypond-songs/0055.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Catch Round the Table\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(Round)\"}}"
+	},
+	{
+		"ly": "lilypond-songs/ly/Come Follow Me Merrily.ly",
+		"file": "lilypond-songs/0056.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Come Follow Me Merrily\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(Round)\"}}"
+	},
+	{
+		"ly": "lilypond-songs/ly/Come Follow.ly",
+		"file": "lilypond-songs/0057.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Come Follow\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(Round)\"}}"
+	},
+	{
+		"ly": "lilypond-songs/ly/Come Let Us All A-Maying Go.ly",
+		"file": "lilypond-songs/0058.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Come let us all a-maying go\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(Round)\"}}"
+	},
+	{
+		"ly": "lilypond-songs/ly/Come again, sweet love.ly",
+		"file": "lilypond-songs/0059.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Come again, sweet love\"}}",
+		"composer0": "\\markup\\oldStyleNum\"John Dowland (1563–1626)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Come, Thou Fount of Every Blessing.ly",
+		"file": "lilypond-songs/0060.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Come, Thou Fount of Every Blessing\"}}",
+		"composer0": "\\markup\\oldStyleNum\\concat{\"from \" \\italic\"Repository of Sacred Music, Part Second\" \", 1813\"}"
+	},
+	{
+		"ly": "lilypond-songs/ly/Could I a maiden find.ly",
+		"file": "lilypond-songs/0061.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Could I a maiden find\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Darby and Joan.ly",
+		"file": "lilypond-songs/0062.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Darby and Joan\"}}",
+		"composer0": "\\markup\\oldStyleNum\"James Lynam Molloy (1837–1909)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Darling Nelly Gray.ly",
+		"file": "lilypond-songs/0063.mid",
+		"title0": "\" \"",
+		"composer0": "\\markup\\oldStyleNum\"Benjamin R. Hanby (1833–1867)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/De Brevitate Vitæ.ly",
+		"file": "lilypond-songs/0064.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"De Brevitate Vitæ\"}}",
+		"composer0": "\\markup\\oldStyleNum\"German Melody\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Dixie.ly",
+		"file": "lilypond-songs/0065.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Dixie\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Dan Emmett (1815–1904)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Down Among the Dead Men.ly",
+		"file": "lilypond-songs/0066.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Down Among the Dead Men\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Late 17th Century English Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Dreaming of Home and Mother.ly",
+		"file": "lilypond-songs/0067.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Dreaming of Home and Mother\"}}",
+		"composer0": "\\markup\\oldStyleNum\"John P. Ordway (1824–1880)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Drink to me only with Thine Eyes.ly",
+		"file": "lilypond-songs/0068.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Drink to Me Only With Thine Eyes\"}}"
+	},
+	{
+		"ly": "lilypond-songs/ly/Dublin Bay.ly",
+		"file": "lilypond-songs/0069.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Dublin Bay\"}}",
+		"composer0": "\\markup\\oldStyleNum\"George Barker (1812–1876)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Ego sum pauper.ly",
+		"file": "lilypond-songs/0070.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Ego sum pauper\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(Round)\"}}"
+	},
+	{
+		"ly": "lilypond-songs/ly/Ein Prosit.ly",
+		"file": "lilypond-songs/0071.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Ein Prosit\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Fairy Belle.ly",
+		"file": "lilypond-songs/0072.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Fairy Belle\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Stephen Foster (1826–1864)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Farewell to Fiunary.ly",
+		"file": "lilypond-songs/0073.mid",
+		"title0": "\" \"",
+		"composer0": "\\markup\\oldStyleNum\"Norman MacLeod (1812–1872)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Flow Gently, Sweet Afton.ly",
+		"file": "lilypond-songs/0074.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Flow Gently, Sweet Afton\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Jonathan E. Spilman (1812–1896)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/For he’s a jolly good fellow.ly",
+		"file": "lilypond-songs/0075.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"For he’s a jolly good fellow\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(We won’t go home until morning)\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Forty Days and Forty Nights.ly",
+		"file": "lilypond-songs/0076.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Forty Days and Forty Nights\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Martin Herbst (1654–1681)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Gaily the Troubadour.ly",
+		"file": "lilypond-songs/0077.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Gaily the Troubadour\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Thomas Haynes Bayly (1797–1839)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Gaudeamus Hodie.ly",
+		"file": "lilypond-songs/0078.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Gaudeamus Hodie\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(Round)\"}}"
+	},
+	{
+		"ly": "lilypond-songs/ly/Glenlogie.ly",
+		"file": "lilypond-songs/0079.mid",
+		"title0": "\" \"",
+		"composer0": "\\markup\\oldStyleNum\"Scottish Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Glorious Things of Thee Are Spoken.ly",
+		"file": "lilypond-songs/0080.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Glorious Things of Thee Are Spoken\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Franz Josef Haydn (1732–1809)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Glory be to Jesus.ly",
+		"file": "lilypond-songs/0081.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Glory be to Jesus\"}}",
+		"composer0": "\\markup\\oldStyleNum\\concat{\\italic\"Bemerton\" \", Friedrich Filitz (1804–1876)\"}"
+	},
+	{
+		"ly": "lilypond-songs/ly/Go to Dark Gethsemane.ly",
+		"file": "lilypond-songs/0082.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smbd Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Go to Dark Gethsemane\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Johann Sebastian Bach (1685–1750)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/God Be Merciful to Me.ly",
+		"file": "lilypond-songs/0083.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"God Be Merciful to Me\"}}",
+		"composer0": "\\markup\\oldStyleNum\"J. P. Holbrook (1821–1889)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/God My King Thy Might Confessing.ly",
+		"file": "lilypond-songs/0084.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"God My King Thy Might Confessing\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Felix Mendelssohn (1809–1847)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/God be with you till we meet again.ly",
+		"file": "lilypond-songs/0085.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"God be with you till we meet again\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Jeremiah E. Rankin (1828–1904)\"",
+		"composer1": "\\markup\\oldStyleNum\"William G. Tomer (1833–1896)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/God so loved the world.ly",
+		"file": "lilypond-songs/0086.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"God so loved the world\"}}",
+		"composer0": "\\markup\\oldStyleNum\"John Stainer (1840–1901)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Good Bye, My Lady Love.ly",
+		"file": "lilypond-songs/0087.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Good Bye, My Lady Love\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Joseph E. Howard (1878–1961)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Good Night Ladies.ly",
+		"file": "lilypond-songs/0088.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Good Night Ladies\"}}"
+	},
+	{
+		"ly": "lilypond-songs/ly/Hail! Smiling Morn.ly",
+		"file": "lilypond-songs/0089.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Hail! Smiling Morn\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Reginald Spofforth (1769–1827)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Happy Hours at Home.ly",
+		"file": "lilypond-songs/0090.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Happy Hours at Home\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Stephen Foster (1826–1864)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Hard Times.ly",
+		"file": "lilypond-songs/0091.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Hard Times\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Stephen Foster (1826–1864)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Hark! the Song of Jubilee.ly",
+		"file": "lilypond-songs/0092.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Hark! the Song of Jubilee\"}}",
+		"composer0": "\\markup\\oldStyleNum\"George J. Elvey (1816–1893)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Hark! the vesper hymn is stealing.ly",
+		"file": "lilypond-songs/0093.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Hark! the vesper hymn is stealing\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/He that Will an Alehouse Keep.ly",
+		"file": "lilypond-songs/0094.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"He that will an alehouse keep\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(Round)\"}}"
+	},
+	{
+		"ly": "lilypond-songs/ly/Here’s to the Maiden of Bashful Fifteen.ly",
+		"file": "lilypond-songs/0095.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Here’s to the Maiden of Bashful Fifteen\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Thomas Linley (1725–1795)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Home Sweet Home.ly",
+		"file": "lilypond-songs/0096.mid",
+		"title0": "\" \"",
+		"composer0": "\\markup\\oldStyleNum\"Sir Henry Rowley Bishop (1786–1855)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/How Lovely Is the Evening.ly",
+		"file": "lilypond-songs/0097.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"How Lovely Is the Evening\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(Round)\"}}"
+	},
+	{
+		"ly": "lilypond-songs/ly/How can I leave thee.ly",
+		"file": "lilypond-songs/0098.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"How can I leave thee\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Thuringian Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/I dreamt I dwelt in marble halls.ly",
+		"file": "lilypond-songs/0099.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"I dreamt I dwelt in marble halls\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Michael William Balfe (1808–1870)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/In the Spring.ly",
+		"file": "lilypond-songs/0100.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"In the Spring\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Integer Vitae.ly",
+		"file": "lilypond-songs/0101.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Integer Vitæ\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Friedrich F. Flemming (1778–1813)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/It was a lover and his lass.ly",
+		"file": "lilypond-songs/0102.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"It was a lover and his lass\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Thomas Morley (1557–1602)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/It’s Delightful to be Married!.ly",
+		"file": "lilypond-songs/0103.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"It’s Delightful to be Married!\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Vincent Scotto (1874–1952)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Jamie’s on the Stormy Sea.ly",
+		"file": "lilypond-songs/0104.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Jamie’s on the Stormy Sea\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Bernard Covert, 1847\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Jenny the Flower of Kildare.ly",
+		"file": "lilypond-songs/0105.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Jenny the Flower of Kildare\"}}",
+		"composer0": "\\markup\\oldStyleNum\"James E. Stewart (b. 1843)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Jesus! the very thought of Thee.ly",
+		"file": "lilypond-songs/0106.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Jesus! the very thought of Thee\"}}",
+		"composer0": "\\markup\\oldStyleNum\"John Bacchus Dykes (1823–1876)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Jesus, Lover of my soul.ly",
+		"file": "lilypond-songs/0107.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Jesus, Lover of my soul\"}}",
+		"composer0": "\\markup\\concat{\\italic \"Aberystwyth\" \\oldStyleNum\", Joseph Parry (1841–1903)\"}"
+	},
+	{
+		"ly": "lilypond-songs/ly/John Anderson, my jo.ly",
+		"file": "lilypond-songs/0108.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"John Anderson, my jo\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Harmonized by Max Vogrich (1852–1916)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Johnny Sands.ly",
+		"file": "lilypond-songs/0109.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Johnny Sands\"}}",
+		"composer0": "\\markup\\oldStyleNum\"John Sinclair, 1842\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Killarney.ly",
+		"file": "lilypond-songs/0110.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Killarney\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Michael William Balfe (1808–1870)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/La ci darem la mano.ly",
+		"file": "lilypond-songs/0111.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"La ci darem la mano\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Wolfgang Amadeus Mozart (1756–1791)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Last Week I Took a Wife.ly",
+		"file": "lilypond-songs/0112.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Last Week I Took a Wife\"}}",
+		"composer0": "\\markup\\oldStyleNum\"M. Kelly\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Lead Kindly Light.ly",
+		"file": "lilypond-songs/0113.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Lead Kindly Light\"}}",
+		"composer0": "\\markup\\oldStyleNum\"John Bacchus Dykes (1823–1876)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Listen to the Mocking Bird.ly",
+		"file": "lilypond-songs/0114.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Listen to the Mocking Bird\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Septimus Winner (1827–1902) and Richard Milburn\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Live we singing.ly",
+		"file": "lilypond-songs/0115.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Live we singing\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Moritz Hauptmann (1792–1868)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Loch Lomond.ly",
+		"file": "lilypond-songs/0116.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Loch Lomond\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Scottish Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Long, Long Ago.ly",
+		"file": "lilypond-songs/0117.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Long, Long Ago\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Thomas Haynes Bayly (1797–1839)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Look, Ye Saints, the Sight is Glorious.ly",
+		"file": "lilypond-songs/0118.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Look, Ye Saints, the Sight is Glorious\"}}",
+		"composer0": "\\markup\\oldStyleNum\"William Owen (1813–1893)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Love’s Chidings.ly",
+		"file": "lilypond-songs/0119.mid",
+		"title0": "\" \"",
+		"composer0": "\\markup\\oldStyleNum\"Nannie, 1862\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Love’s Young Dream.ly",
+		"file": "lilypond-songs/0120.mid",
+		"title0": "\" \"",
+		"composer0": "\\markup\\oldStyleNum\"Irish Air\""
+	},
+	{
+		"ly": "lilypond-songs/ly/MacPherson’s Farewell.ly",
+		"file": "lilypond-songs/0121.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"MacPherson’s Farewell\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Jamie MacPherson (1675–1700)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Maid of Athens.ly",
+		"file": "lilypond-songs/0122.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Maid of Athens\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Henry Robinson Allen (1809–1876)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Merrily Greet the Morn.ly",
+		"file": "lilypond-songs/0123.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Merrily Greet the Morn\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(Round)\"}}"
+	},
+	{
+		"ly": "lilypond-songs/ly/Merrily Sing.ly",
+		"file": "lilypond-songs/0124.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Merrily Sing\"}}",
+		"composer0": "\\markup\\oldStyleNum\"James Henry Fillmore (1849–1936)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Mister Speaker, though ’tis late.ly",
+		"file": "lilypond-songs/0125.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Mister Speaker, though ’tis late\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(Round)\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Joseph Baildon (d. 1774)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/My Lodging is on the Cold Ground.ly",
+		"file": "lilypond-songs/0126.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"My Lodging is on the Cold Ground\"}}",
+		"composer0": "\\markup\\oldStyleNum\"English Folk Song, 17th or 18th Century\""
+	},
+	{
+		"ly": "lilypond-songs/ly/My Old Kentucky Home.ly",
+		"file": "lilypond-songs/0127.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"My Old Kentucky Home\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Stephen Foster (1826–1864)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/My bonny lass she smileth.ly",
+		"file": "lilypond-songs/0128.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"My bonny lass she smileth\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Thomas Morley (1557–1602)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Nancy Lee.ly",
+		"file": "lilypond-songs/0129.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Nancy Lee\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Stephen Adams (1841–1913)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Nearer, My God, to Thee.ly",
+		"file": "lilypond-songs/0130.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Nearer, My God, to Thee\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Lowell Mason (1792–1872)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Night Song.ly",
+		"file": "lilypond-songs/0131.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Night Song\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Swedish Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Now is the month of maying.ly",
+		"file": "lilypond-songs/0132.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Now is the month of maying\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Thomas Morley (1557–1602)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/O Calm of Night.ly",
+		"file": "lilypond-songs/0133.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"O Calm of Night\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(In Stiller Nacht)\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Swabian Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/O Fair Dove, O Fond Dove.ly",
+		"file": "lilypond-songs/0134.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"O Fair Dove, O Fond Dove\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Alfred Scott Gatty (1847–1918)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/O Sole Mio.ly",
+		"file": "lilypond-songs/0135.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"O Sole Mio\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Eduardo di Capua (1865–1917)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/O Thou that hear’st when sinners cry.ly",
+		"file": "lilypond-songs/0136.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"O Thou that hear’st when sinners cry\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Lowell Mason (1792–1872)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/O Worship the King All Glorious Above.ly",
+		"file": "lilypond-songs/0137.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"O Worship the King All Glorious Above\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Franz Josef Haydn (1732–1809)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Ode to Joy.ly",
+		"file": "lilypond-songs/0138.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Ode to Joy\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Ludwig van Beethoven (1770–1827)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Oft in the stilly night.ly",
+		"file": "lilypond-songs/0139.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Oft in the stilly night\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Scotch Air\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Oh My Love.ly",
+		"file": "lilypond-songs/0140.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Oh My Love\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(Round)\"}}"
+	},
+	{
+		"ly": "lilypond-songs/ly/Oh cease, my wandering soul.ly",
+		"file": "lilypond-songs/0141.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Oh cease, my wandering soul\"}}",
+		"composer0": "\\markup\\oldStyleNum\"John E. Gould (1820–1875)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Oh, happy is the man that hears.ly",
+		"file": "lilypond-songs/0142.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Oh, happy is the man that hears\"}}",
+		"composer0": "\\markup\\oldStyleNum\"George Frideric Handel (1685–1759)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Old Dog Tray.ly",
+		"file": "lilypond-songs/0143.mid",
+		"title0": "\" \"",
+		"composer0": "\\markup\\oldStyleNum\"Stephen Foster (1826–1864)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/On the Banks of the Wabash, Far Away.ly",
+		"file": "lilypond-songs/0144.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"On the Banks of the Wabash, Far Away\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Paul Dresser (1858–1906)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Once to Every Man and Nation.ly",
+		"file": "lilypond-songs/0145.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Once to Every Man and Nation\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Thomas John Williams (1869–1944)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Our Blest Redeemer.ly",
+		"file": "lilypond-songs/0146.mid",
+		"title0": "\" \"",
+		"composer0": "\\markup\\oldStyleNum\"John Bacchus Dykes (1823–1876)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Praise of Spring.ly",
+		"file": "lilypond-songs/0147.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Praise of Spring\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro\"){ \\abs-fontsize #12.5 \"(Lob des Frühlings)\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Felix Mendelssohn (1809–1847)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Punchinello.ly",
+		"file": "lilypond-songs/0148.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Punchinello\"}}",
+		"composer0": "\\markup\\oldStyleNum\"James Lynam Molloy (1837–1909)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Red River Valley.ly",
+		"file": "lilypond-songs/0149.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Red River Valley\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Traditional\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Red Wing.ly",
+		"file": "lilypond-songs/0150.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Red Wing\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Kerry Mills (1869–1948)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Red is the Rose.ly",
+		"file": "lilypond-songs/0151.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Red is the Rose\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Irish Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Rise, my soul, and stretch thy wings.ly",
+		"file": "lilypond-songs/0152.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Rise, my soul, and stretch thy wings\"}}",
+		"composer0": "\\markup\\oldStyleNum\"James Nares (1715–1783)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Robin Adair.ly",
+		"file": "lilypond-songs/0153.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Robin Adair\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Scottish Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Rock of Ages.ly",
+		"file": "lilypond-songs/0154.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Rock of Ages\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Thomas Hastings (1784–1872)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Rule Britannia.ly",
+		"file": "lilypond-songs/0155.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Rule Britannia\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Thomas Arne (1710–1778)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Sailing.ly",
+		"file": "lilypond-songs/0156.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Sailing\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Godfrey Marks (1847–1931)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Saint Patrick’s Day.ly",
+		"file": "lilypond-songs/0157.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Saint Patrick’s Day\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Irish Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Sally in our Alley.ly",
+		"file": "lilypond-songs/0158.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Sally in our Alley\"}}",
+		"composer0": "\\markup\\oldStyleNum\"17th or 18th Century English Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Santa Lucia.ly",
+		"file": "lilypond-songs/0159.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Santa Lucia\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Neapolitan Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Saved From the Storm.ly",
+		"file": "lilypond-songs/0160.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Saved from the Storm\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Odoardo Barri (1844–1920)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Savior, when in dust to Thee.ly",
+		"file": "lilypond-songs/0161.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Savior, when in dust to Thee\"}}",
+		"composer0": "\\markup\\oldStyleNum\"17th Century Spanish Melody\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Scotch Lassie Jean.ly",
+		"file": "lilypond-songs/0162.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Scotch Lassie Jean\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Harry Miller, 1873\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Scotland the Brave.ly",
+		"file": "lilypond-songs/0163.mid",
+		"title0": "\" \"",
+		"composer0": "\\markup\\oldStyleNum\"19th Century Scottish Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Scots wha hae.ly",
+		"file": "lilypond-songs/0164.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Scots wha hae\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Old Scotch Air\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Shenendoah.ly",
+		"file": "lilypond-songs/0165.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Shenendoah\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Shoot false love I care not.ly",
+		"file": "lilypond-songs/0166.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Shoot false love I care not\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Thomas Morley (1557–1602)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Since first I saw your face.ly",
+		"file": "lilypond-songs/0167.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Since first I saw your face\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Thomas Ford (c. 1580–1648)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Skating.ly",
+		"file": "lilypond-songs/0168.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Skating\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(Round)\"}}"
+	},
+	{
+		"ly": "lilypond-songs/ly/Soldier’s Hymn.ly",
+		"file": "lilypond-songs/0169.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Soldier’s Hymn\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Franz Josef Haydn (1732–1809)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Song of Spring.ly",
+		"file": "lilypond-songs/0170.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Song of Spring\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Arthur Pearson (1866–1936)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Sweet Genevieve.ly",
+		"file": "lilypond-songs/0171.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Sweet Genevieve\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Henry Tucker (1826–1882)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Sweet the moments rich in blessing.ly",
+		"file": "lilypond-songs/0172.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Sweet the moments rich in blessing\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Isaac Baker Woodbury (1819–1858)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Ash Grove.ly",
+		"file": "lilypond-songs/0173.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Ash Grove\"}}",
+		"composer0": "\\markup\\oldStyleNum{\"Welsh Folk Song,\" \\italic\"Llwyn Onn\"}"
+	},
+	{
+		"ly": "lilypond-songs/ly/The Battle Cry of Freedom (Confederate).ly",
+		"file": "lilypond-songs/0174.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Battle Cry of Freedom\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(Confederate Version)\"}}",
+		"composer0": "\\markup\\oldStyleNum\"George Frederick Root (1825–1895)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Battle Cry of Freedom.ly",
+		"file": "lilypond-songs/0175.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Battle Cry of Freedom\"}}",
+		"composer0": "\\markup\\oldStyleNum\"George Frederick Root (1825–1895)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Battle Hymn of the Republic.ly",
+		"file": "lilypond-songs/0176.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Battle Hymn of the Republic\"}}",
+		"composer0": "\\markup\\oldStyleNum\"William Steffe (1830–1890)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Battle Prayer.ly",
+		"file": "lilypond-songs/0177.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Battle Prayer\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Friedrich Heinrich Himmel (1765–1814)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Birds’ Ball.ly",
+		"file": "lilypond-songs/0178.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Birds’ Ball\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Septimus Winner (1827–1902)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Blue Bells of Scotland.ly",
+		"file": "lilypond-songs/0179.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Blue Bells of Scotland\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Dorothea Jordan (1761–1816)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Bonnie Blue Flag.ly",
+		"file": "lilypond-songs/0180.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Bonnie Blue Flag\"}}",
+		"composer0": "\\markup\\oldStyleNum{\"Folk Song,\" \\italic \"The Irish Jaunting Car\"}"
+	},
+	{
+		"ly": "lilypond-songs/ly/The Distant Shore.ly",
+		"file": "lilypond-songs/0181.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Distant Shore\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Arthur Sullivan (1842–1900)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Flight of Love.ly",
+		"file": "lilypond-songs/0182.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Flight of Love\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Flowers that Bloom in the Spring.ly",
+		"file": "lilypond-songs/0183.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Flowers that Bloom in the Spring\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Arthur Sullivan (1842–1900)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Girl I Left Behind Me.ly",
+		"file": "lilypond-songs/0184.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Girl I Left Behind Me\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Goslings.ly",
+		"file": "lilypond-songs/0185.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Goslings\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"Humorous Part-Song for Men’s Voices\"}}",
+		"composer0": "\\markup\\oldStyleNum\"John Frederick Bridge (1844-1924)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Hand that Holds the Bread.ly",
+		"file": "lilypond-songs/0186.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Hand that Holds the Bread\"}}",
+		"composer0": "\\markup\\oldStyleNum\"George Frederick Root (1820–1895)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Harp that Once Through Tara’s Halls.ly",
+		"file": "lilypond-songs/0187.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The harp that once through Tara’s halls\"}}",
+		"composer0": "\\markup\\oldStyleNum{\"Irish Air,\" \\italic\"Gramachree\"}"
+	},
+	{
+		"ly": "lilypond-songs/ly/The Hazel Dell.ly",
+		"file": "lilypond-songs/0188.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Hazel Dell\"}}",
+		"composer0": "\\markup\\oldStyleNum\"George Frederick Root (1820–1895)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Heart Bowed Down.ly",
+		"file": "lilypond-songs/0189.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Heart Bowed Down\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Michael William Balfe (1808–1870)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Little Tin Soldier.ly",
+		"file": "lilypond-songs/0190.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Little Tin Soldier\"}}",
+		"composer0": "\\markup\\oldStyleNum\"James Lynam Molloy (1837–1909)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Lords of Creation.ly",
+		"file": "lilypond-songs/0191.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Lords of Creation\"}}",
+		"composer0": "\\markup\\oldStyleNum\"J.S.R.\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Lorelei.ly",
+		"file": "lilypond-songs/0192.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Lorelei\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(Die Lorelei)\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Friedrich Silcher (1789–1860)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The March of Prohibition.ly",
+		"file": "lilypond-songs/0193.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The March of Prohibition\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Jas. L. Orr\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Midshipmite.ly",
+		"file": "lilypond-songs/0194.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Midshipmite\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Stephen Adams (1841–1913)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Minstrel Boy.ly",
+		"file": "lilypond-songs/0195.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Minstrel Boy\"}}",
+		"composer0": "\\markup\\oldStyleNum{\"Irish Air,\" \\italic\"The Moreen\"}"
+	},
+	{
+		"ly": "lilypond-songs/ly/The Old Folks at Home.ly",
+		"file": "lilypond-songs/0196.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Old Folks at Home\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Stephen Foster (1826–1864)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Old Musician and His Harp.ly",
+		"file": "lilypond-songs/0197.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Old Musician and His Harp\"}}",
+		"composer0": "\\markup\\oldStyleNum\"H. M. Higgins (1820–1897)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Old Rugged Cross.ly",
+		"file": "lilypond-songs/0198.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Old Rugged Cross\"}}",
+		"composer0": "\\markup\\oldStyleNum\"George Bennard (1873–1958)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Old Time.ly",
+		"file": "lilypond-songs/0199.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premier Pro Semibold\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Old Time\"}}",
+		"composer0": "\\markup\\oldStyleNum\"J. R. Thomas, 1873\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Pretty Girl Milking Her Cow.ly",
+		"file": "lilypond-songs/0200.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Pretty Girl Milking Her Cow\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"Colleen dhas Cruthen na Moe\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Roast Beef of Old England.ly",
+		"file": "lilypond-songs/0201.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Roast Beef of Old England\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Richard Leveridge (1670–1758)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Separation.ly",
+		"file": "lilypond-songs/0202.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Separation\"}}",
+		"composer0": "\\markup\\oldStyleNum\"J. C. Engelbrecht, 1857\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Sidewalks of New York.ly",
+		"file": "lilypond-songs/0203.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Sidewalks of New York\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Charles B. Lawlor (1852–1925)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Spacious Firmament on High.ly",
+		"file": "lilypond-songs/0204.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Spacious Firmament on High\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Franz Josef Haydn (1732–1809)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Tailor and the Mouse.ly",
+		"file": "lilypond-songs/0205.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Tailor and the Mouse\"}}",
+		"composer0": "\\markup\\oldStyleNum\"English Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Vicar of Bray.ly",
+		"file": "lilypond-songs/0206.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The Vicar of Bray\"}}",
+		"composer0": "\\markup\\oldStyleNum\"17th Century English Folk Song\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The Waits.ly",
+		"file": "lilypond-songs/0207.mid",
+		"title0": "\" \"",
+		"composer0": "\\markup\\oldStyleNum\"Jeremiah Savile, 1667\""
+	},
+	{
+		"ly": "lilypond-songs/ly/The bell doth toll.ly",
+		"file": "lilypond-songs/0208.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The bell doth toll\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(Round)\"}}"
+	},
+	{
+		"ly": "lilypond-songs/ly/The criminal cried.ly",
+		"file": "lilypond-songs/0209.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"The criminal cried\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Arthur Sullivan (1842–1900)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/There’s Music in the Air.ly",
+		"file": "lilypond-songs/0210.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"There’s Music in the Air\"}}",
+		"composer0": "\\markup\\oldStyleNum\"George Frederick Root (1820–1895)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Tit-Willow.ly",
+		"file": "lilypond-songs/0211.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Tit-Willow\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Arthur Sullivan (1842–1900)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/To Phœbe.ly",
+		"file": "lilypond-songs/0212.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"To Phœbe\"}}",
+		"composer0": "\\markup\\oldStyleNum\"John Frederick Bridge (1844-1924)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Tramp! Tramp! Tramp!.ly",
+		"file": "lilypond-songs/0213.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Tramp! Tramp! Tramp!\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"The Prisoner’s Hope\"}}",
+		"composer0": "\\markup\\oldStyleNum\"George Frederick Root (1825–1895)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Trust.ly",
+		"file": "lilypond-songs/0214.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Trust\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Johann Rudolf Zumsteeg (1760–1802)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Uist Tramping Song.ly",
+		"file": "lilypond-songs/0215.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Uist Tramping Song\"}}",
+		"composer0": "\\markup\\oldStyleNum\"John R. Bannerman\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Vive L’Amour.ly",
+		"file": "lilypond-songs/0216.mid",
+		"title0": "\" \""
+	},
+	{
+		"ly": "lilypond-songs/ly/We Sing the Praise of Him who Died.ly",
+		"file": "lilypond-songs/0217.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"We Sing the Praise of Him who Died\"}}",
+		"composer0": "\\markup\\oldStyleNum\\concat{\"From William Gardiner’s \" \\italic \"Sacred Melodies\" \", 1815\"}"
+	},
+	{
+		"ly": "lilypond-songs/ly/Westering Home.ly",
+		"file": "lilypond-songs/0218.mid",
+		"title0": "\" \"",
+		"composer0": "\\markup\\oldStyleNum\"Hugh S. Roberton\""
+	},
+	{
+		"ly": "lilypond-songs/ly/When I go out of door.ly",
+		"file": "lilypond-songs/0219.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"When I go out of door\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Arthur Sullivan (1842–1900)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/When I in pain and sorrow moan.ly",
+		"file": "lilypond-songs/0220.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"When I in pain and sorrow moan\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Burkard Waldis (1490–1556)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/When Jesus Wept.ly",
+		"file": "lilypond-songs/0221.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"When Jesus Wept\"}}",
+		"subtitle0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #12.5 \\smallCapsOldStyle\"(Round)\"}}",
+		"composer0": "\\markup\\oldStyleNum\"William Billings (1746–1800)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/When You and I Were Young, Maggie.ly",
+		"file": "lilypond-songs/0222.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"When You and I Were Young, Maggie\"}}",
+		"composer0": "\\markup\\oldStyleNum\"James Austin Butterfield (1837–1891)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Where There’s a Will There’s a Way.ly",
+		"file": "lilypond-songs/0223.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Where There’s a Will There’s a Way\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Charles Edward Pollock\""
+	},
+	{
+		"ly": "lilypond-songs/ly/Who Would Not Fight for Freedom.ly",
+		"file": "lilypond-songs/0224.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"Who would not fight for freedom?\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Old Scotch Air\""
+	},
+	{
+		"ly": "lilypond-songs/ly/With Horse and Hound.ly",
+		"file": "lilypond-songs/0225.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"With Horse and Hound\"}}",
+		"composer0": "\\markup\\oldStyleNum\"Alfred J. Caldicott (1842–1897)\""
+	},
+	{
+		"ly": "lilypond-songs/ly/’Twere vain to tell.ly",
+		"file": "lilypond-songs/0226.mid",
+		"title0": "\\markup{\\override #'(font-name . \"Garamond Premr Pro Smdb Subh\"){ \\abs-fontsize #18 \\smallCapsOldStyle\"’Twere Vain to tell\"}}",
+		"composer0": "\\markup\\italic \"Swiss Air\""
+	}
+]

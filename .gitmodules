@@ -1,0 +1,27 @@
+[submodule "vendor/ABC_TuneBooks"]
+	path = vendor/ABC_TuneBooks
+	url = https://github.com/Gubbledenut/ABC_TuneBooks
+[submodule "vendor/Lieder"]
+	path = vendor/Lieder
+	url = https://github.com/OpenScore/Lieder
+[submodule "vendor/StringQuartets"]
+	path = vendor/StringQuartets
+	url = https://github.com/OpenScore/StringQuartets
+[submodule "vendor/lilypond-songs"]
+	path = vendor/lilypond-songs
+	url = https://github.com/bbloomf/lilypond-songs
+[submodule "vendor/music-abc"]
+	path = vendor/music-abc
+	url = https://github.com/econrad003/music-abc
+[submodule "vendor/tunebook-abc"]
+	path = vendor/tunebook-abc
+	url = https://github.com/jw35/tunebook-abc
+[submodule "vendor/python-ly"]
+	path = vendor/python-ly
+	url = https://github.com/frescobaldi/python-ly.git
+[submodule "vendor/croma"]
+	path = vendor/croma
+	url = https://github.com/ro-ag/croma
+[submodule "vendor/mutopia"]
+	path = vendor/mutopia
+	url = https://github.com/MutopiaProject/MutopiaProject
