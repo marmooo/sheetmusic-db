@@ -26,6 +26,14 @@ deno run -A tools/generate_mutopia_midi.ts --workers "${MUTOPIA_WORKERS:-4}"
 # 1e. Mutopia のスコア索引 json（.mid の有無を反映するため generate の後に呼ぶ）。
 deno run -A tools/extract_mutopia.ts
 
+# 1f. OpenScore Orchestra（配布元: https://github.com/markGotham/hauptstimme）:
+#     注釈（赤 lyric = 主旋律の指定、ライセンスが本体と異なる）を除いた .mxl を
+#     docs/mxl/OpenScoreOrchestra へ、その .mxl から MuseScore で .mid を
+#     docs/mid/OpenScoreOrchestra へ。索引 vendor/OpenScoreOrchestra.json もここで
+#     書き換える。冪等（生成済みはスキップ、--force で再生成）。mscore が無い環境では
+#     .mxl だけ作られる。
+deno run -A tools/build_openscore_orchestra.ts --workers "${OPENSCORE_ORCHESTRA_WORKERS:-3}"
+
 # 2. MusicXML (.mxl) for ABC-sourced works only (idempotent; failures are
 #    logged to mxl-failures.log and do not abort the build).
 #    LilyPond-sourced collections (mutopia, lilypond-songs) are MIDI-only:

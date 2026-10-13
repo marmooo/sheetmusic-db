@@ -114,6 +114,21 @@ function canonicalize(ci: ComposerInfo | undefined): ComposerInfo | undefined {
   return { composer: hit.composer, born: hit.born ?? ci.born, died: hit.died ?? ci.died };
 }
 
+/** 姓（最後の語）だけで「同じ人物か」を判定する。略記ゆれを拾うため
+ *  ピリオドを空白扱いにし、分解ダイアクリティカルを落として比較する
+ *  （実測: "G.F.Händel" ↔ "George Frideric Handel"）。 */
+function personLastName(name: string): string {
+  const folded = name.replace(/\./g, " ").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const tokens = folded.split(/\s+/).filter(Boolean);
+  return tokens[tokens.length - 1] ?? "";
+}
+
+function samePersonName(a: string, b: string): boolean {
+  const x = personLastName(a);
+  const y = personLastName(b);
+  return x.length > 0 && x === y;
+}
+
 // ---------------------------------------------------------------------------
 // header → エントリ
 // ---------------------------------------------------------------------------
@@ -215,6 +230,17 @@ function buildEntry(
     // 素のフィールドから引いたときは表記ゆれを正規化する。
     // （実測: 同じ GossecFJ で "François-Joseph GOSSEC" と "…Gossec" が混在）
     composer = canonicalize(parsePlainComposer(fields.get("composer") ?? ""));
+    // .ly の composer は "D.Buxtehude" / "G.F.Händel" のような略記のまま**生没年を
+    // 持たない**ことがある（実測 113 件）。Mutopia の ftp では第 1 コンポーネントが
+    // composer コード（例: BuxtehudeD）なので、同じ人物と確認できる限りそこから
+    // 正規表記と生没年を補う。生没年が著作権判定（build.js の filterCopyright）に
+    // 使われる以上、略記のまま放置すると判定をすり抜けてしまうため。
+    if (composer && !composer.born && !composer.died) {
+      const info = table.get(rel.split("/")[0]);
+      if (info?.composer && samePersonName(composer.composer, info.composer)) {
+        composer = { composer: info.composer, born: info.born, died: info.died };
+      }
+    }
   }
   if (!composer?.composer) {
     // \header を一切持たないパートファイルがある（実測 226 件。BWV1002 の

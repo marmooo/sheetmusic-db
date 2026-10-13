@@ -64,9 +64,21 @@ async function runCapture(
   }
 }
 
+/** `--version` が exit 0 になるか。AppImage は環境の状況で一度失敗することが
+ *  ある（実測: 同じ AppImage を続けて叩くと code 0 / タイムアウトが混ざる）ので、
+ *  少し待ってから再試行する。 */
 async function probeVersion(cmd: string[], env: Record<string, string>) {
-  const r = await runCapture([...cmd, "--version"], { env, timeoutMs: PROBE_TIMEOUT_MS });
-  return r !== "timeout" && r !== "error" && r.code === 0;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    if (attempt) await new Promise((r) => setTimeout(r, 1_000 * attempt));
+    const r = await runCapture([...cmd, "--version"], { env, timeoutMs: PROBE_TIMEOUT_MS });
+    if (r !== "timeout" && r !== "error" && r.code === 0) return true;
+  }
+  return false;
+}
+
+/** AppImage から展開した AppRun の場所（初回だけ `--appimage-extract` する）。 */
+function appRunFor(root: string, appimage: string): string {
+  return join(root, EXTRACT_CACHE, basename(appimage).replace(/\.AppImage$/, ""), "squashfs-root", "AppRun");
 }
 
 function which(name: string): string | null {
@@ -85,32 +97,44 @@ function which(name: string): string | null {
 /** mscore の実行コマンド（argv 先頭を含む list）を返す。無ければ null。 */
 async function findMscore(root: string): Promise<Runner | null> {
   const env = baseEnv();
-  const explicit = Deno.env.get("MSCORE");
-  const candidates: (string | null)[] = [];
-  if (explicit) candidates.push(which(explicit));
-  for (const name of MSCORE_NAMES) candidates.push(which(name));
-  // tools/ 配下の AppImage（名前の新しい順）
+  const images: string[] = [];
+  // tools/ 配下の AppImage
   try {
     for await (const e of Deno.readDir(join(root, "tools"))) {
       if (e.isFile && e.name.endsWith(".AppImage")) {
-        candidates.push(join(root, "tools", e.name));
+        images.push(join(root, "tools", e.name));
       }
     }
   } catch { /* no tools dir */ }
 
+  const candidates: string[] = [];
+  const explicit = Deno.env.get("MSCORE");
+  if (explicit) {
+    const p = which(explicit);
+    if (p) candidates.push(p);
+  }
+  for (const name of MSCORE_NAMES) {
+    const p = which(name);
+    if (p) candidates.push(p);
+  }
+  // 展開済みの AppRun は FUSE を通らず起動も速いので最優先にする
+  for (const img of images) {
+    const apprun = appRunFor(root, img);
+    if (existsSync(apprun)) candidates.push(apprun);
+  }
+  for (const img of images) candidates.push(img);
+
   for (const cand of candidates) {
-    if (!cand) continue;
     if (await probeVersion([cand], env)) return { cmd: [cand], env };
     // AppImage は直接実行できない場合がある → 展開して AppRun を試す
     if (cand.endsWith(".AppImage") && existsSync(cand)) {
-      const cache = join(root, EXTRACT_CACHE, basename(cand).replace(/\.AppImage$/, ""));
-      const apprun = join(cache, "squashfs-root", "AppRun");
+      const apprun = appRunFor(root, cand);
       if (!existsSync(apprun)) {
         console.log(`extracting ${basename(cand)} (first run only) ...`);
-        Deno.mkdirSync(cache, { recursive: true });
+        Deno.mkdirSync(dirname(apprun), { recursive: true });
         const r = await runCapture([cand, "--appimage-extract"], {
           env,
-          cwd: cache,
+          cwd: dirname(apprun),
           timeoutMs: PROBE_TIMEOUT_MS * 5,
         });
         if (r === "timeout" || r === "error" || r.code !== 0) continue;

@@ -75,14 +75,18 @@ function getCollections() {
   data.forEach((datum) => {
     collections.set(datum.id, datum);
   });
-  return collections;
+  return { collections, data };
 }
 
-const collections = getCollections();
+const { collections, data: collectionList } = getCollections();
 const jsonFiles = [
   // mutopia は旧 crawl の vendor/mutopia/list.json を廃し、.ly から直接作った
   // vendor/mutopia.json を読む（生成: tools/extract_mutopia.ts）。
   "vendor/mutopia.json",
+  // OpenScore Orchestra（上流: markGotham/hauptstimme）は
+  // tools/build_openscore_orchestra.ts が注釈を抜いた .mxl と .mid を作りながら
+  // この索引も書き換える（音の出ない .mid は載せない）。
+  "vendor/OpenScoreOrchestra.json",
   "vendor/lilypond-songs.json",
   "vendor/music-abc.json",
   "vendor/tunebook-abc.json",
@@ -119,3 +123,15 @@ jsonFiles.forEach((jsonFile) => {
   Deno.mkdirSync(`docs/mxl/json/${dir}`, { recursive: true });
   Deno.writeTextFileSync(`docs/mxl/json/${dir}/list.json`, mxlResult);
 });
+
+// 6. コレクション索引のツリー別コピー。docs/mid は全件、docs/mxl は実物の
+//    .mxl があるコレクションだけ（MIDI 専用の mutopia / lilypond-songs は除く）。
+//    docs/collections.json を直したら再 build すること。
+Deno.writeTextFileSync(
+  "docs/mid/collections.json",
+  JSON.stringify(collectionList, null, "\t") + "\n",
+);
+Deno.writeTextFileSync(
+  "docs/mxl/collections.json",
+  JSON.stringify(collectionList.filter((d) => existsSync(`docs/mxl/${d.id}`)), null, "\t") + "\n",
+);

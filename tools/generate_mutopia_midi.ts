@@ -904,6 +904,129 @@ function initialTempoUs(smf: Smf): number | null {
 }
 
 // ---------------------------------------------------------------------------
+// 二重 \midi による重複出力の除去
+// ---------------------------------------------------------------------------
+
+/**
+ * ノート内容の署名（テンポ値などメタは含めない＝重複判定専用）。
+ *
+ * LilyPond は 1 つの `\score` に `\midi` が2つあると、同じ音楽を**テンポ違いの
+ * 2ファイル**として出力する（実測: `\midi {}` + `\midi {\tempo 4=160}` で
+ * `t.midi` 60BPM / `t-1.midi` 160BPM、ノートは完全一致）。
+ *
+ * Mutopia の一部テンプレート（`part.ily` 等）は
+ * `\score { \include \instrument ... \include \incmidi }` と `\midi` を
+ * リテラルで書かず include 経由で持つ。前処理の `\midi { }` 注入はリテラルの
+ * `\midi` しか見ないので、ここで二重になり（実測: Mendelssohn O42 の corni.ly
+ * は 4 楽章なのに 8 ファイル）、楽章番号までずれていた。
+ */
+function noteSignature(smf: Smf): string {
+  const parts: string[] = [];
+  for (const t of smf.tracks) {
+    for (const e of t) {
+      const st = e.bytes[0];
+      if ((st & 0xf0) === 0x90 && e.bytes.length >= 3 && e.bytes[2] > 0) {
+        parts.push(`${e.tick}:${st & 0x0f}:${e.bytes[1]}:${e.bytes[2]}`);
+      }
+    }
+    parts.push("|");
+  }
+  return parts.join(",");
+}
+
+/**
+ * 連続して署名が一致する区間を1つに畳んだ「残す index」を返す。
+ *
+ * 残すのは「テンポが明示されている最後の1つ」＝ソース側の `\include` が持つ
+ * `\midi`（先頭に注入した `\midi { }` は既定の 60 BPM になる）。明示が1つも
+ * 無ければ最後の1つ。テンポ値は署名に含めないので、既定と明示が食い違っても
+ * 一致として検出できる。
+ */
+function dedupKeep(cands: { smf: Smf; sig: string }[]): number[] {
+  const keep: number[] = [];
+  let i = 0;
+  while (i < cands.length) {
+    let j = i;
+    while (j + 1 < cands.length && cands[j + 1].sig === cands[j].sig) j++;
+    if (j === i) keep.push(i);
+    else {
+      let pick = j;
+      for (let k = j; k >= i; k--) {
+        if (initialTempoUs(cands[k].smf) !== 1_000_000) {
+          pick = k;
+          break;
+        }
+      }
+      keep.push(pick);
+    }
+    i = j + 1;
+  }
+  return keep;
+}
+
+/** `<stem>.mid` / `<stem>.m2.mid` … を番号順に並べて返す（無ければ空）。 */
+function movementFiles(dir: string, stem: string): { idx: number; name: string }[] {
+  const out: { idx: number; name: string }[] = [];
+  const re = new RegExp(`^${stem.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\.m(\\d+)\\.mid$`);
+  try {
+    for (const e of Deno.readDirSync(dir)) {
+      if (!e.isFile || !e.name.endsWith(".mid")) continue;
+      if (e.name === `${stem}.mid`) out.push({ idx: 1, name: e.name });
+      else {
+        const m = e.name.match(re);
+        if (m) out.push({ idx: Number(m[1]), name: e.name });
+      }
+    }
+  } catch {
+    return [];
+  }
+  return out.sort((a, b) => a.idx - b.idx);
+}
+
+/**
+ * 既出力ファイルから二重 \midi の重複を除去し、連番を詰め直す（冪等）。
+ *
+ * 生成をスキップする経路でも必ず通る。変更がなければ何もしない。
+ * 除去した冗長ファイル数を返す。
+ */
+async function dedupExisting(relNoExt: string): Promise<number> {
+  const dir = join(OUT_ROOT, dirname(relNoExt));
+  const stem = basename(relNoExt);
+  const files = movementFiles(dir, stem);
+  if (files.length < 2) return 0;
+  const cands: { name: string; smf: Smf; sig: string }[] = [];
+  for (const f of files) {
+    try {
+      const smf = parseSmf(Deno.readFileSync(join(dir, f.name)));
+      if (countNoteOns(smf) === 0) continue;
+      cands.push({ name: f.name, smf, sig: noteSignature(smf) });
+    } catch {
+      return 0; // 1つでも壊れていたら触らない（生成側が正しく作り直す）
+    }
+  }
+  if (cands.length < 2) return 0;
+  const keepSet = new Set(dedupKeep(cands));
+  const kept = cands.filter((_, i) => keepSet.has(i));
+  const drop = cands.filter((_, i) => !keepSet.has(i));
+  // 連番がすでに 1..n で詰まっており、削除も無いなら何もしない
+  if (drop.length === 0 && kept.every((c, i) => c.name === (i === 0 ? `${stem}.mid` : `${stem}.m${i + 1}.mid`))) {
+    return 0;
+  }
+  // 1) 残すものを一時名へ（名前衝突を避ける）
+  for (let i = 0; i < kept.length; i++) {
+    await Deno.rename(join(dir, kept[i].name), join(dir, `${stem}.__dedup${i}.mid`));
+  }
+  // 2) 重複分を削除
+  for (const c of drop) await Deno.remove(join(dir, c.name)).catch(() => {});
+  // 3) 連番を詰め直す
+  for (let i = 0; i < kept.length; i++) {
+    const to = i === 0 ? `${stem}.mid` : `${stem}.m${i + 1}.mid`;
+    await Deno.rename(join(dir, `${stem}.__dedup${i}.mid`), join(dir, to));
+  }
+  return drop.length;
+}
+
+// ---------------------------------------------------------------------------
 // 変換
 // ---------------------------------------------------------------------------
 
@@ -1014,10 +1137,25 @@ async function convertOne(job: Job, force: boolean): Promise<string | null> {
       }
       return reason;
     }
-    if (parts.length > job.expected) {
+    // 出力をまとめて読み、無音の \score（扉絵・目次・音を生まないもの）を除く。
+    const cands: { smf: Smf; sig: string }[] = [];
+    for (const p of parts) {
+      if (Deno.statSync(p).size === 0) return `empty .midi: ${basename(p)}`;
+      const smf = parseSmf(Deno.readFileSync(p));
+      if (countNoteOns(smf) === 0) continue;
+      cands.push({ smf, sig: noteSignature(smf) });
+    }
+    // 1 \score に \midi が二重だと LilyPond は同じ音楽を2ファイル出す（テンポ違い）。
+    // これを畳まないと楽章番号がずれる（実測: Mendelssohn O42 の corni.ly は
+    // 4 楽章なのに 8 ファイル、m2 が m1 の重複だった）。
+    const keep = dedupKeep(cands);
+    if (keep.length === 0) {
+      return `all ${parts.length} .midi have 0 notes (${parts.length}/${job.expected} .midi, exit=${code})`;
+    }
+    if (keep.length > job.expected) {
       // 想定より多い＝ scheme 関数の中で \score が展開されている等
       // （実測: BWV36b の \singleInstScore）。欠落ではないので警告のみ。
-      const k = `${job.main.rel} expected=${job.expected} got=${parts.length}`;
+      const k = `${job.main.rel} expected=${job.expected} got=${keep.length}`;
       overCount.set(k, (overCount.get(k) ?? 0) + 1);
     }
     // 1 \score = 1 .midi が lilypond の出力。ここでは**連結しない**。全楽章を1本に
@@ -1034,8 +1172,10 @@ async function convertOne(job: Job, force: boolean): Promise<string | null> {
       const stem = basename(relNoExt);
       try {
         for (const e of Deno.readDirSync(dir)) {
-          if (!e.isFile || !e.name.startsWith(stem + ".m")) continue;
-          if (/^\.m\d+\.mid(\.tmp)?$/.test(e.name.slice(stem.length))) {
+          if (!e.isFile || !e.name.startsWith(stem)) continue;
+          const rest = e.name.slice(stem.length);
+          // 楽章ファイルと、途中で中断された二重 \midi 除去の一時ファイル
+          if (/^\.m\d+\.mid(\.tmp)?$/.test(rest) || /^\.__dedup\d+\.mid$/.test(rest)) {
             await Deno.remove(join(dir, e.name)).catch(() => {});
           }
         }
@@ -1049,11 +1189,8 @@ async function convertOne(job: Job, force: boolean): Promise<string | null> {
     const fixUs = fixWords === null ? null : bpmFromTempoWords(fixWords);
 
     let written = 0;
-    for (const p of parts) {
-      if (Deno.statSync(p).size === 0) return `empty .midi: ${basename(p)}`;
-      const smf = parseSmf(Deno.readFileSync(p));
-      // 無音の \score（扉絵・目次・音を生まない \score）は書き出さない。
-      if (countNoteOns(smf) === 0) continue;
+    for (const i of keep) {
+      const smf = cands[i].smf;
       if (fixUs !== null && initialTempoUs(smf) === 1_000_000) {
         applyTempoFix(smf, Math.round(60e6 / fixUs));
       }
@@ -1065,9 +1202,6 @@ async function convertOne(job: Job, force: boolean): Promise<string | null> {
       await Deno.writeFile(tmp, bytes);
       await Deno.rename(tmp, outDst);
       written++;
-    }
-    if (written === 0) {
-      return `all ${parts.length} .midi have 0 notes (${parts.length}/${job.expected} .midi, exit=${code})`;
     }
     return null;
   } finally {
@@ -1257,6 +1391,8 @@ async function main(): Promise<number> {
 
   let ok = 0;
   let skip = 0;
+  /** 既出力から除去した二重 \midi の重複ファイル数 */
+  let deduped = 0;
   let fail = 0;
   let next = 0;
   const failures: string[] = [];
@@ -1277,6 +1413,10 @@ async function main(): Promise<number> {
       const relNoExt = job.main.rel.slice(0, -3);
       const dst = join(OUT_ROOT, relNoExt + ".mid");
       if (!force && existsSync(dst) && Deno.statSync(dst).size > 0) {
+        // 既出力にも二重 \midi の重複が残っていればここで詰め直す（冪等・変更なしなら無言）。
+        // await を含む式を += に入れると他 worker の更新を上書きするので分ける。
+        const n = await dedupExisting(relNoExt);
+        deduped += n;
         skip++;
         report();
         continue;
@@ -1316,6 +1456,7 @@ async function main(): Promise<number> {
   }
   log(
     `generate_mutopia_midi: ok ${ok}, failed ${fail}, skipped ${skip}` +
+      (deduped ? `, deduped ${deduped} duplicate .mid` : "") +
       (failures.length ? `, details in ${failLog}` : ""),
   );
   return 0;
