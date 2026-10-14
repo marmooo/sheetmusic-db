@@ -87,6 +87,10 @@ const jsonFiles = [
   // tools/build_openscore_orchestra.ts が注釈を抜いた .mxl と .mid を作りながら
   // この索引も書き換える（音の出ない .mid は載せない）。
   "vendor/OpenScoreOrchestra.json",
+  // humdrum-polish-scores（ポーランド図書館の Humdrum スコア）は
+  // tools/build_humdrum_polish.ts が sic 訂正版の .mid/.mxl とこの索引を書く
+  //（音の出ない .mid は載せない。生没年は各ファイルの !!!CDT から）。
+  "vendor/humdrum-polish-scores.json",
   "vendor/lilypond-songs.json",
   "vendor/music-abc.json",
   "vendor/tunebook-abc.json",

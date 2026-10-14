@@ -21,6 +21,10 @@ git submodule update --init --recursive
 | `vendor/lilypond-songs` | LilyPond 楽譜（**midi のみ採用**） |
 | `vendor/mutopia` | Mutopia 楽譜（**midi のみ採用**。`ftp/` 配下の `.ly` から MIDI を生成。`unfinished/` は処理対象外） |
 | `vendor/hauptstimme` | OpenScore Orchestra コーパス（交響曲・Mass など。配布元リポジトリ名のまま `vendor/hauptstimme`。**注釈を抜いた mxl ＋ midi を採用**） |
+| `vendor/humdrum-polish-scores` | ポーランドの図書館所蔵スコア（Humdrum **kern、約 8,900 曲、CC-BY-4.0。**mxl ＋ midi を採用**） |
+| `vendor/humlib` | Humdrum ツール集（`sic`＝sic 訂正の適用、`shed`＝spine 整形）。上流の makeMidi と同じ工程に必要 |
+| `vendor/humextra` | Humdrum ツール集（`hum2xml`＝**kern → MusicXML 変換に必須**） |
+| `vendor/verovio` | 記譜法レンダラ（`verovio`＝**kern → MIDI 変換に必須**。リソースも同梱） |
 | `vendor/python-ly` | python-ly（`ly-to-musicxml` が xml-export.ily を解決するために使用） |
 | `vendor/croma` | ABC → MusicXML 変換ツール（`cargo build --release` が必要） |
 
@@ -39,10 +43,13 @@ sh build.sh
    ＋ スコア索引 json 再生成（`tools/extract_mutopia.ts` → `vendor/mutopia.json`）
 4. OpenScore Orchestra（`vendor/hauptstimme` から取得）の `.mxl`（注釈抜き）と
    `.mid` 生成（`tools/build_openscore_orchestra.ts` → `docs/{mxl,mid}/OpenScoreOrchestra/`）
-5. ABC 系の `.mxl` 生成（`tools/build_mxl.py`）
-6. JSON ツリー生成（`docs/mid/json`・`docs/mxl/json`）
-7. MIDI 由来の注釈（time / difficulty / bpm / instruments）
-8. 作曲者名の en/ja ローカライズ
+5. humdrum-polish-scores（`vendor/humdrum-polish-scores`）の `.mid` と `.mxl` 生成
+   （`tools/build_humtools.sh` で vendor 内に sic/shed/hum2xml/verovio をビルド →
+   `tools/build_humdrum_polish.ts` → `docs/{mxl,mid}/humdrum-polish-scores/`）
+6. ABC 系の `.mxl` 生成（`tools/build_mxl.py`）
+7. JSON ツリー生成（`docs/mid/json`・`docs/mxl/json`）
+8. MIDI 由来の注釈（time / difficulty / bpm / instruments）
+9. 作曲者名の en/ja ローカライズ
 
 ### mutopia の `.mid` 生成について
 
@@ -200,11 +207,119 @@ sh build.sh
 - 実測は全 96 曲が変換成功。最短 2 秒は Brandenburg Concerto No.3 の第 2 楽章
   （和音 2 発の本物の短さ）、合計 693 分・中央値 5 分 44 秒・最長 23 分 58 秒。
 
+### humdrum-polish-scores（`vendor/humdrum-polish-scores`）の取り込みについて
+
+- コレクション id は **`humdrum-polish-scores`**（`docs/{mxl,mid}/humdrum-polish-scores/`、
+  索引は `vendor/humdrum-polish-scores.json`）。配布元
+  https://github.com/pl-wnifc/humdrum-polish-scores は、 Chopin Institute（NIFC）の
+  「Heritage of Polish Music in Open Access」プロジェクト（polishscores.org）の
+  スコア転写を Humdrum 形式で公開したもの（Lead: Marcin Konik / 技術 Lead:
+  Craig Stuart Sapp、**CC-BY-4.0**、DOI: 10.5281/zenodo.7118989）。
+  転写物が CC-BY なので**帰属表示が必須** — `docs/collections.json` の
+  maintainer / web / license、mxl 内の `<rights>`（`!!!YEC`＝Copyright NIFC と
+  `!!!YEM`＝CC-BY-4.0）、本 README で明示する。原資料スキャンは各図書館の所蔵。
+- 対象は **8,918 曲**（RISM シグルム＝図書館ごとに 1 ディレクトリ、25 シグルム。
+  最大は pl-kk 2,233・pl-wtm 1,604・pl-cz 1,377・pl-sa 1,397 曲）。
+  形式は Humdrum `**kern`（歌詞 `**text`・強弱 `**dynam`・指法 `**fing` の
+  spine を併せ持つ）。
+- 上流は**外交的版**（原資料の誤りをそのまま保持し、正すべき箇所を `LO:SIC` に
+  併記）で配布している。上流 README の `makeMidi` と同じ工程で変換する:
+  1. `sic -s`（humlib）で sic 訂正を適用
+  2. `shed -ke 's/^(rep|tremolo)$//I; s/yy//g'`（humlib）で rep / tremolo spine の
+     除去と `**kernyy` → `**kern` の修正
+  3. `verovio --stdin -t midi` で `.mid`（verovio）
+  4. `hum2xml`（humextra）で MusicXML → `.mxl`
+- **変換に失敗した曲は 4 段階で作り直す**: 転写由来の壊れトークン（音名なしトークン・
+  音名なしグレースノート・special rhythm を含む無音名トークン・`yy` 編集訂正
+  マーカー・破損した null トークン・未対応の反復バーライン・`*>` セクション記号・
+  和音の末尾スペース）は hum2xml を exit(1)（`Divisions error` 等）、verovio を
+  セグフォルト（exit=139）や無音 MIDI に追いやる。`sanitizeKern`
+  （tools/build_humdrum_polish.ts 内、**kern 列だけを spine 追跡して修復）を
+  用いて **sic 訂正版 → 壊れトークン修復版 → 外交的版（元データ）→ 外交的版＋
+  壊れトークン修復** の順に試し、変換できるまで落とさない。sic 訂正自体が
+  running status を崩してリズム整合エラーを出す曲（訂正前は正常）は 4 段階目で
+  救済される。全曲の実績は **.mxl 8,918 曲（欠落 0）**、**.mid 8,917 曲
+  （残り 1 曲は下記の時系列修復不能で mxl-only）**。
+- **humextra の `HumdrumFile::findlcm` に int32 中間オーバーフロー修正を当てる**:
+  lcm 計算の途中式 `(a/GCD)*b` が int32 で溢れて `Divisions error` になる曲が
+  5 曲あった。`tools/patches/humextra-findlcm.patch` を `tools/build_humtools.sh`
+  がビルド前に冪等適用する（適用済みソースでは何もしない）。
+- 変換ツール（sic / shed / hum2xml / verovio）は **`tools/build_humtools.sh` が
+  `vendor/` の中にビルドする**（システムへは入れない。cmake / make / g++ が必要。
+  成果物は各サブモジュール内、ログは `vendor/.humtools-build.log`）。
+  ビルドに失敗しても build.sh は止まらず、verovio 無しの環境では `.mxl` のみ
+  生成して警告を出す。
+- パスは `docs/{mxl,mid}/humdrum-polish-scores/<RISMシグルム>/<上流のbasename>.mid|.mxl`
+  （上流のファイル名は 8,918 件すべて一意でシグルム接頭辞を持つので、そのまま採用）。
+- 索引のメタデータは各ファイルの参照レコードから取り出す:
+  - `!!!COM` → composer（`Zieleński, Mikołaj` → `Mikołaj Zieleński` に整形）
+  - `!!!CDT` → born / died（`~1550-~1615`、`1532/1533-1585/08/30`、
+    `-1752/02/17` などの書式を各側の最初の 4 桁として読む）
+  - `!!!GTL` + `!!!OTL` + `!!!OMV` → title（`作品名 (楽章番号). 楽章名`。
+    OTL が既に `II. Romance` のように番号で始まる場合は番号を重ねない）
+  - `!!!PDT` → date、`!!!URL-scan` → source（原資料スキャンの URL。
+    `@EN{…}` の注釈は切り捨てる）
+- **全 8,918 曲が `!!!CDT` を持つ**（うち 2,722 曲は空＝Anonim 等の無名作）。
+  サイト共通の `filterCopyright`（没年 1925 以降は除外）がそのまま効き、
+  実測で **485 曲が索引から外れる**（Paderewski 1941 没 140 曲・
+  Walczyński 1937 没 106 曲・Stojowski 1946 没 34 曲・Szymanowski 1937 没
+  31 曲・Różycki 1953 没 27 曲・Joteyko 1932 没 26 曲 ほか。没年が無いが
+  生年だけ判明する 5 曲も、没年を確認できないため保守的に除外）。
+  CDT が空の無名作品は生没年なし＝上流の宣言に従って残す。
+- mxl は MusicXML 2.0。参考レコードは XML コメントとして全件保持され、さらに
+  作曲者・題名・ライセンスを `<identification>` / `<work>` として注入してある
+  （MuseScore で開けることを確認済み）。`*I""…` 由来のパート名の先頭クォートは落とす。
+- 冪等（生成済みはスキップ、`--force` で作り直し）。**音の出ない MIDI は残さず
+  索引にも載せない**。失敗は `humdrum-failures.log` に記録されビルドは止まらない。
+- **mxl ↔ MIDI の突合検査**: 両方が揃った曲について MusicXML の実音ノート数と
+  MIDI の note-on 数を比べ、`xml > midi × 1.6` かつ差が 100 音を超える曲は
+  verovio が途中で切れているとみなす。いったん壊れトークン修復版で作り直して
+  再検査し、なお駄目なら **.mid を削除して索引から載せない**（mxl は残す）。
+  正常曲の実測は中央値 1.00・95% 点 1.03 で、リピート展開は MIDI 側が増える
+  方向に効くので下限側は検査しない。生成済みのペアも再実行のたびに再検査される。
+- **MIDI の時系列健全性検査**: sic 訂正が running status を崩す曲は、verovio も
+  エラーを出さずに時系列の壊れた MIDI を作る（末尾に数時間〜数十時間の tail が
+  付き、注釈の time が `347:37` になる・difficulty 0 で索引から落ちる）。
+  「再生時間 30 分超 × 音密度 1.5 音/秒未満」で壊れとみなし、外交的版＋壊れ
+  トークン修復のテキストで作り直す（実績 110 曲、`172 分 → 3.4 分` 等）。
+  それでも直らなければ **.mid を削除して mxl-only にする**。修復不能は
+  sowinski `Mazepa op.75` の 1 曲（sic 版は時系列がドリフトし、外交的版は
+  verovio がセグフォルトする＝ソース構造そのものに起因）。
+- **`!!ignore` 注記は尊重する**: コーパスの 14 曲にはデータ部に `!!ignore` 行が
+  あり、verovio はそこから先を変換しない（`!!Xignore` で解除。2019 年に
+  verovio 側で追加された仕組みで、未確定の領域を鳴らさないための注記）。
+  上流は MIDI を同梱していないので、上流の `bin/makeMidi` と同じ挙動になる。
+  それらの曲の短い MIDI は設計どおりなので突合検査の対象外。mxl は hum2xml が
+  コメントを無視するので全小節分入る。
+- **`*>` セクション記号は verovio の癖として知られる**: `*>A` / `*>B` と展開表
+  `*>[A.A]` があると verovio の ExpansionMap が解決に失敗して、MIDI が空
+  （note-on 0）や途中で切れる（無音 MIDI 22 曲・途中で切れて突合検査に掛かる曲
+  などで計 24 曲が該当）。フォールバックでセクション指定を平坦化して
+  書き出しどおりの一巡再生に直し、直後にもう一度同じ検証を通す。
+- **MIDI に失敗しても .mxl が在れば索引に残す**: `file` が `.mxl` で終わる
+  mxl-only エントリとして vendor 索引に入れる。build.js は mid 樹では .mid
+  のエントリだけ・mxl 樹では全件（.mid → .mxl への付け替え＋mxl-only）を拾う
+  ので、注釈（time / difficulty 等）は付かないが**譜面としてはサイトに載る**。
+  実績: 時系列修復の導入後、MIDI 失敗は sowinski `Mazepa op.75` の 1 曲のみ
+  （mxl-only）。mxl は全 8,918 曲が生成され、索引は全 8,918 曲を網羅する。
+- 手元だけ実行する場合:
+  ```sh
+  sh tools/build_humtools.sh                              # 初回のみ（ツールのビルド）
+  deno run -A tools/build_humdrum_polish.ts --limit 10    # 動作確認
+  deno run -A tools/build_humdrum_polish.ts --workers 3   # 全曲（nproc=4 で数時間）
+  ```
+- 作曲者名はコーパスの **441 名を `composer.tsv` に追加済み**（有名作曲者は
+  日本語読み、それ以外は `名前<TAB>名前`）。未登録だと localize.js が
+  `composer` を削除するので、名前を足したら行も足す。
+
 ## 必要環境
 
 - **deno** … メインツール一式（`tools/*.ts`・`build.js`・`annotation.js`・`localize.js`）
 - **python3** … ABC 系 mxl 生成（`tools/build_mxl.py`、python-ly 依存）と
   mutopia の `.ly` 書き換え（`tools/convert-ly-compat.py`＝LilyPond 同梱の `convert-ly` 実行）
+- **cmake / make / g++** … humdrum-polish-scores 用ツール（sic・shed・hum2xml・verovio）を
+  `vendor/` 内にビルドするとき（`tools/build_humtools.sh`。無い場合は該当ツールだけ
+  使えない＝`.mid` が生成されず警告で継続）
 - **LilyPond 2.24** … ABC 系 mxl 生成（`tools/build_mxl.py`）と
   **mutopia の `.mid` 生成に必須**（`lilypond` が PATH に必要。
   `apt install lilypond` 等。`LC_ALL=C` で実行するためログ判定が安定）

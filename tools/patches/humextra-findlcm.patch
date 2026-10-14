@@ -1,0 +1,31 @@
+HumdrumFile::findlcm の int32 中間オーバーフロー修正（sheetmusic-db 用ローカルパッチ）。
+
+    output = output * rhythms[i] / GCD(output, rhythms[i]);
+
+は左結合により (output * rhythms[i]) を先に計算するため、LCM の真の値が
+int32 に収まっていても途中経過が溢れて結果が化ける
+（例: 真 LCM 465585120 → 29359452 → hum2xml「Divisions error」で変換不能）。
+
+割り算を先に行う (a/g)*b は a*b/gcd(a,b) と数学的に同一で、結果が int32 に
+収まる限りは完全に等価（健康な 8,906 曲への影響ゼロ）。
+
+tools/build_humtools.sh がビルド前に冪等適用する（marker: sheetmusic-db patch）。
+
+diff --git a/src/HumdrumFile.cpp b/src/HumdrumFile.cpp
+index 548ce09..77cf9be 100644
+--- a/src/HumdrumFile.cpp
++++ b/src/HumdrumFile.cpp
+@@ -3094,7 +3094,12 @@ int HumdrumFile::findlcm(Array<int>& rhythms) {
+ 	}
+ 	int output = rhythms[0];
+ 	for (int i=1; i<rhythms.getSize(); i++) {
+-		output = output * rhythms[i] / GCD(output, rhythms[i]);
++		// sheetmusic-db patch: tools/patches/humextra-findlcm.patch
++		// a*b/GCD は (a*b) が先に int32 を溢れて LCM が壊れる
++		// (例: 真値 465585120 が 29359452 に化け Divisions error になる)
++		// ので割り算を先にする。(a/GCD)*b == a*b/GCD で、結果が int32 に
++		// 収まる限りは従来と完全に同一の値になる。
++		output = output / GCD(output, rhythms[i]) * rhythms[i];
+ 	}
+ 
+ 	return output;

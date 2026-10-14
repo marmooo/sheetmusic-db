@@ -25,3 +25,18 @@
 [submodule "vendor/mutopia"]
 	path = vendor/mutopia
 	url = https://github.com/MutopiaProject/MutopiaProject
+[submodule "vendor/hauptstimme"]
+	path = vendor/hauptstimme
+	url = https://github.com/markGotham/hauptstimme
+[submodule "vendor/humlib"]
+	path = vendor/humlib
+	url = https://github.com/craigsapp/humlib
+[submodule "vendor/verovio"]
+	path = vendor/verovio
+	url = https://github.com/rism-digital/verovio
+[submodule "vendor/humextra"]
+	path = vendor/humextra
+	url = https://github.com/craigsapp/humextra
+[submodule "vendor/humdrum-polish-scores"]
+	path = vendor/humdrum-polish-scores
+	url = https://github.com/pl-wnifc/humdrum-polish-scores
