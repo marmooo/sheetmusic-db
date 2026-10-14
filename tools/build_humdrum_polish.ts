@@ -1,14 +1,24 @@
 #!/usr/bin/env -S deno run -A
-/** build_humdrum_polish.ts — humdrum-polish-scores コーパスを取り込む。
+/** build_humdrum_polish.ts — humdrum 形式の NIFC コーパスを取り込む。
+ *   （`--collection` で対象を選ぶ。既定は humdrum-polish-scores）
  *
- *   コーパス: https://github.com/pl-wnifc/humdrum-polish-scores
+ *   コーパス A: https://github.com/pl-wnifc/humdrum-polish-scores
  *            （Heritage of Polish Music in Open Access / Narodowy Instytut
  *              Fryderyka Chopina、polishscores.org）
- *   形式: Humdrum **kern、約 8,900 曲（RISM シグルム別の図書館ごとに 1 ディレクトリ）
+ *   形式: Humdrum **kern、8,918 曲（RISM シグルム別の図書館ごとに 1 ディレクトリ）
  *   ライセンス: CC-BY-4.0（転写物。原資料スキャンは各図書館の所蔵）
  *
+ *   コーパス B: https://github.com/pl-wnifc/humdrum-chopin-first-editions
+ *            （First Editions of Fryderyk Chopin's Music / Chopin Institute、
+ *              chopinscores.org）
+ *   形式: Humdrum **kern、512 曲（kern/ がリポジトリ直下のフラット構造、全曲ショパン作）
+ *   ライセンス: CC-BY-4.0（帰属は LICENSE.txt の先頭 5 行。コレクションの
+ *              maintainer / web / license・mxl の <rights>・本 README で示す）
+ *
  * 上流は「外交的版」（原資料の誤りをそのまま保持し、sic 訂正を LO:SIC に持つ）で
- * 配布している。上流 README の makeMidi と同じ手順で変換する:
+ * 配布している。polish の上流 README の makeMidi と同じ手順で変換する
+ * （chopin-first-editions の上流 Makefile は hum2mid 経由だが、本ビルドは両
+ * コーパスを同じ工程に揃える）:
  *
  *   1. `sic -s`            … sic 訂正を適用（humlib）
  *   2. `shed -ke '…'`      … rep / tremolo spine の除去・`**kernyy` → `**kern`（humlib）
@@ -16,22 +26,26 @@
  *   4. `hum2xml`           … MusicXML 化（humextra）
  *
  * 注意: sic 訂正後のデータは hum2xml（humextra）が古い humdrum パーサのため
- * 一部の曲でリズム整合エラーを出す。変換に失敗した曲は sanitizeKern による
- * 壊れトークン修復版 → 外交的版（元データ）の順に作り直す
- * （最終的な mxl 欠落は 8,918 曲中 12 曲＝0.1%。.mid は全曲成功）。
+ * 一部の曲でリズム整合エラーを出す。変換に失敗した曲は 4 段階で作り直す
+ * （sic 訂正版 → sanitizeKern による壊れトークン修復版 → 外交的版（元データ）→
+ * 外交的版＋壊れトークン修復。README の humdrum 節参照。polish 実績は
+ * .mxl 欠落 0・.mid 8,917/8,918（残 1 曲は時系列修復不能で mxl-only））。
  *
  * 索引の born / died は各ファイルの `!!!CDT`（例 `~1550-~1615`）から取り出す。
  * `build.js` の生没年ゲート（filterCopyright）がそのまま効くので、没年が 1926 年
  * 以降の作曲者（Paderewski 1941 没など）は索引から外れる。CDT が空の曲
  * （Anonim = 無名が大半）は生没年なし＝上流の宣言に従って残す。
+ * chopin-first-editions は源に CDT / YEC / YEM が無いのでコレクション設定から
+ * 代入する（生没年 1810-1849＝全件ゲート通過、<rights> は LICENSE.txt 相当）。
  *
  * 生成済みの .mid / .mxl はスキップする（冪等）。--force で作り直す。
  *
  * 使い方:
- *   deno run -A tools/build_humdrum_polish.ts [--workers N] [--force] [--limit N]
+ *   deno run -A tools/build_humdrum_polish.ts [--collection <id>]
+ *       [--workers N] [--force] [--limit N]
  *
  * 品質の担保:
- *   - 音の出ない MIDI は残さず索引にも載せない（humdrum-failures.log 参照）。
+ *   - 音の出ない MIDI は残さず索引にも載せない（humdrum-failures-<collection>.log 参照）。
  *   - mxl と MIDI の突合検査: MusicXML の実音ノート数が MIDI の note-on 数を
  *     `×1.6 + 100 音超` 上回る曲は verovio が途中で切れているとみなし、.mid を
  *     削除して索引から外す（正常曲の実測は中央値 1.00・95% 点 1.03）。
@@ -44,17 +58,56 @@
  */
 
 import { existsSync } from "@std/fs";
-import { basename, dirname, join } from "@std/path";
+import { basename, dirname, join, relative } from "@std/path";
 import AdmZip from "adm-zip";
 import { Buffer } from "node:buffer";
 import { countNoteOns, parseSmf } from "./smf.ts";
 
-const COLLECTION = "humdrum-polish-scores";
-const SRC = join("vendor", COLLECTION);
+/** コレクションごとの差分（1 プロセス = 1 コレクション、main() で選ぶ）。 */
+interface CollectionCfg {
+  /** .krn の配置。"siglum" = vendor/<id>/<siglum>/kern/、"flat" = vendor/<id>/kern/ */
+  layout: "siglum" | "flat";
+  /** 源に `!!!CDT` が無い場合に代入する生没年（著作権ゲート・表示の両方に効く） */
+  cdt?: string;
+  /** 源に `!!!YEC` / `!!!YEM` が無い場合に mxl の `<rights>` へ注入する帰属表示 */
+  yec?: string;
+  yem?: string;
+  /** `!!!COM` の表記ゆれを正規化する（単一作曲者のコーパス用） */
+  fixCom?: (com: string) => string;
+  /** 題名に `!!!OPS`（Op. n）を添える */
+  ops?: boolean;
+  /** データの後ろに続く末尾参照ブロック（Humdrum 仕様）も読む。
+   * chopin の `rism-permalink` はすべてここにある。polish は先頭ブロックのみの
+   * 現行仕様を維持する（既存索引の内容を変えるため）。 */
+  tailRefs?: boolean;
+}
+
+const COLLECTIONS: Record<string, CollectionCfg> = {
+  "humdrum-polish-scores": { layout: "siglum" },
+  // Chopin Institute（NIFC）のショパン初版コーパス。全 512 曲がショパン作で、
+  // 源に CDT / YEC / YEM / URL-scan が無く（生没年の無いエントリは著作権ゲートの
+  // 対象にならない＝実害を避けるため必須の代入）、COM 表記は 11 種類に揺れる。
+  "humdrum-chopin-first-editions": {
+    layout: "flat",
+    cdt: "1810-1849",
+    yec: "Copyright 2017-2021 The Fryderyk Chopin Institute",
+    yem: "CC-BY-4.0",
+    // "Chopipn"（typo）・"F. Chopin"・"[Chopin, Fryderyk]" 等を正規化。
+    fixCom: (com) => (/chop/i.test(com) ? "Chopin, Fryderyk" : com),
+    ops: true,
+    tailRefs: true,
+  },
+};
+
+const DEFAULT_COLLECTION = "humdrum-polish-scores";
+/** 以下 3 つは main() の --collection 解析で切り替わる。 */
+let COLLECTION = DEFAULT_COLLECTION;
+let SRC = join("vendor", COLLECTION);
+let FAILURE_LOG = `humdrum-failures-${COLLECTION}.log`;
+let cfg: CollectionCfg = COLLECTIONS[DEFAULT_COLLECTION];
 const TMP = join("vendor", ".humdrum-tmp");
 const MXL_MIME = "application/vnd.recordare.musicxml";
 const CONVERT_TIMEOUT_MS = 300_000;
-const FAILURE_LOG = "humdrum-failures.log";
 /** 上流 makeMidi と同じ修飾（rep/tremolo spine の除去と **kernyy の修正）。 */
 const SHED_ARGS = ["-ke", "s/^(rep|tremolo)$//I; s/yy//g"];
 
@@ -121,10 +174,15 @@ interface Header {
   com: string;
   cdt: string;
   gtl: string;
+  ptl: string;
   otl: string;
   omv: string;
+  agn: string;
+  ops: string;
   pdt: string;
   urlScan: string;
+  rism: string;
+  rismParent: string;
   yec: string;
   yem: string;
   enc: string;
@@ -133,10 +191,29 @@ interface Header {
 
 /** `!!!KEY: value` を読む（ヘッダは最初の非 `!` 行で終わり）。 */
 function readHeader(text: string): Header {
-  const h: Header = { com: "", cdt: "", gtl: "", otl: "", omv: "", pdt: "", urlScan: "", yec: "", yem: "", enc: "", eed: "" };
+  const h: Header = {
+    com: "",
+    cdt: "",
+    gtl: "",
+    ptl: "",
+    otl: "",
+    omv: "",
+    agn: "",
+    ops: "",
+    pdt: "",
+    urlScan: "",
+    rism: "",
+    rismParent: "",
+    yec: "",
+    yem: "",
+    enc: "",
+    eed: "",
+  };
   const map: Record<string, keyof Header> = {
-    "COM": "com", "CDT": "cdt", "GTL": "gtl", "OTL": "otl", "OMV": "omv", "PDT": "pdt",
-    "URL-scan": "urlScan", "YEC": "yec", "YEM": "yem", "ENC": "enc", "EED": "eed",
+    "COM": "com", "CDT": "cdt", "GTL": "gtl", "PTL": "ptl", "OTL": "otl", "OMV": "omv",
+    "AGN": "agn", "OPS": "ops", "PDT": "pdt",
+    "URL-scan": "urlScan", "rism-permalink": "rism", "rism-parent-permalink": "rismParent",
+    "YEC": "yec", "YEM": "yem", "ENC": "enc", "EED": "eed",
   };
   for (const line of text.split("\n").slice(0, 400)) {
     if (!line.startsWith("!")) break;
@@ -144,6 +221,22 @@ function readHeader(text: string): Header {
     if (!m) continue;
     const key = map[m[1]];
     if (key && !h[key]) h[key] = m[2].trim();
+  }
+  // 末尾参照ブロック（データの後に !!! 行が続く書式）を末尾から読む。
+  // chopin の rism-permalink はすべてここにある（先頭ブロックには無い）。
+  // 合間の `!!` グローバル注記（例 `!!title: …`）は素通りし、非 `!` 行で断念する。
+  if (cfg.tailRefs) {
+    const lines = text.split("\n");
+    for (let i = lines.length - 1; i >= 0; i--) {
+      const line = lines[i];
+      if (line.trim() === "") continue; // 末尾・ブロック前後の空行
+      if (!line.startsWith("!")) break; // データ行（トークン行）
+      if (!line.startsWith("!!!")) continue; // !! 注記や単一 ! は無視
+      const m = line.match(/^!!!([^:]+):\s?(.*)$/);
+      if (!m) continue;
+      const key = map[m[1]];
+      if (key && !h[key]) h[key] = m[2].trim();
+    }
   }
   return h;
 }
@@ -183,6 +276,31 @@ function scanUrl(urlScan: string): string {
   return m ? m[0] : "";
 }
 
+/** 題名の整形: タイトルページの改行記号 `|`（`| VARIÉ | pour le | …` など）と
+ * 連続空白を畳む。PTL 末尾の `.` と組み合わせで二重になった `..` も `.` に畳む
+ * （polish に該当表記は無い＝索引 0 件で 4 件の `...` は省略記号として温存、
+ * chopin の `|` は 123 曲・`..` 結合は 32 曲が対象）。 */
+function tidyTitle(s: string): string {
+  return s.replace(/\s*\|\s*/g, " ")
+    .replace(/\s+/g, " ")
+    .replace(/(?<!\.)\.\.(?=\s)/g, ".")
+    .trim();
+}
+
+/** 索引・mxl 共通の題名。GTL が無いコーパスは PTL（親題）を前段に流用し、
+ * コレクション設定が許すときだけ OPS（Op. n、既に題名に入っている曲は重複させない）
+ * を添える。題名が無ければ AGN（楽曲種別）で代える
+ * （chopin-first-editions の 5 曲が該当。polish に空題名は無い）。 */
+function titleFor(h: Header): string {
+  const base = tidyTitle(composeTitle(h.gtl || h.ptl, h.otl, h.omv));
+  const ops = cfg.ops && h.ops && !/(^|\s)op\./i.test(base)
+    ? ` (${h.ops.replace(/^op\./i, "Op.")})`
+    : "";
+  if (base) return base + ops;
+  if (h.agn) return ops ? `${h.agn}${ops}` : h.agn;
+  return "";
+}
+
 // ---------------------------------------------------------------------------
 // 変換
 // ---------------------------------------------------------------------------
@@ -205,22 +323,38 @@ function hasIgnoreDirective(text: string): boolean {
 
 function jobs(): Job[] {
   const out: Job[] = [];
-  for (const entry of Deno.readDirSync(SRC)) {
-    if (!entry.isDirectory) continue;
-    const dir = join(SRC, entry.name, "kern");
+  // .krn の置き場所はコーパスごとに違う（polish: <siglum>/kern/、chopin: 直下の kern/）。
+  const roots: string[] = [];
+  if (cfg.layout === "flat") {
+    roots.push(join(SRC, "kern"));
+  } else {
+    for (const entry of Deno.readDirSync(SRC)) {
+      if (!entry.isDirectory) continue;
+      if (existsSync(join(SRC, entry.name, "kern"))) roots.push(join(SRC, entry.name, "kern"));
+    }
+  }
+  for (const dir of roots) {
     if (!existsSync(dir)) continue;
     for (const f of Deno.readDirSync(dir)) {
       if (!f.isFile || !f.name.endsWith(".krn")) continue;
       const src = join(dir, f.name);
-      const stem = f.name.replace(/\.krn$/, "");
-      const outRel = `${entry.name}/${stem}`;
+      // outRel はシグルム階層を保ったまま kern/ だけ抜く
+      // （polish: <siglum>/<basename>、chopin: <basename>）。
+      const outRel = relative(SRC, src).replace(/\.krn$/, "").replace(/(^|\/)kern\//, "$1");
       const text = Deno.readTextFileSync(src);
+      const header = readHeader(text);
+      // 源に無い必須メタデータはコレクション設定から補う（chopin-first-editions の
+      // CDT = 生没年、YEC/YEM = mxl の <rights> 帰属表示）。
+      if (cfg.cdt && !header.cdt) header.cdt = cfg.cdt;
+      if (cfg.yec && !header.yec) header.yec = cfg.yec;
+      if (cfg.yem && !header.yem) header.yem = cfg.yem;
+      if (cfg.fixCom) header.com = cfg.fixCom(header.com);
       out.push({
         src,
         outRel,
         mid: join("docs", "mid", COLLECTION, `${outRel}.mid`),
         mxl: join("docs", "mxl", COLLECTION, `${outRel}.mxl`),
-        header: readHeader(text),
+        header,
         hasIgnore: hasIgnoreDirective(text),
       });
     }
@@ -466,8 +600,9 @@ function escapeXml(s: string): string {
 function postProcessXml(xml: string, job: Job): string {
   const h = job.header;
   const composer = displayName(h.com);
-  const title = composeTitle(h.gtl, h.otl, h.omv);
-  const movement = h.otl && h.gtl && h.gtl !== h.otl ? h.otl : "";
+  const title = titleFor(h);
+  const gtl = h.gtl || h.ptl;
+  const movement = h.otl && gtl && gtl !== h.otl ? tidyTitle(h.otl) : "";
   const rights = [h.yec, h.yem].filter(Boolean).join(" / ");
   const insert: string[] = [];
   if (title) insert.push(`\t<work>\n\t\t<work-title>${escapeXml(title)}</work-title>\n\t</work>`);
@@ -608,6 +743,19 @@ async function main(): Promise<number> {
     if (args[i] === "--force") force = true;
     else if (args[i] === "--workers") workers = parseInt(args[++i] ?? "3", 10) || 3;
     else if (args[i] === "--limit") limit = parseInt(args[++i] ?? "0", 10) || 0;
+    else if (args[i] === "--collection") {
+      const id = args[++i] ?? "";
+      if (!Object.hasOwn(COLLECTIONS, id)) {
+        console.error(
+          `build_humdrum_polish: 未知の --collection ${id}（既知: ${Object.keys(COLLECTIONS).join(", ")}）`,
+        );
+        return 1;
+      }
+      COLLECTION = id;
+      SRC = join("vendor", COLLECTION);
+      FAILURE_LOG = `humdrum-failures-${COLLECTION}.log`;
+      cfg = COLLECTIONS[id];
+    }
   }
 
   const tools = await findTools();
@@ -621,6 +769,7 @@ async function main(): Promise<number> {
     console.log(`build_humdrum_polish: ${SRC}/**/kern に .krn が無い`);
     return 0;
   }
+  console.log(`build_humdrum_polish[${COLLECTION}]: ${work.length} 曲を変換（${SRC}）`);
   if (tools.verovio === null) {
     console.log(
       "WARNING: verovio が無いので .mid を生成しません（.mxl は作ります）。\n" +
@@ -840,11 +989,12 @@ async function main(): Promise<number> {
       }
 
       const entry = {
-        title: composeTitle(h.gtl, h.otl, h.omv),
+        title: titleFor(h),
         composer: displayName(h.com),
         born: cdt.born ?? "",
         died: cdt.died ?? "",
-        source: scanUrl(h.urlScan),
+        // 原資料（URL-scan）。無いコーパスは RISM の permalink を代わりに使う。
+        source: scanUrl(h.urlScan) || scanUrl(h.rism) || scanUrl(h.rismParent),
         date: h.pdt,
       };
       if (midiOk) {
@@ -873,7 +1023,7 @@ async function main(): Promise<number> {
   else if (existsSync(FAILURE_LOG)) Deno.removeSync(FAILURE_LOG);
 
   console.log(
-    `build_humdrum_polish: 索引 ${entries.length} 件（うち mxl-only ${mxlOnly}） / ` +
+    `build_humdrum_polish[${COLLECTION}]: 索引 ${entries.length} 件（うち mxl-only ${mxlOnly}） / ` +
       `mid ok ${midOk} skip ${midSkip} fail ${midFail}（壊れトークン修復で救済 ${midFallback}, 時系列修復 ${midRebuilt}） / ` +
       `mxl ok ${mxlOk} skip ${mxlSkip}（壊れトークン修復 ${mxlSanitized}, 外交的版へ切替 ${mxlFallback}, 外交的版修復 ${mxlRawSanitized}, 失敗 ${mxlFail}）` +
       (failures.length ? ` / 失敗ログ ${failures.length} 件（${FAILURE_LOG}）` : ""),

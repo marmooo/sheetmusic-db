@@ -22,6 +22,7 @@ git submodule update --init --recursive
 | `vendor/mutopia` | Mutopia 楽譜（**midi のみ採用**。`ftp/` 配下の `.ly` から MIDI を生成。`unfinished/` は処理対象外） |
 | `vendor/hauptstimme` | OpenScore Orchestra コーパス（交響曲・Mass など。配布元リポジトリ名のまま `vendor/hauptstimme`。**注釈を抜いた mxl ＋ midi を採用**） |
 | `vendor/humdrum-polish-scores` | ポーランドの図書館所蔵スコア（Humdrum **kern、約 8,900 曲、CC-BY-4.0。**mxl ＋ midi を採用**） |
+| `vendor/humdrum-chopin-first-editions` | ショパン作品の初版スコア（Humdrum **kern、512 曲、CC-BY-4.0。**mxl ＋ midi を採用**） |
 | `vendor/humlib` | Humdrum ツール集（`sic`＝sic 訂正の適用、`shed`＝spine 整形）。上流の makeMidi と同じ工程に必要 |
 | `vendor/humextra` | Humdrum ツール集（`hum2xml`＝**kern → MusicXML 変換に必須**） |
 | `vendor/verovio` | 記譜法レンダラ（`verovio`＝**kern → MIDI 変換に必須**。リソースも同梱） |
@@ -43,9 +44,12 @@ sh build.sh
    ＋ スコア索引 json 再生成（`tools/extract_mutopia.ts` → `vendor/mutopia.json`）
 4. OpenScore Orchestra（`vendor/hauptstimme` から取得）の `.mxl`（注釈抜き）と
    `.mid` 生成（`tools/build_openscore_orchestra.ts` → `docs/{mxl,mid}/OpenScoreOrchestra/`）
-5. humdrum-polish-scores（`vendor/humdrum-polish-scores`）の `.mid` と `.mxl` 生成
-   （`tools/build_humtools.sh` で vendor 内に sic/shed/hum2xml/verovio をビルド →
-   `tools/build_humdrum_polish.ts` → `docs/{mxl,mid}/humdrum-polish-scores/`）
+5. humdrum 系コーパス（polish-scores＝ポーランド図書館所蔵 8,918 曲／
+   chopin-first-editions＝ショパン初版 512 曲、いずれも CC-BY-4.0）の
+   `.mid` と `.mxl` 生成（`tools/build_humtools.sh` で vendor 内に
+   sic/shed/hum2xml/verovio をビルド →
+   `tools/build_humdrum_polish.ts --collection <id>` →
+   `docs/{mxl,mid}/<collection>/`）
 6. ABC 系の `.mxl` 生成（`tools/build_mxl.py`）
 7. JSON ツリー生成（`docs/mid/json`・`docs/mxl/json`）
 8. MIDI 由来の注釈（time / difficulty / bpm / instruments）
@@ -270,7 +274,8 @@ sh build.sh
   作曲者・題名・ライセンスを `<identification>` / `<work>` として注入してある
   （MuseScore で開けることを確認済み）。`*I""…` 由来のパート名の先頭クォートは落とす。
 - 冪等（生成済みはスキップ、`--force` で作り直し）。**音の出ない MIDI は残さず
-  索引にも載せない**。失敗は `humdrum-failures.log` に記録されビルドは止まらない。
+  索引にも載せない**。失敗は `humdrum-failures-humdrum-polish-scores.log` に
+  記録されビルドは止まらない。
 - **mxl ↔ MIDI の突合検査**: 両方が揃った曲について MusicXML の実音ノート数と
   MIDI の note-on 数を比べ、`xml > midi × 1.6` かつ差が 100 音を超える曲は
   verovio が途中で切れているとみなす。いったん壊れトークン修復版で作り直して
@@ -312,12 +317,61 @@ sh build.sh
   日本語読み、それ以外は `名前<TAB>名前`）。未登録だと localize.js が
   `composer` を削除するので、名前を足したら行も足す。
 
+### humdrum-chopin-first-editions（`vendor/humdrum-chopin-first-editions`）の取り込みについて
+
+- コレクション id は **`humdrum-chopin-first-editions`**（`docs/{mxl,mid}/humdrum-chopin-first-editions/`、
+  索引は `vendor/humdrum-chopin-first-editions.json`）。配布元
+  https://github.com/pl-wnifc/humdrum-chopin-first-editions は、Chopin Institute（NIFC）が
+  公開する**ショパン作品の初版スコアの転写**（Web フロントは chopinscores.org、
+  LICENSE.txt は **CC-BY-4.0**、`Copyright 2017-2021 The Fryderyk Chopin Institute`）。
+  CC-BY なので**帰属表示が必須** — LICENSE.txt は「先頭 5 行を認めよ」と定めているので、
+  `docs/collections.json` の maintainer / web / license、mxl 内の `<rights>`
+  （`Copyright 2017-2021 The Fryderyk Chopin Institute / CC-BY-4.0` を全件注入）、
+  この README で明示する。
+- 対象は **512 曲**（`.mxl` 512・`.mid` 512、欠落も mxl-only も 0）。上流は `kern/` が
+  リポジトリ直下のフラット構造（polish の `<siglum>/kern/` と違い、ファイル名
+  `007-1-KI-001.krn` が版の ID）。全曲がショパン作で、`!!!COM` は
+  `F. Chopin` / `Fryderyk Chopipn`（typo）等 **11 種類の表記ゆれ**があり
+  `Chopin, Fryderyk`（表示 `Fryderyk Chopin`）に正規化する。
+- 変換は polish と**同じツール・同じ工程**
+  （`tools/build_humdrum_polish.ts --collection humdrum-chopin-first-editions`）。
+  上流の Makefile は `hum2mid` 経由の MIDI 生成だが、本ビルドは polish と同じ
+  sic → shed → verovio → hum2xml に揃え、4 段階フォールバック・findlcm パッチ・
+  MIDI 時系列健全性検査・mxl↔MIDI 突合検査をそのまま共有する（polish 節参照）。
+  実績: **失敗 0**（mxl は壊れトークン修復 36 曲・外交的版＋修復 1 曲で救済、
+  mid は壊れトークン修復 5 曲・時系列修復 1 曲で救済）。
+- 源に `!!!CDT` / `!!!YEC` / `!!!YEM` / `!!!URL-scan` が無いのでコレクション設定から補う:
+  - **生没年は全件 1810-1849** を代入（`build.js` の著作権ゲート（没年 1925 以降は除外）
+    を確実に通すため両側一組で代入する。片側だけの代入はしないポリシー）。
+    結果として 512 曲すべて索引に載る。
+  - **mxl の `<rights>`** に Copyright と CC-BY-4.0 を注入。
+  - **source** はデータの後に続く末尾参照ブロック（Humdrum 仕様）にある
+    `!!!rism-permalink`（RISM の版記録）を採用 — 364 曲。polish は既存索引の内容を
+    変えないよう先頭ブロックのみ読む現行仕様のまま（`tailRefs` 設定で切替）。
+- 題名は `!!!PTL`（親題）+ `!!!OTL` + `!!!OPS` → `作品群. 楽曲名 (Op. n)`
+  （例 `Cinq Mazurkas. Mazourka No. 1. (Op. 6)`）。タイトルページ由来の改行記号 `|`
+  （123 曲）と PTL 末尾の `.` が結合で重なった `..`（27 曲）は畳む。題名が無い 5 曲は
+  `!!!AGN`（楽曲種別。全 512 曲に付く）で代える。
+- mxl は polish と同じ MusicXML 2.0。参照レコードは `<!-- INFO key=... -->` コメントとして
+  全件保持（末尾ブロックの rism 連も含む）、作曲者・題名・ライセンスを
+  `<identification>` / `<work>` / `<movement-title>` として注入。
+- 冪等（生成済みはスキップ、`--force` で作り直し）。**音の出ない MIDI は残さず索引にも
+  載せない**。失敗は `humdrum-failures-humdrum-chopin-first-editions.log` に記録され
+  ビルドは止まらない（実績 0 件＝ログ自体が無い）。
+- 手元だけ実行する場合:
+  ```sh
+  sh tools/build_humtools.sh                                          # 初回のみ
+  deno run -A tools/build_humdrum_polish.ts --collection humdrum-chopin-first-editions --limit 10
+  deno run -A tools/build_humdrum_polish.ts --collection humdrum-chopin-first-editions --workers 3
+  ```
+- 作曲者名は 1 名（`Fryderyk Chopin`）で `composer.tsv` 登録済み。
+
 ## 必要環境
 
 - **deno** … メインツール一式（`tools/*.ts`・`build.js`・`annotation.js`・`localize.js`）
 - **python3** … ABC 系 mxl 生成（`tools/build_mxl.py`、python-ly 依存）と
   mutopia の `.ly` 書き換え（`tools/convert-ly-compat.py`＝LilyPond 同梱の `convert-ly` 実行）
-- **cmake / make / g++** … humdrum-polish-scores 用ツール（sic・shed・hum2xml・verovio）を
+- **cmake / make / g++** … humdrum 系コーパス（polish-scores / chopin-first-editions）用ツール（sic・shed・hum2xml・verovio）を
   `vendor/` 内にビルドするとき（`tools/build_humtools.sh`。無い場合は該当ツールだけ
   使えない＝`.mid` が生成されず警告で継続）
 - **LilyPond 2.24** … ABC 系 mxl 生成（`tools/build_mxl.py`）と

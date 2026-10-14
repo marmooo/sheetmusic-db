@@ -91,6 +91,9 @@ const jsonFiles = [
   // tools/build_humdrum_polish.ts が sic 訂正版の .mid/.mxl とこの索引を書く
   //（音の出ない .mid は載せない。生没年は各ファイルの !!!CDT から）。
   "vendor/humdrum-polish-scores.json",
+  // humdrum-chopin-first-editions（ショパン初版 512 曲）も同じツールの
+  // --collection 指定で生成する（源に CDT が無いので 1810-1849 を代入）。
+  "vendor/humdrum-chopin-first-editions.json",
   "vendor/lilypond-songs.json",
   "vendor/music-abc.json",
   "vendor/tunebook-abc.json",

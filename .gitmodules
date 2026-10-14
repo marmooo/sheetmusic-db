@@ -40,3 +40,6 @@
 [submodule "vendor/humdrum-polish-scores"]
 	path = vendor/humdrum-polish-scores
 	url = https://github.com/pl-wnifc/humdrum-polish-scores
+[submodule "vendor/humdrum-chopin-first-editions"]
+	path = vendor/humdrum-chopin-first-editions
+	url = https://github.com/pl-wnifc/humdrum-chopin-first-editions

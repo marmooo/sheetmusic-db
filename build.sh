@@ -34,16 +34,21 @@ deno run -A tools/extract_mutopia.ts
 #     .mxl だけ作られる。
 deno run -A tools/build_openscore_orchestra.ts --workers "${OPENSCORE_ORCHESTRA_WORKERS:-3}"
 
-# 1g. humdrum-polish-scores（ポーランドの図書館所蔵スコア、CC-BY-4.0:
-#     https://github.com/pl-wnifc/humdrum-polish-scores）:
-#     上流 README の makeMidi と同じ流れ — sic 訂正 → verovio で .mid、
-#     hum2xml で .mxl。変換ツール（sic/shed/hum2xml/verovio）は vendor/ 内に
-#     ビルドする（tools/build_humtools.sh、システムへのインストールなし）。
-#     冪等（生成済みはスキップ）。失敗は humdrum-failures.log に記録し、
-#     音の出ない .mid は索引に載せない。生没年は各ファイルの !!!CDT から取り、
-#     build.js の著作権判定（1925）がそのまま効く。
+# 1g. humdrum 系コーパス（いずれも NIFC / CC-BY-4.0、上流 makeMidi と同工程:
+#     sic 訂正 → verovio で .mid、hum2xml で .mxl）:
+#     - humdrum-polish-scores … ポーランドの図書館所蔵スコア 8,918 曲
+#       https://github.com/pl-wnifc/humdrum-polish-scores
+#     - humdrum-chopin-first-editions … ショパン作品の初版 512 曲
+#       https://github.com/pl-wnifc/humdrum-chopin-first-editions
+#     変換ツール（sic/shed/hum2xml/verovio）は vendor/ 内にビルドする
+#     （tools/build_humtools.sh、システムへのインストールなし）。
+#     冪等（生成済みはスキップ）。失敗は humdrum-failures-<collection>.log に
+#     記録し、音の出ない .mid は索引に載せない。生没年は各ファイルの !!!CDT から
+#     取り（chopin は源に CDT が無いため 1810-1849 を代入）、build.js の著作権
+#     判定（1925）がそのまま効く。
 sh tools/build_humtools.sh
-deno run -A tools/build_humdrum_polish.ts --workers "${HUMDRUM_WORKERS:-3}"
+deno run -A tools/build_humdrum_polish.ts --collection humdrum-polish-scores --workers "${HUMDRUM_WORKERS:-3}"
+deno run -A tools/build_humdrum_polish.ts --collection humdrum-chopin-first-editions --workers "${HUMDRUM_WORKERS:-3}"
 
 # 2. MusicXML (.mxl) for ABC-sourced works only (idempotent; failures are
 #    logged to mxl-failures.log and do not abort the build).

@@ -1,5 +1,6 @@
 #!/bin/sh
-# humdrum-polish-scores の変換に必要な外部ツールを vendor/ の中だけにビルドする
+# humdrum 系コーパス（humdrum-polish-scores / humdrum-chopin-first-editions）の
+# 変換に必要な外部ツールを vendor/ の中だけにビルドする
 #（システムへのインストールはしない）。
 #
 #   humlib   https://github.com/craigsapp/humlib    → bin/sic, bin/shed

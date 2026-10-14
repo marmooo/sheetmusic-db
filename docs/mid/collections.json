@@ -72,5 +72,13 @@
 		"maintainer": "Marcin Konik (Chopin Institute / NIFC)",
 		"web": "https://github.com/pl-wnifc/humdrum-polish-scores",
 		"license": "CC-BY-4.0"
+	},
+	{
+		"id": "humdrum-chopin-first-editions",
+		"name": "humdrum-chopin-first-editions",
+		"status": "OPEN",
+		"maintainer": "Fryderyk Chopin Institute (NIFC)",
+		"web": "https://github.com/pl-wnifc/humdrum-chopin-first-editions",
+		"license": "CC-BY-4.0"
 	}
 ]
