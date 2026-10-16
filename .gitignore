@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# MuseScore AppImage — too large for git; download separately (see README.md)
+tools/*.AppImage
+
+# 中間生成物（ビルド時に毎回作り直す。内容は vendor/ から再生成できる）
+vendor/.mxl-tmp/
+vendor/.mutopia-tmp/
+vendor/.humdrum-tmp/
+
+# 失敗ログ（ビルドのたびに書き換えられる）
+mxl-failures.log
+mutopia-midi-failures.log
+humdrum-failures*.log
+vendor/.humtools-build.log
