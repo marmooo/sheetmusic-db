@@ -290,6 +290,11 @@ sh build.sh
   それでも直らなければ **.mid を削除して mxl-only にする**。修復不能は
   sowinski `Mazepa op.75` の 1 曲（sic 版は時系列がドリフトし、外交的版は
   verovio がセグフォルトする＝ソース構造そのものに起因）。
+- **修復版レジストリ** `humdrum-rescued-humdrum-polish-scores.log`: フォールバックで
+  作った .mid / .mxl を「ファイル名・対象・段階・理由（変換エラーの要約）」で
+  曲ごとに記録する台帳（TSV）。「このファイルは修復版か?」を grep で即照合できる。
+  冪等・累積（スキップした曲は前回の記録を引き継ぐ）なのでコミット対象。欠落を
+  取り戻すには `--force` での全量再変換が必要。
 - **`!!ignore` 注記は尊重する**: コーパスの 14 曲にはデータ部に `!!ignore` 行が
   あり、verovio はそこから先を変換しない（`!!Xignore` で解除。2019 年に
   verovio 側で追加された仕組みで、未確定の領域を鳴らさないための注記）。
@@ -357,7 +362,9 @@ sh build.sh
   `<identification>` / `<work>` / `<movement-title>` として注入。
 - 冪等（生成済みはスキップ、`--force` で作り直し）。**音の出ない MIDI は残さず索引にも
   載せない**。失敗は `humdrum-failures-humdrum-chopin-first-editions.log` に記録され
-  ビルドは止まらない（実績 0 件＝ログ自体が無い）。
+  ビルドは止まらない（実績 0 件＝ログ自体が無い）。フォールバックで作った .mid / .mxl は
+  `humdrum-rescued-humdrum-chopin-first-editions.log`（修復版レジストリ・TSV）に
+  曲ごと・理由付きで記録される（polish 節参照。実績は mxl 37 曲・mid 6 曲）。
 - 手元だけ実行する場合:
   ```sh
   sh tools/build_humtools.sh                                          # 初回のみ

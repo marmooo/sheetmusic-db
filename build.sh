@@ -43,7 +43,9 @@ deno run -A tools/build_openscore_orchestra.ts --workers "${OPENSCORE_ORCHESTRA_
 #     変換ツール（sic/shed/hum2xml/verovio）は vendor/ 内にビルドする
 #     （tools/build_humtools.sh、システムへのインストールなし）。
 #     冪等（生成済みはスキップ）。失敗は humdrum-failures-<collection>.log に
-#     記録し、音の出ない .mid は索引に載せない。生没年は各ファイルの !!!CDT から
+#     記録し、音の出ない .mid は索引に載せない。フォールバックで作った
+#     .mid / .mxl は humdrum-rescued-<collection>.log（修復版レジストリ）に
+#     曲ごと・理由付きで記録される。生没年は各ファイルの !!!CDT から
 #     取り（chopin は源に CDT が無いため 1810-1849 を代入）、build.js の著作権
 #     判定（1925）がそのまま効く。
 sh tools/build_humtools.sh

@@ -42,10 +42,24 @@
  *
  * 使い方:
  *   deno run -A tools/build_humdrum_polish.ts [--collection <id>]
- *       [--workers N] [--force] [--limit N]
+ *       [--workers N] [--force] [--limit N] [--offset N] [--no-index] [--index-only]
+ *
+ *   --offset N / --no-index: 大規模な --force 再変換を短いチャンクに分割するための
+ *   オプション（長時間プロセスが環境に殺される場合の分割実行用）。jobs は outRel
+ *   ソート済みなので --offset N は先頭 N 件を飛ばして続きから処理する。--no-index は
+ *   索引と失敗ログの書出しを止め（チャンク実行が途中で落ちても索引が壊れない）、
+ *   修復版レジストリだけはチャンクごとに累積書出しする。仕上げに --index-only で
+ *   索引だけを確定させる（ヘッダ＋ファイル在否から再構成。変換・検証はしない。
+ *   各チャンクが自スライスの変換・検証を済ませているため全量再検証は不要。失敗ログは
+ *   通常の全量実行が担い、チャンク実行中は既存ログを温存する）。
  *
  * 品質の担保:
  *   - 音の出ない MIDI は残さず索引にも載せない（humdrum-failures-<collection>.log 参照）。
+ *   - フォールバックで作った .mid / .mxl（壊れトークン修復・外交的版・時系列修復）は
+ *     humdrum-rescued-<collection>.log に「ファイル<TAB>mid|mxl<TAB>段階<TAB>理由」で
+ *     曲ごとに記録する（冪等・累積。「このファイルは修復版か」を grep で即照合できる）。
+ *     スキップした曲は前回の記録を引き継ぐので、欠落させるには --force 全量再変換が必要。
+ *     履歴としてコミット対象。
  *   - mxl と MIDI の突合検査: MusicXML の実音ノート数が MIDI の note-on 数を
  *     `×1.6 + 100 音超` 上回る曲は verovio が途中で切れているとみなし、.mid を
  *     削除して索引から外す（正常曲の実測は中央値 1.00・95% 点 1.03）。
@@ -104,6 +118,7 @@ const DEFAULT_COLLECTION = "humdrum-polish-scores";
 let COLLECTION = DEFAULT_COLLECTION;
 let SRC = join("vendor", COLLECTION);
 let FAILURE_LOG = `humdrum-failures-${COLLECTION}.log`;
+let RESCUE_LOG = `humdrum-rescued-${COLLECTION}.log`;
 let cfg: CollectionCfg = COLLECTIONS[DEFAULT_COLLECTION];
 const TMP = join("vendor", ".humdrum-tmp");
 const MXL_MIME = "application/vnd.recordare.musicxml";
@@ -147,7 +162,8 @@ async function findTools(): Promise<HumTools> {
     // verovio はリソース（fonts/options）が無いと起動できない。vendor の
     // ビルド成果物を使う場合は同梱の data/ を渡す。PATH の verovio なら
     // インストール済みのリソースが既定で効くので触らない。
-    verovioData: found.verovio?.startsWith("vendor/") && existsSync(join("vendor", "verovio", "data"))
+    verovioData: found.verovio?.startsWith("vendor/") &&
+        existsSync(join("vendor", "verovio", "data"))
       ? join("vendor", "verovio", "data")
       : null,
   };
@@ -210,10 +226,22 @@ function readHeader(text: string): Header {
     eed: "",
   };
   const map: Record<string, keyof Header> = {
-    "COM": "com", "CDT": "cdt", "GTL": "gtl", "PTL": "ptl", "OTL": "otl", "OMV": "omv",
-    "AGN": "agn", "OPS": "ops", "PDT": "pdt",
-    "URL-scan": "urlScan", "rism-permalink": "rism", "rism-parent-permalink": "rismParent",
-    "YEC": "yec", "YEM": "yem", "ENC": "enc", "EED": "eed",
+    "COM": "com",
+    "CDT": "cdt",
+    "GTL": "gtl",
+    "PTL": "ptl",
+    "OTL": "otl",
+    "OMV": "omv",
+    "AGN": "agn",
+    "OPS": "ops",
+    "PDT": "pdt",
+    "URL-scan": "urlScan",
+    "rism-permalink": "rism",
+    "rism-parent-permalink": "rismParent",
+    "YEC": "yec",
+    "YEM": "yem",
+    "ENC": "enc",
+    "EED": "eed",
   };
   for (const line of text.split("\n").slice(0, 400)) {
     if (!line.startsWith("!")) break;
@@ -265,8 +293,12 @@ function displayName(com: string): string {
 function composeTitle(gtl: string, otl: string, omv: string): string {
   const mv = omv ? omv.replace(/^0+(?=\d)/, "") : "";
   const base = otl || gtl;
-  const redundant = mv ? new RegExp(`^(?:${mv}|[IVXLCDM]+|\\d+)[.)]`, "i").test(base) : false;
-  if (gtl && otl && gtl !== otl) return mv && !redundant ? `${gtl} (${mv}). ${otl}` : `${gtl}. ${otl}`;
+  const redundant = mv
+    ? new RegExp(`^(?:${mv}|[IVXLCDM]+|\\d+)[.)]`, "i").test(base)
+    : false;
+  if (gtl && otl && gtl !== otl) {
+    return mv && !redundant ? `${gtl} (${mv}). ${otl}` : `${gtl}. ${otl}`;
+  }
   return mv && !redundant ? `${base} (${mv})` : base;
 }
 
@@ -330,7 +362,9 @@ function jobs(): Job[] {
   } else {
     for (const entry of Deno.readDirSync(SRC)) {
       if (!entry.isDirectory) continue;
-      if (existsSync(join(SRC, entry.name, "kern"))) roots.push(join(SRC, entry.name, "kern"));
+      if (existsSync(join(SRC, entry.name, "kern"))) {
+        roots.push(join(SRC, entry.name, "kern"));
+      }
     }
   }
   for (const dir of roots) {
@@ -340,7 +374,10 @@ function jobs(): Job[] {
       const src = join(dir, f.name);
       // outRel はシグルム階層を保ったまま kern/ だけ抜く
       // （polish: <siglum>/<basename>、chopin: <basename>）。
-      const outRel = relative(SRC, src).replace(/\.krn$/, "").replace(/(^|\/)kern\//, "$1");
+      const outRel = relative(SRC, src).replace(/\.krn$/, "").replace(
+        /(^|\/)kern\//,
+        "$1",
+      );
       const text = Deno.readTextFileSync(src);
       const header = readHeader(text);
       // 源に無い必須メタデータはコレクション設定から補う（chopin-first-editions の
@@ -397,10 +434,18 @@ async function run(
 }
 
 /** sic → shed を通した訂正版テキストを作る。 */
-export async function correctedKern(tools: HumTools, src: string): Promise<string | null> {
-  const sic = await run([tools.sic, "-s", src], { timeoutMs: CONVERT_TIMEOUT_MS });
+export async function correctedKern(
+  tools: HumTools,
+  src: string,
+): Promise<string | null> {
+  const sic = await run([tools.sic, "-s", src], {
+    timeoutMs: CONVERT_TIMEOUT_MS,
+  });
   if (sic === "timeout" || sic.code !== 0) return null;
-  const shed = await run([tools.shed, ...SHED_ARGS], { stdin: sic.out, timeoutMs: CONVERT_TIMEOUT_MS });
+  const shed = await run([tools.shed, ...SHED_ARGS], {
+    stdin: sic.out,
+    timeoutMs: CONVERT_TIMEOUT_MS,
+  });
   if (shed === "timeout" || shed.code !== 0) return null;
   return shed.out;
 }
@@ -426,7 +471,10 @@ export async function correctedKern(tools: HumTools, src: string): Promise<strin
  * spine の構造（`*^` / `*-` / `*v` / `*x`）を追跡して **kern 列だけを対象にする
  * （**fing の指番号 `1`〜`5` などを壊さないため）。対象トークンが無ければ
  * 元テキストと同一の文字列を返す。 */
-export function sanitizeKern(text: string, opts: { repeats: boolean; sections: boolean }): string {
+export function sanitizeKern(
+  text: string,
+  opts: { repeats: boolean; sections: boolean },
+): string {
   const out: string[] = [];
   let spines: string[] = [];
 
@@ -464,7 +512,9 @@ export function sanitizeKern(text: string, opts: { repeats: boolean; sections: b
           parts[k] = `r${parts[k]}`;
         } else {
           const lead = parts[k].match(/^[0-9.]*/)?.[0] ?? "";
-          parts[k] = lead !== "" ? `${lead}r${parts[k].slice(lead.length)}` : `r${parts[k]}`;
+          parts[k] = lead !== ""
+            ? `${lead}r${parts[k].slice(lead.length)}`
+            : `r${parts[k]}`;
         }
       }
     }
@@ -476,7 +526,10 @@ export function sanitizeKern(text: string, opts: { repeats: boolean; sections: b
 
   const transformData = (toks: string[]): string =>
     toks.map((t, i) => {
-      if (spines[i] !== "**kern" || t === "." || t.startsWith("!") || t.startsWith("=")) return t;
+      if (
+        spines[i] !== "**kern" || t === "." || t.startsWith("!") ||
+        t.startsWith("=")
+      ) return t;
       return fixSubtokens(t);
     }).join("\t");
 
@@ -513,7 +566,9 @@ export function sanitizeKern(text: string, opts: { repeats: boolean; sections: b
             let j = i;
             while (j < toks.length && toks[j] === "*x") j++;
             const run = spines.slice(i, j);
-            for (let k = 0; k + 1 < run.length; k += 2) [run[k], run[k + 1]] = [run[k + 1], run[k]];
+            for (let k = 0; k + 1 < run.length; k += 2) {
+              [run[k], run[k + 1]] = [run[k + 1], run[k]];
+            }
             next.push(...run);
             i = j;
           } else {
@@ -536,7 +591,9 @@ export function sanitizeKern(text: string, opts: { repeats: boolean; sections: b
       // （`=3:|!` → `=3`、`=:|!` → `=`。番号は残して位置情報は保つ）。
       out.push(
         opts.repeats
-          ? toks.map((t) => t.startsWith("=") ? (t.match(/^=[0-9]*/) ?? ["="])[0] : t).join("\t")
+          ? toks.map((t) =>
+            t.startsWith("=") ? (t.match(/^=[0-9]*/) ?? ["="])[0] : t
+          ).join("\t")
           : line,
       );
       continue;
@@ -550,7 +607,12 @@ export function sanitizeKern(text: string, opts: { repeats: boolean; sections: b
 /** verovio で MIDI を作り、音が鳴ること（note-on ≥ 1）を確かめる。
  *  verovio は出力名の拡張子を .mid に寄せてくるので、作業用ファイル名も
  *  .mid で終わらせる（…mid.tmp だと …mid.mid に化ける）。 */
-async function toMidi(tools: HumTools, corrected: string, tmpMid: string, dst: string): Promise<string | null> {
+async function toMidi(
+  tools: HumTools,
+  corrected: string,
+  tmpMid: string,
+  dst: string,
+): Promise<string | null> {
   try {
     Deno.mkdirSync(dirname(dst), { recursive: true });
     const args = ["--stdin", "-t", "midi", "-o", tmpMid];
@@ -565,7 +627,9 @@ async function toMidi(tools: HumTools, corrected: string, tmpMid: string, dst: s
       const err = conv.err.replace(/\s+/g, " ").trim().slice(0, 200);
       return `verovio: exit=${conv.code} ${err}`;
     }
-    if (!existsSync(tmpMid) || Deno.statSync(tmpMid).size === 0) return "verovio: MIDI が空";
+    if (!existsSync(tmpMid) || Deno.statSync(tmpMid).size === 0) {
+      return "verovio: MIDI が空";
+    }
     const { ok, error } = validateMidi(tmpMid);
     if (!ok) return error ?? "MIDI を検証できない";
     Deno.renameSync(tmpMid, dst);
@@ -583,7 +647,9 @@ function validateMidi(path: string): { ok: boolean; error?: string } {
   try {
     const parsed = parseSmf(Deno.readFileSync(path));
     const notes = countNoteOns(parsed);
-    if (notes === 0) return { ok: false, error: "note-on が 0 件（音が出ない MIDI）" };
+    if (notes === 0) {
+      return { ok: false, error: "note-on が 0 件（音が出ない MIDI）" };
+    }
     return { ok: true };
   } catch (err) {
     return { ok: false, error: `MIDI を解析できない: ${err}` };
@@ -605,14 +671,30 @@ function postProcessXml(xml: string, job: Job): string {
   const movement = h.otl && gtl && gtl !== h.otl ? tidyTitle(h.otl) : "";
   const rights = [h.yec, h.yem].filter(Boolean).join(" / ");
   const insert: string[] = [];
-  if (title) insert.push(`\t<work>\n\t\t<work-title>${escapeXml(title)}</work-title>\n\t</work>`);
-  if (movement) insert.push(`\t<movement-title>${escapeXml(movement)}</movement-title>`);
+  if (title) {
+    insert.push(
+      `\t<work>\n\t\t<work-title>${escapeXml(title)}</work-title>\n\t</work>`,
+    );
+  }
+  if (movement) {
+    insert.push(`\t<movement-title>${escapeXml(movement)}</movement-title>`);
+  }
   const id: string[] = [];
-  if (composer) id.push(`\t\t<creator type="composer">${escapeXml(composer)}</creator>`);
+  if (composer) {
+    id.push(`\t\t<creator type="composer">${escapeXml(composer)}</creator>`);
+  }
   if (rights) id.push(`\t\t<rights>${escapeXml(rights)}</rights>`);
-  if (id.length) insert.push(`\t<identification>\n${id.join("\n")}\n\t</identification>`);
-  let out = xml.replace(/<score-partwise[^>]*>/, (m) => (insert.length ? `${m}\n${insert.join("\n")}` : m));
-  out = out.replace(/<part-name>['"]+(.*?)<\/part-name>/g, "<part-name>$1</part-name>");
+  if (id.length) {
+    insert.push(`\t<identification>\n${id.join("\n")}\n\t</identification>`);
+  }
+  let out = xml.replace(
+    /<score-partwise[^>]*>/,
+    (m) => (insert.length ? `${m}\n${insert.join("\n")}` : m),
+  );
+  out = out.replace(
+    /<part-name>['"]+(.*?)<\/part-name>/g,
+    "<part-name>$1</part-name>",
+  );
   return out;
 }
 
@@ -695,7 +777,10 @@ function midiDurationSec(midiPath: string): number | null {
           tempoSec += (ev.tick - tempoTick) / ppq * (60 / bpm);
           bpm = 60000000 / ((b[3] << 16) | (b[4] << 8) | b[5]);
           tempoTick = ev.tick;
-        } else if ((b[0] & 0xF0) === 0x90 && b.length >= 3 && b[2] > 0 && ev.tick > lastTick) {
+        } else if (
+          (b[0] & 0xF0) === 0x90 && b.length >= 3 && b[2] > 0 &&
+          ev.tick > lastTick
+        ) {
           lastTick = ev.tick;
         }
       }
@@ -738,38 +823,61 @@ async function main(): Promise<number> {
   let workers = 3;
   let force = false;
   let limit = 0;
+  let offset = 0;
+  let noIndex = false;
+  let indexOnly = false;
   const args = Deno.args;
   for (let i = 0; i < args.length; i++) {
     if (args[i] === "--force") force = true;
-    else if (args[i] === "--workers") workers = parseInt(args[++i] ?? "3", 10) || 3;
-    else if (args[i] === "--limit") limit = parseInt(args[++i] ?? "0", 10) || 0;
-    else if (args[i] === "--collection") {
+    else if (args[i] === "--workers") {
+      workers = parseInt(args[++i] ?? "3", 10) || 3;
+    } else if (args[i] === "--limit") {
+      limit = parseInt(args[++i] ?? "0", 10) || 0;
+    } else if (args[i] === "--offset") {
+      offset = parseInt(args[++i] ?? "0", 10) || 0;
+    } else if (args[i] === "--no-index") {
+      noIndex = true;
+    } else if (args[i] === "--index-only") {
+      indexOnly = true;
+    } else if (args[i] === "--collection") {
       const id = args[++i] ?? "";
       if (!Object.hasOwn(COLLECTIONS, id)) {
         console.error(
-          `build_humdrum_polish: 未知の --collection ${id}（既知: ${Object.keys(COLLECTIONS).join(", ")}）`,
+          `build_humdrum_polish: 未知の --collection ${id}（既知: ${
+            Object.keys(COLLECTIONS).join(", ")
+          }）`,
         );
         return 1;
       }
       COLLECTION = id;
       SRC = join("vendor", COLLECTION);
       FAILURE_LOG = `humdrum-failures-${COLLECTION}.log`;
+      RESCUE_LOG = `humdrum-rescued-${COLLECTION}.log`;
       cfg = COLLECTIONS[id];
     }
   }
 
   const tools = await findTools();
   if (!existsSync(SRC)) {
-    console.log(`build_humdrum_polish: ${SRC} が無い（git submodule update --init ${SRC} を実行してください）`);
+    console.log(
+      `build_humdrum_polish: ${SRC} が無い（git submodule update --init ${SRC} を実行してください）`,
+    );
     return 0;
   }
   let work = jobs();
+  if (offset > 0) work = work.slice(offset);
   if (limit > 0) work = work.slice(0, limit);
   if (work.length === 0) {
-    console.log(`build_humdrum_polish: ${SRC}/**/kern に .krn が無い`);
+    console.log(
+      `build_humdrum_polish: ${SRC}/**/kern に .krn が無い（または --offset で末尾を超えている）`,
+    );
     return 0;
   }
-  console.log(`build_humdrum_polish[${COLLECTION}]: ${work.length} 曲を変換（${SRC}）`);
+  console.log(
+    `build_humdrum_polish[${COLLECTION}]: ${work.length} 曲を変換（${SRC}${
+      offset > 0 ? ` --offset ${offset}` : ""
+    }）`,
+  );
   if (tools.verovio === null) {
     console.log(
       "WARNING: verovio が無いので .mid を生成しません（.mxl は作ります）。\n" +
@@ -781,7 +889,49 @@ async function main(): Promise<number> {
   Deno.mkdirSync(dirname(FAILURE_LOG), { recursive: true });
   const failures: string[] = [];
   const entries: Entry[] = [];
-  let midOk = 0, midSkip = 0, midFail = 0, midFallback = 0, midRebuilt = 0, mxlOk = 0, mxlSkip = 0, mxlSanitized = 0, mxlFallback = 0, mxlRawSanitized = 0, mxlFail = 0, mxlOnly = 0;
+  // 修復版レジストリ（冪等・累積）。この実行で再変換した曲は今回の結果で
+  // 上書きし、スキップした曲は前回の記録を引き継ぐ。「この .mid は修復版か?」に
+  // `grep <ファイル名> humdrum-rescued-*.log` で即答するための台帳。
+  const rescues = new Map<string, { mid?: string; mxl?: string }>();
+  if (existsSync(RESCUE_LOG)) {
+    for (const line of Deno.readTextFileSync(RESCUE_LOG).split("\n")) {
+      const [file, kind, stage, ...reason] = line.split("\t");
+      if (!file || !stage || (kind !== "mid" && kind !== "mxl")) continue;
+      rescues.set(file, {
+        ...rescues.get(file),
+        [kind]: `${stage}\t${reason.join("\t")}`,
+      });
+    }
+  }
+  const clearRescue = (file: string, kind: "mid" | "mxl") => {
+    const r = rescues.get(file);
+    if (!r) return;
+    delete r[kind];
+    if (!r.mid && !r.mxl) rescues.delete(file);
+  };
+  const noteRescue = (
+    file: string,
+    kind: "mid" | "mxl",
+    stage: string,
+    reason: string,
+  ) => {
+    rescues.set(file, {
+      ...rescues.get(file),
+      [kind]: `${stage}\t${reason.replace(/\s+/g, " ").trim().slice(0, 200)}`,
+    });
+  };
+  let midOk = 0,
+    midSkip = 0,
+    midFail = 0,
+    midFallback = 0,
+    midRebuilt = 0,
+    mxlOk = 0,
+    mxlSkip = 0,
+    mxlSanitized = 0,
+    mxlFallback = 0,
+    mxlRawSanitized = 0,
+    mxlFail = 0,
+    mxlOnly = 0;
 
   let next = 0;
   const worker = async (wid: number) => {
@@ -795,8 +945,34 @@ async function main(): Promise<number> {
       const job = work[i];
       const h = job.header;
       const cdt = parseCdt(h.cdt);
-      const haveMid = !force && existsSync(job.mid) && Deno.statSync(job.mid).size > 0;
-      const haveMxl = !force && existsSync(job.mxl) && Deno.statSync(job.mxl).size > 0;
+      const entry = {
+        title: titleFor(h),
+        composer: displayName(h.com),
+        born: cdt.born ?? "",
+        died: cdt.died ?? "",
+        // 原資料（URL-scan）。無いコーパスは RISM の permalink を代わりに使う。
+        source: scanUrl(h.urlScan) || scanUrl(h.rism) || scanUrl(h.rismParent),
+        date: h.pdt,
+      };
+      // --index-only: 変換も検証もせず、ファイルの在否だけから索引を組み立てる。
+      // チャンク分割の --force 実行時に各スライスが変換・検証済みなので、
+      // 全量ノーフォース再検証（長時間になり環境の制約を超える）を省いて
+      // 索引だけを確定させるためのモード。
+      if (indexOnly) {
+        const hasMid = existsSync(job.mid) && Deno.statSync(job.mid).size > 0;
+        const hasMxl = existsSync(job.mxl) && Deno.statSync(job.mxl).size > 0;
+        if (hasMid) {
+          entries.push({ ...entry, file: `${COLLECTION}/${job.outRel}.mid` });
+        } else if (hasMxl) {
+          mxlOnly++;
+          entries.push({ ...entry, file: `${COLLECTION}/${job.outRel}.mxl` });
+        }
+        continue;
+      }
+      const haveMid = !force && existsSync(job.mid) &&
+        Deno.statSync(job.mid).size > 0;
+      const haveMxl = !force && existsSync(job.mxl) &&
+        Deno.statSync(job.mxl).size > 0;
 
       // sic 訂正版は MIDI と MusicXML の両方で使う（上流の makeMidi と同じ手順）。
       const needKern = (!haveMid && tools.verovio !== null) || !haveMxl;
@@ -807,12 +983,14 @@ async function main(): Promise<number> {
       if (haveMid) {
         midSkip++;
       } else if (tools.verovio !== null) {
+        clearRescue(job.outRel, "mid"); // 再変換する＝記録はこの実行の結果で確定
         if (corrected === null) {
           midFail++;
           failures.push(`${job.outRel}\tsic/shed に失敗`);
         } else {
           let err = await toMidi(tools, corrected, tmpMidi, job.mid);
           if (err !== null) {
+            const primaryErr = err;
             // フォールバック: 壊れトークン（音名なし・未対応の反復バーライン・
             // *> セクション記号）を修復した版で作り直す。採用するかは通常と
             // 同じ検証（note-on ≥ 1）で決める。
@@ -824,6 +1002,7 @@ async function main(): Promise<number> {
             );
             if (rescued === null) {
               midFallback++;
+              noteRescue(job.outRel, "mid", "壊れトークン修復", primaryErr);
               err = null;
             }
           }
@@ -847,22 +1026,45 @@ async function main(): Promise<number> {
         mxlSkip++;
         xmlNotes = countMxlNotes(job.mxl);
       } else {
+        clearRescue(job.outRel, "mxl"); // 再変換する＝記録はこの実行の結果で確定
         let xml: string | null = null;
+        let sicErr = "", rawErr = "";
         if (corrected !== null) {
           Deno.writeTextFileSync(tmpKrn, corrected);
-          const sicConv = await run([tools.hum2xml, tmpKrn], { timeoutMs: CONVERT_TIMEOUT_MS });
-          if (sicConv !== "timeout" && sicConv.code === 0 && hasNotes(sicConv.out)) xml = sicConv.out;
+          const sicConv = await run([tools.hum2xml, tmpKrn], {
+            timeoutMs: CONVERT_TIMEOUT_MS,
+          });
+          if (
+            sicConv !== "timeout" && sicConv.code === 0 && hasNotes(sicConv.out)
+          ) xml = sicConv.out;
+          else {sicErr = sicConv === "timeout"
+              ? "timeout"
+              : (sicConv.err.trim() || `exit ${sicConv.code}`);}
         }
         if (xml === null && corrected !== null) {
           // フォールバック 1: 音名なしトークンを修復した版（`r` の付け忘れ休符など）。
-          const san = sanitizeKern(corrected, { repeats: false, sections: false });
+          const san = sanitizeKern(corrected, {
+            repeats: false,
+            sections: false,
+          });
           if (san !== corrected) {
             try {
               Deno.writeTextFileSync(tmpKrn, san);
-              const sanConv = await run([tools.hum2xml, tmpKrn], { timeoutMs: CONVERT_TIMEOUT_MS });
-              if (sanConv !== "timeout" && sanConv.code === 0 && hasNotes(sanConv.out)) {
+              const sanConv = await run([tools.hum2xml, tmpKrn], {
+                timeoutMs: CONVERT_TIMEOUT_MS,
+              });
+              if (
+                sanConv !== "timeout" && sanConv.code === 0 &&
+                hasNotes(sanConv.out)
+              ) {
                 xml = sanConv.out;
                 mxlSanitized++;
+                noteRescue(
+                  job.outRel,
+                  "mxl",
+                  "壊れトークン修復",
+                  `sic版: ${sicErr || "－"}`,
+                );
               }
             } catch { /* 次に外交的版へ */ }
           }
@@ -872,10 +1074,22 @@ async function main(): Promise<number> {
           // リズム整合エラーを出す。そこでは外交的版（原資料どおり）で作り直す。
           try {
             Deno.writeTextFileSync(tmpKrn, Deno.readTextFileSync(job.src));
-            const raw = await run([tools.hum2xml, tmpKrn], { timeoutMs: CONVERT_TIMEOUT_MS });
+            const raw = await run([tools.hum2xml, tmpKrn], {
+              timeoutMs: CONVERT_TIMEOUT_MS,
+            });
             if (raw !== "timeout" && raw.code === 0 && hasNotes(raw.out)) {
               xml = raw.out;
               mxlFallback++;
+              noteRescue(
+                job.outRel,
+                "mxl",
+                "外交的版",
+                `sic版: ${sicErr || "－"}`,
+              );
+            } else {
+              rawErr = raw === "timeout"
+                ? "timeout"
+                : (raw.err.trim() || `exit ${raw.code}`);
             }
           } catch (err) {
             failures.push(`${job.outRel}\thum2xml: ${err}`);
@@ -888,13 +1102,27 @@ async function main(): Promise<number> {
           // リズム整合エラーを出す曲（訂正前は正常）もここで救済される。
           try {
             const rawText = Deno.readTextFileSync(job.src);
-            const rawSan = sanitizeKern(rawText, { repeats: false, sections: false });
+            const rawSan = sanitizeKern(rawText, {
+              repeats: false,
+              sections: false,
+            });
             if (rawSan !== rawText) {
               Deno.writeTextFileSync(tmpKrn, rawSan);
-              const rawSanConv = await run([tools.hum2xml, tmpKrn], { timeoutMs: CONVERT_TIMEOUT_MS });
-              if (rawSanConv !== "timeout" && rawSanConv.code === 0 && hasNotes(rawSanConv.out)) {
+              const rawSanConv = await run([tools.hum2xml, tmpKrn], {
+                timeoutMs: CONVERT_TIMEOUT_MS,
+              });
+              if (
+                rawSanConv !== "timeout" && rawSanConv.code === 0 &&
+                hasNotes(rawSanConv.out)
+              ) {
                 xml = rawSanConv.out;
                 mxlRawSanitized++;
+                noteRescue(
+                  job.outRel,
+                  "mxl",
+                  "外交的版＋壊れトークン修復",
+                  `sic版: ${sicErr || "－"} / 外交的版: ${rawErr || "－"}`,
+                );
               }
             }
           } catch (err) {
@@ -904,7 +1132,9 @@ async function main(): Promise<number> {
         if (xml === null) {
           mxlFail++;
           mxlPresent = false;
-          failures.push(`${job.outRel}\thum2xml: mxl 生成不能（sic版・修復版・外交的版・外交的修復版すべて失敗）`);
+          failures.push(
+            `${job.outRel}\thum2xml: mxl 生成不能（sic版・修復版・外交的版・外交的修復版すべて失敗）`,
+          );
         } else {
           const done = postProcessXml(xml, job);
           writeMxl(done, job.mxl);
@@ -923,14 +1153,24 @@ async function main(): Promise<number> {
         // 音密度は 1 音/秒を切る）。「30 分超 × 音密度 2 音/秒未満」を壊れとみなし、
         // 外交的版＋壊れトークン修復のテキストで作り直す。それでも直らなければ
         // MIDI は残さず mxl-only にする（動かない MIDI は索引に載せない方針）。
-        const isAbnormal = (sec: number | null, notes: number | null): boolean =>
-          sec !== null && notes !== null && sec > MIDI_ABNORMAL_SEC && notes / sec < MIDI_ABNORMAL_DENSITY;
+        const isAbnormal = (
+          sec: number | null,
+          notes: number | null,
+        ): boolean =>
+          sec !== null && notes !== null && sec > MIDI_ABNORMAL_SEC &&
+          notes / sec < MIDI_ABNORMAL_DENSITY;
         let midiSec = midiDurationSec(job.mid);
         let midiNotes = countMidiNotes(job.mid);
         if (isAbnormal(midiSec, midiNotes) && tools.verovio !== null) {
+          const abDesc = `${Math.round((midiSec ?? 0) / 60)} 分 / ${
+            midiNotes ?? 0
+          } 音`;
           const rebuilt = await toMidi(
             tools,
-            sanitizeKern(Deno.readTextFileSync(job.src), { repeats: true, sections: true }),
+            sanitizeKern(Deno.readTextFileSync(job.src), {
+              repeats: true,
+              sections: true,
+            }),
             tmpMidi,
             job.mid,
           );
@@ -942,14 +1182,20 @@ async function main(): Promise<number> {
             midiOk = false;
             midFail++;
             failures.push(
-              `${job.outRel}\tmidi の時系列が異常（${Math.round((midiSec ?? 0) / 60)} 分 / ${midiNotes ?? 0} 音）` +
-                (rebuilt !== null ? `、再生成も失敗: ${rebuilt}` : "、再生成でも解消せず"),
+              `${job.outRel}\tmidi の時系列が異常（${
+                Math.round((midiSec ?? 0) / 60)
+              } 分 / ${midiNotes ?? 0} 音）` +
+                (rebuilt !== null
+                  ? `、再生成も失敗: ${rebuilt}`
+                  : "、再生成でも解消せず"),
             );
             try {
               Deno.removeSync(job.mid);
             } catch { /* 既に無い */ }
+            clearRescue(job.outRel, "mid"); // 採用版が消えた＝記録も消す
           } else {
             midRebuilt++;
+            noteRescue(job.outRel, "mid", "時系列修復", abDesc);
           }
         }
         const isTruncated = (midiNotes: number | null): boolean =>
@@ -960,6 +1206,9 @@ async function main(): Promise<number> {
         if (isTruncated(midiNotes)) {
           // フォールバック: *> セクション記号と反復記号を平坦化した版で作り直して
           // 再監査する（verovio の ExpansionMap 解決失敗で MIDI が途中で切れる）。
+          const truncDesc = `note-on ${
+            midiNotes ?? 0
+          } / mxl ノート ${xmlNotes}`;
           const base = corrected ?? await correctedKern(tools, job.src);
           if (base !== null && tools.verovio !== null) {
             const err = await toMidi(
@@ -973,6 +1222,12 @@ async function main(): Promise<number> {
               if (!isTruncated(retry)) {
                 midiNotes = retry;
                 midFallback++;
+                noteRescue(
+                  job.outRel,
+                  "mid",
+                  "突合検査:壊れトークン修復",
+                  truncDesc,
+                );
               }
             }
           }
@@ -981,22 +1236,16 @@ async function main(): Promise<number> {
           // verovio が途中で切れている＝不完全な MIDI は索引に載せずファイルも残さない
           midiOk = false;
           midFail++;
-          failures.push(`${job.outRel}\tmidi が不完全（note-on ${midiNotes} / mxl ノート ${xmlNotes}）`);
+          failures.push(
+            `${job.outRel}\tmidi が不完全（note-on ${midiNotes} / mxl ノート ${xmlNotes}）`,
+          );
           try {
             Deno.removeSync(job.mid);
           } catch { /* 既に無い */ }
+          clearRescue(job.outRel, "mid"); // 採用版が消えた＝記録も消す
         }
       }
 
-      const entry = {
-        title: titleFor(h),
-        composer: displayName(h.com),
-        born: cdt.born ?? "",
-        died: cdt.died ?? "",
-        // 原資料（URL-scan）。無いコーパスは RISM の permalink を代わりに使う。
-        source: scanUrl(h.urlScan) || scanUrl(h.rism) || scanUrl(h.rismParent),
-        date: h.pdt,
-      };
       if (midiOk) {
         entries.push({ ...entry, file: `${COLLECTION}/${job.outRel}.mid` });
       } else if (mxlPresent) {
@@ -1008,28 +1257,78 @@ async function main(): Promise<number> {
       if (i % 200 === 0) console.log(`  progress: ${i}/${work.length}`);
     }
   };
-  await Promise.all(Array.from({ length: Math.max(1, workers) }, (_, i) => worker(i)));
+  await Promise.all(
+    Array.from({ length: Math.max(1, workers) }, (_, i) => worker(i)),
+  );
 
   // composer.tsv に無い作曲者名は localize.js が info.composer を消してしまうので検証する。
   const tsvNames = new Set(
-    Deno.readTextFileSync("composer.tsv").trimEnd().split("\n").flatMap((row) => row.split("\t")),
+    Deno.readTextFileSync("composer.tsv").trimEnd().split("\n").flatMap((row) =>
+      row.split("\t")
+    ),
   );
-  const missing = [...new Set(entries.map((e) => e.composer).filter((c) => c && !tsvNames.has(c)))].sort();
+  const missing = [
+    ...new Set(
+      entries.map((e) => e.composer).filter((c) => c && !tsvNames.has(c)),
+    ),
+  ].sort();
 
   entries.sort((a, b) => a.file.localeCompare(b.file));
-  await Deno.writeTextFile(join("vendor", `${COLLECTION}.json`), JSON.stringify(entries, null, "\t") + "\n");
-  // 前回の失敗ログを残さない（冪等性。失敗が無ければ消す）。
-  if (failures.length) await Deno.writeTextFile(FAILURE_LOG, failures.join("\n") + "\n");
-  else if (existsSync(FAILURE_LOG)) Deno.removeSync(FAILURE_LOG);
+  // --index-only: 索引だけを確定させる。失敗ログと修復版レジストリは各チャンクの
+  // --force 実行で既に最終値になっているので触らない（このモードは変換・検証を
+  // 一切しないので再計算もできない）。
+  if (indexOnly) {
+    await Deno.writeTextFile(
+      join("vendor", `${COLLECTION}.json`),
+      JSON.stringify(entries, null, "\t") + "\n",
+    );
+  } else if (noIndex) {
+    // --no-index: チャンク実行中は索引と失敗ログを書かない（途中で落ちても既存の
+    // 索引を壊さない）。修復版レジストリはチャンクごとに累積する仕様なので書く。
+    console.log(
+      `build_humdrum_polish[${COLLECTION}]: --no-index のため索引・失敗ログは書かない（このチャンクの分 ${entries.length} 件）`,
+    );
+  } else {
+    await Deno.writeTextFile(
+      join("vendor", `${COLLECTION}.json`),
+      JSON.stringify(entries, null, "\t") + "\n",
+    );
+    // 前回の失敗ログを残さない（冪等性。失敗が無ければ消す）。
+    if (failures.length) {
+      await Deno.writeTextFile(FAILURE_LOG, failures.join("\n") + "\n");
+    } else if (existsSync(FAILURE_LOG)) Deno.removeSync(FAILURE_LOG);
+  }
+  // 修復版レジストリも冪等に書き出す（修復が無ければ消す）。ファイル名順。
+  const rescueLines = [...rescues.entries()].sort((a, b) =>
+    a[0].localeCompare(b[0])
+  )
+    .flatMap(([file, r]) =>
+      (["mid", "mxl"] as const).flatMap((k) =>
+        r[k] ? [`${file}\t${k}\t${r[k]}`] : []
+      )
+    );
+  if (rescueLines.length) {
+    await Deno.writeTextFile(RESCUE_LOG, rescueLines.join("\n") + "\n");
+  } else if (existsSync(RESCUE_LOG)) Deno.removeSync(RESCUE_LOG);
 
   console.log(
-    `build_humdrum_polish[${COLLECTION}]: 索引 ${entries.length} 件（うち mxl-only ${mxlOnly}） / ` +
-      `mid ok ${midOk} skip ${midSkip} fail ${midFail}（壊れトークン修復で救済 ${midFallback}, 時系列修復 ${midRebuilt}） / ` +
-      `mxl ok ${mxlOk} skip ${mxlSkip}（壊れトークン修復 ${mxlSanitized}, 外交的版へ切替 ${mxlFallback}, 外交的版修復 ${mxlRawSanitized}, 失敗 ${mxlFail}）` +
-      (failures.length ? ` / 失敗ログ ${failures.length} 件（${FAILURE_LOG}）` : ""),
+    indexOnly
+      ? `build_humdrum_polish[${COLLECTION}]: 索引 ${entries.length} 件（うち mxl-only ${mxlOnly}）を再構成（--index-only: 変換・検証なし）` +
+        ` / 修復履歴 ${rescueLines.length} 件（${RESCUE_LOG}）・失敗ログ（${FAILURE_LOG}）は維持`
+      : `build_humdrum_polish[${COLLECTION}]: 索引 ${entries.length} 件（うち mxl-only ${mxlOnly}） / ` +
+        `mid ok ${midOk} skip ${midSkip} fail ${midFail}（壊れトークン修復で救済 ${midFallback}, 時系列修復 ${midRebuilt}） / ` +
+        `mxl ok ${mxlOk} skip ${mxlSkip}（壊れトークン修復 ${mxlSanitized}, 外交的版へ切替 ${mxlFallback}, 外交的版修復 ${mxlRawSanitized}, 失敗 ${mxlFail}）` +
+        (failures.length
+          ? ` / 失敗ログ ${failures.length} 件（${FAILURE_LOG}）`
+          : "") +
+        ` / 修復履歴 ${rescueLines.length} 件（${RESCUE_LOG}）`,
   );
   if (missing.length) {
-    console.log(`warning: composer.tsv 未登録の作曲者 ${missing.length} 名（index では composer が消える）: ${missing.slice(0, 10).join(" / ")}${missing.length > 10 ? " …" : ""}`);
+    console.log(
+      `warning: composer.tsv 未登録の作曲者 ${missing.length} 名（index では composer が消える）: ${
+        missing.slice(0, 10).join(" / ")
+      }${missing.length > 10 ? " …" : ""}`,
+    );
   }
   return 0;
 }
