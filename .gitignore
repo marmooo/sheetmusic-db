@@ -12,10 +12,14 @@ wheels/
 # MuseScore AppImage — too large for git; download separately (see README.md)
 tools/*.AppImage
 
+# 配布 zip（大きすぎるのでリポジトリには含めない。手で vendor/ に置く＝README.md 参照）
+vendor/*.zip
+
 # 中間生成物（ビルド時に毎回作り直す。内容は vendor/ から再生成できる）
 vendor/.mxl-tmp/
 vendor/.mutopia-tmp/
 vendor/.humdrum-tmp/
+vendor/.pdsa-tmp/
 
 # 失敗ログ（ビルドのたびに書き換えられる）
 mxl-failures.log
