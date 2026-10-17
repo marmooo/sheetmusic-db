@@ -52,6 +52,14 @@ sh tools/build_humtools.sh
 deno run -A tools/build_humdrum_polish.ts --collection humdrum-polish-scores --workers "${HUMDRUM_WORKERS:-3}"
 deno run -A tools/build_humdrum_polish.ts --collection humdrum-chopin-first-editions --workers "${HUMDRUM_WORKERS:-3}"
 
+# 1h. Public Domain Song Anthology（UVA Dataverse、CC0 のパブリックドメイン
+#     歌曲集 348 曲）: zip 内の MusicXML を mimetype 先頭の .mxl に再パックし、
+#     その .mxl から MuseScore で .mid を docs/mid/PublicDomainSongAnthology へ。
+#     配布 zip は vendor/doi-10.18130-v3-c4rd06.zip に手で置く（README.md 参照、
+#     無い場合は警告して継続）。冪等（生成済みはスキップ、--force で再生成）。
+#     mscore が無い環境では .mxl だけ作られる。
+deno run -A tools/build_pdsa.ts --workers "${PDSA_WORKERS:-3}"
+
 # 2. MusicXML (.mxl) for ABC-sourced works only (idempotent; failures are
 #    logged to mxl-failures.log and do not abort the build).
 #    LilyPond-sourced collections (mutopia, lilypond-songs) are MIDI-only:

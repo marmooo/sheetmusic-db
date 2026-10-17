@@ -1,0 +1,1338 @@
+[
+	{
+		"title": "String Quartet No.1",
+		"composer": "Alexander Borodin",
+		"file": "StringQuartets/scores/Borodin,_Alexander/String_Quartet_No.1/sq8811375.mxl",
+		"corpus": "stringquartets",
+		"born": "1833",
+		"died": "1887"
+	},
+	{
+		"title": "String Quartet No.2",
+		"composer": "Alexander Borodin",
+		"file": "StringQuartets/scores/Borodin,_Alexander/String_Quartet_No.2/sq10675759.mxl",
+		"corpus": "stringquartets",
+		"born": "1833",
+		"died": "1887"
+	},
+	{
+		"title": "String Quartet in A major",
+		"composer": "Amanda Maier",
+		"file": "StringQuartets/scores/Maier,_Amanda/String_Quartet_in_A_major/sq7551068.mxl",
+		"corpus": "stringquartets",
+		"born": "1853",
+		"died": "1894"
+	},
+	{
+		"title": "Echo of Songs, B.152",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/Echo_of_Songs,_B.152/sq24838828.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "Echo of Songs, B.152",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/Echo_of_Songs,_B.152/sq24883141.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "Echo of Songs, B.152",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/Echo_of_Songs,_B.152/sq25601941.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "Echo of Songs, B.152",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/Echo_of_Songs,_B.152/sq24619027.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "Echo of Songs, B.152",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/Echo_of_Songs,_B.152/sq26040274.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "Echo of Songs, B.152",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/Echo_of_Songs,_B.152/sq26052745.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "Echo of Songs, B.152",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/Echo_of_Songs,_B.152/sq25820692.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "Echo of Songs, B.152",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/Echo_of_Songs,_B.152/sq25022848.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "Echo of Songs, B.152",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/Echo_of_Songs,_B.152/sq24409123.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "Echo of Songs, B.152",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/Echo_of_Songs,_B.152/sq26052757.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "Echo of Songs, B.152",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/Echo_of_Songs,_B.152/sq26037754.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "Echo of Songs, B.152",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/Echo_of_Songs,_B.152/sq24602446.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "String Quartet No.10, Op.51",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/String_Quartet_No.10,_Op.51/sq9137469.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "String Quartet No.11, Op.61",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/String_Quartet_No.11,_Op.61/sq27306844.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "String Quartet No.12, Op.96 (“American”)",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/String_Quartet_No.12,_Op.96_(“American”)/sq8885439.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "String Quartet No.14, Op.105",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/String_Quartet_No.14,_Op.105/sq23996920.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "String Quartet No.8, Op.80",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/String_Quartet_No.8,_Op.80/sq24807751.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "String Quartet No.9, Op.34",
+		"composer": "Antonín Dvořák",
+		"file": "StringQuartets/scores/Dvořák,_Antonín/String_Quartet_No.9,_Op.34/sq28001095.mxl",
+		"corpus": "stringquartets",
+		"born": "1841",
+		"died": "1904"
+	},
+	{
+		"title": "String Quartet No.1",
+		"composer": "Bedřich Smetana",
+		"file": "StringQuartets/scores/Smetana,_Bedřich/String_Quartet_No.1/sq7483523.mxl",
+		"corpus": "stringquartets",
+		"born": "1824",
+		"died": "1884"
+	},
+	{
+		"title": "String Quartet in B-flat major, Kr.192",
+		"composer": "Carl Ditters von Dittersdorf",
+		"file": "StringQuartets/scores/Dittersdorf,_Carl_Ditters_von/String_Quartet_in_B-flat_major,_Kr.192/sq19626475.mxl",
+		"corpus": "stringquartets",
+		"born": "1739",
+		"died": "1799"
+	},
+	{
+		"title": "String Quartet in D major, Kr.191",
+		"composer": "Carl Ditters von Dittersdorf",
+		"file": "StringQuartets/scores/Dittersdorf,_Carl_Ditters_von/String_Quartet_in_D_major,_Kr.191/sq27449398.mxl",
+		"corpus": "stringquartets",
+		"born": "1739",
+		"died": "1799"
+	},
+	{
+		"title": "String Quartet in G major, Kr.193",
+		"composer": "Carl Ditters von Dittersdorf",
+		"file": "StringQuartets/scores/Dittersdorf,_Carl_Ditters_von/String_Quartet_in_G_major,_Kr.193/sq35678303.mxl",
+		"corpus": "stringquartets",
+		"born": "1739",
+		"died": "1799"
+	},
+	{
+		"title": "String Quartet",
+		"composer": "César Franck",
+		"file": "StringQuartets/scores/Franck,_César/String_Quartet/sq26652775.mxl",
+		"corpus": "stringquartets",
+		"born": "1822",
+		"died": "1890"
+	},
+	{
+		"title": "String Quartet No.3 in A minor",
+		"composer": "Charles Gounod",
+		"file": "StringQuartets/scores/Gounod,_Charles/String_Quartet_No.3_in_A_minor/sq7434431.mxl",
+		"corpus": "stringquartets",
+		"born": "1818",
+		"died": "1893"
+	},
+	{
+		"title": "String Quartet No.1, Op.44",
+		"composer": "Charles Villiers Stanford",
+		"file": "StringQuartets/scores/Stanford,_Charles_Villiers/String_Quartet_No.1,_Op.44/sq10517302.mxl",
+		"corpus": "stringquartets",
+		"born": "1852",
+		"died": "1924"
+	},
+	{
+		"title": "String Quartet in G minor, Op.10",
+		"composer": "Claude Debussy",
+		"file": "StringQuartets/scores/Debussy,_Claude/String_Quartet_in_G_minor,_Op.10/sq8661306.mxl",
+		"corpus": "stringquartets",
+		"born": "1862",
+		"died": "1918"
+	},
+	{
+		"title": "String Quartet, Op.19",
+		"composer": "Edouard Lalo",
+		"file": "StringQuartets/scores/Lalo,_Edouard/String_Quartet,_Op.19/sq14619670.mxl",
+		"corpus": "stringquartets",
+		"born": "1823",
+		"died": "1892"
+	},
+	{
+		"title": "String Quartet No.1, Op.27",
+		"composer": "Edvard Grieg",
+		"file": "StringQuartets/scores/Grieg,_Edvard/String_Quartet_No.1,_Op.27/sq9631717.mxl",
+		"corpus": "stringquartets",
+		"born": "1843",
+		"died": "1907"
+	},
+	{
+		"title": "String Quartet in A Major",
+		"composer": "Emilie Mayer",
+		"file": "StringQuartets/scores/Mayer,_Emilie/String_Quartet_in_A_Major/sq8818128.mxl",
+		"corpus": "stringquartets",
+		"born": "1812",
+		"died": "1883"
+	},
+	{
+		"title": "String Quartet in D Major",
+		"composer": "Emilie Mayer",
+		"file": "StringQuartets/scores/Mayer,_Emilie/String_Quartet_in_D_Major/sq7588853.mxl",
+		"corpus": "stringquartets",
+		"born": "1812",
+		"died": "1883"
+	},
+	{
+		"title": "String Quartet in D Minor",
+		"composer": "Emilie Mayer",
+		"file": "StringQuartets/scores/Mayer,_Emilie/String_Quartet_in_D_Minor/sq7643891.mxl",
+		"corpus": "stringquartets",
+		"born": "1812",
+		"died": "1883"
+	},
+	{
+		"title": "String Quartet in E minor",
+		"composer": "Emilie Mayer",
+		"file": "StringQuartets/scores/Mayer,_Emilie/String_Quartet_in_E_minor/sq7556360.mxl",
+		"corpus": "stringquartets",
+		"born": "1812",
+		"died": "1883"
+	},
+	{
+		"title": "String Quartet in F Major",
+		"composer": "Emilie Mayer",
+		"file": "StringQuartets/scores/Mayer,_Emilie/String_Quartet_in_F_Major/sq8915514.mxl",
+		"corpus": "stringquartets",
+		"born": "1812",
+		"died": "1883"
+	},
+	{
+		"title": "String Quartet in G minor, Op.14",
+		"composer": "Emilie Mayer",
+		"file": "StringQuartets/scores/Mayer,_Emilie/String_Quartet_in_G_minor,_Op.14/sq7236909.mxl",
+		"corpus": "stringquartets",
+		"born": "1812",
+		"died": "1883"
+	},
+	{
+		"title": "String Quartet in G minor, Op.14",
+		"composer": "Emilie Mayer",
+		"file": "StringQuartets/scores/Mayer,_Emilie/String_Quartet_in_G_minor,_Op.14/sq7095930.mxl",
+		"corpus": "stringquartets",
+		"born": "1812",
+		"died": "1883"
+	},
+	{
+		"title": "String Quartet in G minor, Op.14",
+		"composer": "Emilie Mayer",
+		"file": "StringQuartets/scores/Mayer,_Emilie/String_Quartet_in_G_minor,_Op.14/sq7082029.mxl",
+		"corpus": "stringquartets",
+		"born": "1812",
+		"died": "1883"
+	},
+	{
+		"title": "String Quartet in G minor, Op.14",
+		"composer": "Emilie Mayer",
+		"file": "StringQuartets/scores/Mayer,_Emilie/String_Quartet_in_G_minor,_Op.14/sq7070319.mxl",
+		"corpus": "stringquartets",
+		"born": "1812",
+		"died": "1883"
+	},
+	{
+		"title": "String Quartet in E-flat major, Op. 277",
+		"composer": "Fanny (Mendelssohn) Hensel",
+		"file": "StringQuartets/scores/Hensel,_Fanny_(Mendelssohn)/String_Quartet_in_E-flat_major,_Op._277/sq7577795.mxl",
+		"corpus": "stringquartets",
+		"born": "1805",
+		"died": "1847"
+	},
+	{
+		"title": "String Quartet No.1, Op.12",
+		"composer": "Felix Mendelssohn",
+		"file": "StringQuartets/scores/Mendelssohn,_Felix/String_Quartet_No.1,_Op.12/sq7224846.mxl",
+		"corpus": "stringquartets",
+		"born": "1809",
+		"died": "1847"
+	},
+	{
+		"title": "String Quartet No.2, Op.13",
+		"composer": "Felix Mendelssohn",
+		"file": "StringQuartets/scores/Mendelssohn,_Felix/String_Quartet_No.2,_Op.13/sq8885571.mxl",
+		"corpus": "stringquartets",
+		"born": "1809",
+		"died": "1847"
+	},
+	{
+		"title": "String Quartet No.3, Op.44 No.1",
+		"composer": "Felix Mendelssohn",
+		"file": "StringQuartets/scores/Mendelssohn,_Felix/String_Quartet_No.3,_Op.44_No.1/sq25717423.mxl",
+		"corpus": "stringquartets",
+		"born": "1809",
+		"died": "1847"
+	},
+	{
+		"title": "String Quartet No.4 in E minor, Op.44 No.2",
+		"composer": "Felix Mendelssohn",
+		"file": "StringQuartets/scores/Mendelssohn,_Felix/String_Quartet_No.4_in_E_minor,_Op.44_No.2/sq8623643.mxl",
+		"corpus": "stringquartets",
+		"born": "1809",
+		"died": "1847"
+	},
+	{
+		"title": "String Quartet No.6 in F Minor, Op.80",
+		"composer": "Felix Mendelssohn",
+		"file": "StringQuartets/scores/Mendelssohn,_Felix/String_Quartet_No.6_in_F_Minor,_Op.80/sq8561633.mxl",
+		"corpus": "stringquartets",
+		"born": "1809",
+		"died": "1847"
+	},
+	{
+		"title": "String Quartet No.1, Op.19, BV 208",
+		"composer": "Ferruccio Busoni",
+		"file": "StringQuartets/scores/Busoni,_Ferruccio/String_Quartet_No.1,_Op.19,_BV_208/sq11154985.mxl",
+		"corpus": "stringquartets",
+		"born": "1866",
+		"died": "1924"
+	},
+	{
+		"title": "String Quartet No.2, Op.26, BV 225",
+		"composer": "Ferruccio Busoni",
+		"file": "StringQuartets/scores/Busoni,_Ferruccio/String_Quartet_No.2,_Op.26,_BV_225/sq22638631.mxl",
+		"corpus": "stringquartets",
+		"born": "1866",
+		"died": "1924"
+	},
+	{
+		"title": "String Quartet in C minor, RH 189",
+		"composer": "François Joseph Gossec",
+		"file": "StringQuartets/scores/Gossec,_François_Joseph/String_Quartet_in_C_minor,_RH_189/sq27571393.mxl",
+		"corpus": "stringquartets",
+		"born": "1734",
+		"died": "1829"
+	},
+	{
+		"title": "String Quartet No.9 in D major",
+		"composer": "Franz Anton Hoffmeister",
+		"file": "StringQuartets/scores/Hoffmeister,_Franz_Anton/String_Quartet_No.9_in_D_major/sq12701461.mxl",
+		"corpus": "stringquartets",
+		"born": "1754",
+		"died": "1812"
+	},
+	{
+		"title": "String Quartet in A minor, D.804, No.13",
+		"composer": "Franz Schubert",
+		"file": "StringQuartets/scores/Schubert,_Franz/String_Quartet_in_A_minor,_D.804,_No.13/sq29218964.mxl",
+		"corpus": "stringquartets",
+		"born": "1797",
+		"died": "1828"
+	},
+	{
+		"title": "String Quartet in B-flat major, D.36, No.3",
+		"composer": "Franz Schubert",
+		"file": "StringQuartets/scores/Schubert,_Franz/String_Quartet_in_B-flat_major,_D.36,_No.3/sq30897104.mxl",
+		"corpus": "stringquartets",
+		"born": "1797",
+		"died": "1828"
+	},
+	{
+		"title": "String Quartet in C minor, D.703, No.12",
+		"composer": "Franz Schubert",
+		"file": "StringQuartets/scores/Schubert,_Franz/String_Quartet_in_C_minor,_D.703,_No.12/sq7648382.mxl",
+		"corpus": "stringquartets",
+		"born": "1797",
+		"died": "1828"
+	},
+	{
+		"title": "String Quartet in D minor, D.810, No.14 (“Death and the Maiden”)",
+		"composer": "Franz Schubert",
+		"file": "StringQuartets/scores/Schubert,_Franz/String_Quartet_in_D_minor,_D.810,_No.14_(“Death_and_the_Maiden”)/sq7397765.mxl",
+		"corpus": "stringquartets",
+		"born": "1797",
+		"died": "1828"
+	},
+	{
+		"title": "String Quartet in E major, D.353, No.11",
+		"composer": "Franz Schubert",
+		"file": "StringQuartets/scores/Schubert,_Franz/String_Quartet_in_E_major,_D.353,_No.11/sq27306670.mxl",
+		"corpus": "stringquartets",
+		"born": "1797",
+		"died": "1828"
+	},
+	{
+		"title": "String Quartet in E-flat major, D.87, No.10",
+		"composer": "Franz Schubert",
+		"file": "StringQuartets/scores/Schubert,_Franz/String_Quartet_in_E-flat_major,_D.87,_No.10/sq26745994.mxl",
+		"corpus": "stringquartets",
+		"born": "1797",
+		"died": "1828"
+	},
+	{
+		"title": "String Quartet in G major, D.887, No.15",
+		"composer": "Franz Schubert",
+		"file": "StringQuartets/scores/Schubert,_Franz/String_Quartet_in_G_major,_D.887,_No.15/sq17329942.mxl",
+		"corpus": "stringquartets",
+		"born": "1797",
+		"died": "1828"
+	},
+	{
+		"title": "String Quartet in G minor, D.18, No.1",
+		"composer": "Franz Schubert",
+		"file": "StringQuartets/scores/Schubert,_Franz/String_Quartet_in_G_minor,_D.18,_No.1/sq26227081.mxl",
+		"corpus": "stringquartets",
+		"born": "1797",
+		"died": "1828"
+	},
+	{
+		"title": "String Quartet, Op.121",
+		"composer": "Gabriel Fauré",
+		"file": "StringQuartets/scores/Fauré,_Gabriel/String_Quartet,_Op.121/sq7358708.mxl",
+		"corpus": "stringquartets",
+		"born": "1845",
+		"died": "1924"
+	},
+	{
+		"title": "String Quartet No.28 in E-flat major, Op.54",
+		"composer": "George Onslow",
+		"file": "StringQuartets/scores/Onslow,_George/String_Quartet_No.28_in_E-flat_major,_Op.54/sq34642727.mxl",
+		"corpus": "stringquartets",
+		"born": "1784",
+		"died": "1853"
+	},
+	{
+		"title": "String Quartet in E minor, W 2a.2",
+		"composer": "Giovanni Battista Viotti",
+		"file": "StringQuartets/scores/Viotti,_Giovanni_Battista/String_Quartet_in_E_minor,_W_2a.2/sq11246134.mxl",
+		"corpus": "stringquartets",
+		"born": "1755",
+		"died": "1824"
+	},
+	{
+		"title": "String Quartet in G minor, W 2a.1",
+		"composer": "Giovanni Battista Viotti",
+		"file": "StringQuartets/scores/Viotti,_Giovanni_Battista/String_Quartet_in_G_minor,_W_2a.1/sq11572051.mxl",
+		"corpus": "stringquartets",
+		"born": "1755",
+		"died": "1824"
+	},
+	{
+		"title": "String Quartet",
+		"composer": "Giuseppe Verdi",
+		"file": "StringQuartets/scores/Verdi,_Giuseppe/String_Quartet/sq22948888.mxl",
+		"corpus": "stringquartets",
+		"born": "1813",
+		"died": "1901"
+	},
+	{
+		"title": "String Quartet No.1, Op.44",
+		"composer": "Henri Vieuxtemps",
+		"file": "StringQuartets/scores/Vieuxtemps,_Henri/String_Quartet_No.1,_Op.44/sq13541194.mxl",
+		"corpus": "stringquartets",
+		"born": "1820",
+		"died": "1881"
+	},
+	{
+		"title": "Italian Serenade",
+		"composer": "Hugo Wolf",
+		"file": "StringQuartets/scores/Wolf,_Hugo/Italian_Serenade/sq8812200.mxl",
+		"corpus": "stringquartets",
+		"born": "1860",
+		"died": "1903"
+	},
+	{
+		"title": "String Quartet",
+		"composer": "Hugo Wolf",
+		"file": "StringQuartets/scores/Wolf,_Hugo/String_Quartet/sq8823783.mxl",
+		"corpus": "stringquartets",
+		"born": "1860",
+		"died": "1903"
+	},
+	{
+		"title": "String Quartet No.3, Op.90",
+		"composer": "Johann Wenzel Kalliwoda",
+		"file": "StringQuartets/scores/Kalliwoda,_Johann_Wenzel/String_Quartet_No.3,_Op.90/sq7384409.mxl",
+		"corpus": "stringquartets",
+		"born": "1801",
+		"died": "1866"
+	},
+	{
+		"title": "String Quartet No.1, Op.51 No.1",
+		"composer": "Johannes Brahms",
+		"file": "StringQuartets/scores/Brahms,_Johannes/String_Quartet_No.1,_Op.51_No.1/sq7108150.mxl",
+		"corpus": "stringquartets",
+		"born": "1833",
+		"died": "1897"
+	},
+	{
+		"title": "String Quartet No.2, Op.51 No.2",
+		"composer": "Johannes Brahms",
+		"file": "StringQuartets/scores/Brahms,_Johannes/String_Quartet_No.2,_Op.51_No.2/sq7302602.mxl",
+		"corpus": "stringquartets",
+		"born": "1833",
+		"died": "1897"
+	},
+	{
+		"title": "String Quartet No.3, Op.67",
+		"composer": "Johannes Brahms",
+		"file": "StringQuartets/scores/Brahms,_Johannes/String_Quartet_No.3,_Op.67/sq8928855.mxl",
+		"corpus": "stringquartets",
+		"born": "1833",
+		"died": "1897"
+	},
+	{
+		"title": "String Quartet in C major, Op.1 No.1",
+		"composer": "Joseph Bologne Saint-Georges",
+		"file": "StringQuartets/scores/Saint-Georges,_Joseph_Bologne/String_Quartet_in_C_major,_Op.1_No.1/sq8437358.mxl",
+		"corpus": "stringquartets",
+		"born": "1745",
+		"died": "1799"
+	},
+	{
+		"title": "String Quartet in C minor, Op.1 No.4",
+		"composer": "Joseph Bologne Saint-Georges",
+		"file": "StringQuartets/scores/Saint-Georges,_Joseph_Bologne/String_Quartet_in_C_minor,_Op.1_No.4/sq8437280.mxl",
+		"corpus": "stringquartets",
+		"born": "1745",
+		"died": "1799"
+	},
+	{
+		"title": "String Quartet in D major, Op.1 No.6",
+		"composer": "Joseph Bologne Saint-Georges",
+		"file": "StringQuartets/scores/Saint-Georges,_Joseph_Bologne/String_Quartet_in_D_major,_Op.1_No.6/sq10490761.mxl",
+		"corpus": "stringquartets",
+		"born": "1745",
+		"died": "1799"
+	},
+	{
+		"title": "String Quartet in E-flat major, Op.1 No.2",
+		"composer": "Joseph Bologne Saint-Georges",
+		"file": "StringQuartets/scores/Saint-Georges,_Joseph_Bologne/String_Quartet_in_E-flat_major,_Op.1_No.2/sq8438840.mxl",
+		"corpus": "stringquartets",
+		"born": "1745",
+		"died": "1799"
+	},
+	{
+		"title": "String Quartet in G minor, Op.1 No.3",
+		"composer": "Joseph Bologne Saint-Georges",
+		"file": "StringQuartets/scores/Saint-Georges,_Joseph_Bologne/String_Quartet_in_G_minor,_Op.1_No.3/sq8438915.mxl",
+		"corpus": "stringquartets",
+		"born": "1745",
+		"died": "1799"
+	},
+	{
+		"title": "String Quartet in G minor, Op.1 No.5",
+		"composer": "Joseph Bologne Saint-Georges",
+		"file": "StringQuartets/scores/Saint-Georges,_Joseph_Bologne/String_Quartet_in_G_minor,_Op.1_No.5/sq8438999.mxl",
+		"corpus": "stringquartets",
+		"born": "1745",
+		"died": "1799"
+	},
+	{
+		"title": "Die Worte des Erlösers am Kreuze, Hob.III50–56, Op.51",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/Die_Worte_des_Erlösers_am_Kreuze,_Hob.III50–56,_Op.51/sq19815031.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in A major, Hob.III24, Op.9 No.6",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_A_major,_Hob.III24,_Op.9_No.6/sq9146376.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in A major, Hob.III36, Op.20 No.6",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_A_major,_Hob.III36,_Op.20_No.6/sq8796660.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in A major, Hob.III7, Op.2 No.1",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_A_major,_Hob.III7,_Op.2_No.1/sq25463992.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in B minor, Hob.III68, Op.64 No.2",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_B_minor,_Hob.III68,_Op.64_No.2/sq7114183.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in B-flat major (“La Chasse”), Hob. III1, Op.1 No.1",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_B-flat_major_(“La_Chasse”),_Hob._III1,_Op.1_No.1/sq8461409.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in B-flat major, Hob.III12, Op.2 No.6",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III12,_Op.2_No.6/sq34642829.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in B-flat major, Hob.III23, Op.9 No.5",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III23,_Op.9_No.5/sq9647458.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in B-flat major, Hob.III5, Op.1 No.5",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III5,_Op.1_No.5/sq8556926.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in B-flat major, Hob.III67, Op.64 No.3",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III67,_Op.64_No.3/sq7123582.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in B-flat major, Hob.III78, Op.76 No.4",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_B-flat_major,_Hob.III78,_Op.76_No.4/sq17317312.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in C major, Hob.III19, Op.9 No.1",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_C_major,_Hob.III19,_Op.9_No.1/sq9961690.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in C major, Hob.III32, Op.20 No.2",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_C_major,_Hob.III32,_Op.20_No.2/sq8088531.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in C major, Hob.III6, Op.1 No.6",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_C_major,_Hob.III6,_Op.1_No.6/sq8806134.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in C major, Hob.III65, Op.64 No.1",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_C_major,_Hob.III65,_Op.64_No.1/sq7127785.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in C major, Hob.III72, Op.74 No.1",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_C_major,_Hob.III72,_Op.74_No.1/sq10372717.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in C major, Hob.III77, Op.76 No.3",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_C_major,_Hob.III77,_Op.76_No.3/sq20428156.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in D major, Hob.III3, Op.1 No.3",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_D_major,_Hob.III3,_Op.1_No.3/sq8806746.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in D major, Hob.III34, Op.20 No.4",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_D_major,_Hob.III34,_Op.20_No.4/sq8509238.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in D major, Hob.III63, Op.64 No.5",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_D_major,_Hob.III63,_Op.64_No.5/sq7284122.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in D major, Hob.III79, Op.76 No.5",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_D_major,_Hob.III79,_Op.76_No.5/sq22641487.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in D minor, Hob.III22, Op.9 No.4",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_D_minor,_Hob.III22,_Op.9_No.4/sq10414906.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in D minor, Hob.III76, Op.76 No.2",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_D_minor,_Hob.III76,_Op.76_No.2/sq12772795.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in E major, Hob.III8, Op.2 No.2",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_E_major,_Hob.III8,_Op.2_No.2/sq26380840.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in E-flat major, Hob.III2, Op.1 No.2",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III2,_Op.1_No.2/sq8806881.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in E-flat major, Hob.III20, Op.9 No.2",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III20,_Op.9_No.2/sq10328092.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in E-flat major, Hob.III31, Op.20 No.1",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III31,_Op.20_No.1/sq8075304.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in E-flat major, Hob.III64, Op.64 No.6",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III64,_Op.64_No.6/sq7300376.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in E-flat major, Hob.III80, Op.76 No.6",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III80,_Op.76_No.6/sq22779031.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in E-flat major, Hob.III9, Op.2 No.3",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_E-flat_major,_Hob.III9,_Op.2_No.3/sq26595778.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in F major, Hob.III73, Op.74 No.2",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_F_major,_Hob.III73,_Op.74_No.2/sq10307350.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in F minor, Hob.III35, Op.20 No.5",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_F_minor,_Hob.III35,_Op.20_No.5/sq8807040.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in G major, Hob.III21, Op.9 No.3",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_G_major,_Hob.III21,_Op.9_No.3/sq10381459.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in G major, Hob.III4, Op.1 No.4",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_G_major,_Hob.III4,_Op.1_No.4/sq8807667.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in G major, Hob.III66, Op.64, No.4",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_G_major,_Hob.III66,_Op.64,_No.4/sq7249986.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in G major, Hob.III75, Op.76 No.1",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_G_major,_Hob.III75,_Op.76_No.1/sq15049456.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in G minor, Hob.III33, Op.20 No.3",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_G_minor,_Hob.III33,_Op.20_No.3/sq8455808.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet in G minor, Hob.III74, Op.74 No.3 (The Horseman)",
+		"composer": "Joseph Haydn",
+		"file": "StringQuartets/scores/Haydn,_Joseph/String_Quartet_in_G_minor,_Hob.III74,_Op.74_No.3_(The_Horseman)/sq10313029.mxl",
+		"corpus": "stringquartets",
+		"born": "1732",
+		"died": "1809"
+	},
+	{
+		"title": "String Quartet No.1 in D minor",
+		"composer": "Juan Crisóstomo de Arriaga",
+		"file": "StringQuartets/scores/Arriaga,_Juan_Crisóstomo_de/String_Quartet_No.1_in_D_minor/sq13744399.mxl",
+		"corpus": "stringquartets",
+		"born": "1806",
+		"died": "1826"
+	},
+	{
+		"title": "String Quartet No.2 in A major",
+		"composer": "Juan Crisóstomo de Arriaga",
+		"file": "StringQuartets/scores/Arriaga,_Juan_Crisóstomo_de/String_Quartet_No.2_in_A_major/sq34038344.mxl",
+		"corpus": "stringquartets",
+		"born": "1806",
+		"died": "1826"
+	},
+	{
+		"title": "String Quartet No.3 in E-flat Major",
+		"composer": "Juan Crisóstomo de Arriaga",
+		"file": "StringQuartets/scores/Arriaga,_Juan_Crisóstomo_de/String_Quartet_No.3_in_E-flat_Major/sq7383977.mxl",
+		"corpus": "stringquartets",
+		"born": "1806",
+		"died": "1826"
+	},
+	{
+		"title": "String Quartet No.1, Op.4 No.1",
+		"composer": "Louis Spohr",
+		"file": "StringQuartets/scores/Spohr,_Louis/String_Quartet_No.1,_Op.4_No.1/sq27975730.mxl",
+		"corpus": "stringquartets",
+		"born": "1784",
+		"died": "1859"
+	},
+	{
+		"title": "Grosse Fuge in B-flat major, Op.133",
+		"composer": "Ludwig van Beethoven",
+		"file": "StringQuartets/scores/Beethoven,_Ludwig_van/Grosse_Fuge_in_B-flat_major,_Op.133/sq10502527.mxl",
+		"corpus": "stringquartets",
+		"born": "1770",
+		"died": "1827"
+	},
+	{
+		"title": "String Quartet No.1, Op.18 No.1",
+		"composer": "Ludwig van Beethoven",
+		"file": "StringQuartets/scores/Beethoven,_Ludwig_van/String_Quartet_No.1,_Op.18_No.1/sq8071278.mxl",
+		"corpus": "stringquartets",
+		"born": "1770",
+		"died": "1827"
+	},
+	{
+		"title": "String Quartet No.12, Op.127",
+		"composer": "Ludwig van Beethoven",
+		"file": "StringQuartets/scores/Beethoven,_Ludwig_van/String_Quartet_No.12,_Op.127/sq10527526.mxl",
+		"corpus": "stringquartets",
+		"born": "1770",
+		"died": "1827"
+	},
+	{
+		"title": "String Quartet No.13 in B♭ major, Op.130",
+		"composer": "Ludwig van Beethoven",
+		"file": "StringQuartets/scores/Beethoven,_Ludwig_van/String_Quartet_No.13_in_B♭_major,_Op.130/sq11539384.mxl",
+		"corpus": "stringquartets",
+		"born": "1770",
+		"died": "1827"
+	},
+	{
+		"title": "String Quartet No.14 in C♯ minor, Op.131",
+		"composer": "Ludwig van Beethoven",
+		"file": "StringQuartets/scores/Beethoven,_Ludwig_van/String_Quartet_No.14_in_C♯_minor,_Op.131/sq20090908.mxl",
+		"corpus": "stringquartets",
+		"born": "1770",
+		"died": "1827"
+	},
+	{
+		"title": "String Quartet No.16 in F major, Op.135",
+		"composer": "Ludwig van Beethoven",
+		"file": "StringQuartets/scores/Beethoven,_Ludwig_van/String_Quartet_No.16_in_F_major,_Op.135/sq12397213.mxl",
+		"corpus": "stringquartets",
+		"born": "1770",
+		"died": "1827"
+	},
+	{
+		"title": "String Quartet No.2, Op.18 No.2",
+		"composer": "Ludwig van Beethoven",
+		"file": "StringQuartets/scores/Beethoven,_Ludwig_van/String_Quartet_No.2,_Op.18_No.2/sq8853405.mxl",
+		"corpus": "stringquartets",
+		"born": "1770",
+		"died": "1827"
+	},
+	{
+		"title": "String Quartet No.3, Op.18 No.3",
+		"composer": "Ludwig van Beethoven",
+		"file": "StringQuartets/scores/Beethoven,_Ludwig_van/String_Quartet_No.3,_Op.18_No.3/sq8907120.mxl",
+		"corpus": "stringquartets",
+		"born": "1770",
+		"died": "1827"
+	},
+	{
+		"title": "String Quartet No.4, Op.18 No.4",
+		"composer": "Ludwig van Beethoven",
+		"file": "StringQuartets/scores/Beethoven,_Ludwig_van/String_Quartet_No.4,_Op.18_No.4/sq8913219.mxl",
+		"corpus": "stringquartets",
+		"born": "1770",
+		"died": "1827"
+	},
+	{
+		"title": "String Quartet No.5, Op.18 No.5",
+		"composer": "Ludwig van Beethoven",
+		"file": "StringQuartets/scores/Beethoven,_Ludwig_van/String_Quartet_No.5,_Op.18_No.5/sq9396439.mxl",
+		"corpus": "stringquartets",
+		"born": "1770",
+		"died": "1827"
+	},
+	{
+		"title": "String Quartet No.6, Op.18 No.6",
+		"composer": "Ludwig van Beethoven",
+		"file": "StringQuartets/scores/Beethoven,_Ludwig_van/String_Quartet_No.6,_Op.18_No.6/sq9719026.mxl",
+		"corpus": "stringquartets",
+		"born": "1770",
+		"died": "1827"
+	},
+	{
+		"title": "String Quartet No.9, Op.59 No.3",
+		"composer": "Ludwig van Beethoven",
+		"file": "StringQuartets/scores/Beethoven,_Ludwig_van/String_Quartet_No.9,_Op.59_No.3/sq7872392.mxl",
+		"corpus": "stringquartets",
+		"born": "1770",
+		"died": "1827"
+	},
+	{
+		"title": "String Quartet in A major, G.213 (Op.39)",
+		"composer": "Luigi Boccherini",
+		"file": "StringQuartets/scores/Boccherini,_Luigi/String_Quartet_in_A_major,_G.213_(Op.39)/sq8454356.mxl",
+		"corpus": "stringquartets",
+		"born": "1743",
+		"died": "1805"
+	},
+	{
+		"title": "String Quartet No.1",
+		"composer": "Luigi Cherubini",
+		"file": "StringQuartets/scores/Cherubini,_Luigi/String_Quartet_No.1/sq11164006.mxl",
+		"corpus": "stringquartets",
+		"born": "1760",
+		"died": "1842"
+	},
+	{
+		"title": "String Quartet No.1, Op.54 No.1",
+		"composer": "Max Reger",
+		"file": "StringQuartets/scores/Reger,_Max/String_Quartet_No.1,_Op.54_No.1/sq8940236.mxl",
+		"corpus": "stringquartets",
+		"born": "1873",
+		"died": "1916"
+	},
+	{
+		"title": "String Quartet No.2, Op.54 No.2",
+		"composer": "Max Reger",
+		"file": "StringQuartets/scores/Reger,_Max/String_Quartet_No.2,_Op.54_No.2/sq9811948.mxl",
+		"corpus": "stringquartets",
+		"born": "1873",
+		"died": "1916"
+	},
+	{
+		"title": "String Quartet No.3, Op.74",
+		"composer": "Max Reger",
+		"file": "StringQuartets/scores/Reger,_Max/String_Quartet_No.3,_Op.74/sq26401096.mxl",
+		"corpus": "stringquartets",
+		"born": "1873",
+		"died": "1916"
+	},
+	{
+		"title": "String Quartet No.4, Op.109",
+		"composer": "Max Reger",
+		"file": "StringQuartets/scores/Reger,_Max/String_Quartet_No.4,_Op.109/sq31320671.mxl",
+		"corpus": "stringquartets",
+		"born": "1873",
+		"died": "1916"
+	},
+	{
+		"title": "String Quartet No.5, Op.121",
+		"composer": "Max Reger",
+		"file": "StringQuartets/scores/Reger,_Max/String_Quartet_No.5,_Op.121/sq26406961.mxl",
+		"corpus": "stringquartets",
+		"born": "1873",
+		"died": "1916"
+	},
+	{
+		"title": "String Quartet",
+		"composer": "Mikhail Glinka",
+		"file": "StringQuartets/scores/Glinka,_Mikhail/String_Quartet/sq14720995.mxl",
+		"corpus": "stringquartets",
+		"born": "1804",
+		"died": "1857"
+	},
+	{
+		"title": "String Quartet No.1, Op.11",
+		"composer": "Pyotr Ilyich Tchaikovsky",
+		"file": "StringQuartets/scores/Tchaikovsky,_Pyotr_Ilyich/String_Quartet_No.1,_Op.11/sq11738245.mxl",
+		"corpus": "stringquartets",
+		"born": "1840",
+		"died": "1893"
+	},
+	{
+		"title": "String Quartet No.1, Op.41 No.1",
+		"composer": "Robert Schumann",
+		"file": "StringQuartets/scores/Schumann,_Robert/String_Quartet_No.1,_Op.41_No.1/sq9010547.mxl",
+		"corpus": "stringquartets",
+		"born": "1810",
+		"died": "1856"
+	},
+	{
+		"title": "String Quartet No.2, Op.41 No.2",
+		"composer": "Robert Schumann",
+		"file": "StringQuartets/scores/Schumann,_Robert/String_Quartet_No.2,_Op.41_No.2/sq9160476.mxl",
+		"corpus": "stringquartets",
+		"born": "1810",
+		"died": "1856"
+	},
+	{
+		"title": "String Quartet No.3, Op.41 No.3",
+		"composer": "Robert Schumann",
+		"file": "StringQuartets/scores/Schumann,_Robert/String_Quartet_No.3,_Op.41_No.3/sq9529900.mxl",
+		"corpus": "stringquartets",
+		"born": "1810",
+		"died": "1856"
+	},
+	{
+		"title": "String Quartet",
+		"composer": "Teresa Carreño",
+		"file": "StringQuartets/scores/Carreño,_Teresa/String_Quartet/sq7330550.mxl",
+		"corpus": "stringquartets",
+		"born": "1853",
+		"died": "1917"
+	},
+	{
+		"title": "String Quartet, Op.16 No.1",
+		"composer": "Théodore Gouvy",
+		"file": "StringQuartets/scores/Gouvy,_Théodore/String_Quartet,_Op.16_No.1/sq10406164.mxl",
+		"corpus": "stringquartets",
+		"born": "1819",
+		"died": "1898"
+	},
+	{
+		"title": "String Quartet in C major, K.170",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_in_C_major,_K.170/sq35524196.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.1 in G major, K.8073f",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.1_in_G_major,_K.8073f/sq15230467.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.14 in G major, K.387 (Op. 10, No. 1)",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.14_in_G_major,_K.387_(Op._10,_No._1)/sq7103818.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.15 in D minor, K.421417b (Op. 10, No. 2)",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.15_in_D_minor,_K.421417b_(Op._10,_No._2)/sq7294793.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.16 in E-flat major, K.428421b (Op. 10, No. 4)",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.16_in_E-flat_major,_K.428421b_(Op._10,_No._4)/sq7302710.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.17 in B-flat major, K.458 (Op. 10, No. 3)",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.17_in_B-flat_major,_K.458_(Op._10,_No._3)/sq7353137.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.18 in A major, K.464 (Op. 10, No. 5)",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.18_in_A_major,_K.464_(Op._10,_No._5)/sq7075297.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.18 in A major, K.464 (Op. 10, No. 5)",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.18_in_A_major,_K.464_(Op._10,_No._5)/sq7070781.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.18 in A major, K.464 (Op. 10, No. 5)",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.18_in_A_major,_K.464_(Op._10,_No._5)/sq7078259.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.18 in A major, K.464 (Op. 10, No. 5)",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.18_in_A_major,_K.464_(Op._10,_No._5)/sq7093885.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.19 in C major, K.465 (Op. 10, No. 6)",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.19_in_C_major,_K.465_(Op._10,_No._6)/sq7471661.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.2 in D major, K.155134a",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.2_in_D_major,_K.155134a/sq12113164.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.20 in D major, K.499",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.20_in_D_major,_K.499/sq15308401.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.21 in D major, K.575",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.21_in_D_major,_K.575/sq16138966.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.22 in B-flat major, K.589",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.22_in_B-flat_major,_K.589/sq15730717.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.23 in F major, K.590",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.23_in_F_major,_K.590/sq15624112.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.3 in G major, K.156 (K. 134b)",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.3_in_G_major,_K.156_(K._134b)/sq22643731.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.4 in C major, K.157",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.4_in_C_major,_K.157/sq9199617.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.5 in F major, K.158",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.5_in_F_major,_K.158/sq22923826.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.6 in B-flat major, K.159",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.6_in_B-flat_major,_K.159/sq23655934.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.7 in E-flat major, K.160159a",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.7_in_E-flat_major,_K.160159a/sq23739586.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.8 in F major, K.168",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.8_in_F_major,_K.168/sq31275512.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	},
+	{
+		"title": "String Quartet No.9 in A major, K.169",
+		"composer": "Wolfgang Amadeus Mozart",
+		"file": "StringQuartets/scores/Mozart,_Wolfgang_Amadeus/String_Quartet_No.9_in_A_major,_K.169/sq26846629.mxl",
+		"corpus": "stringquartets",
+		"born": "1756",
+		"died": "1791"
+	}
+]

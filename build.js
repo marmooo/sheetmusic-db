@@ -94,6 +94,11 @@ const jsonFiles = [
   // humdrum-chopin-first-editions（ショパン初版 512 曲）も同じツールの
   // --collection 指定で生成する（源に CDT が無いので 1810-1849 を代入）。
   "vendor/humdrum-chopin-first-editions.json",
+  // PublicDomainSongAnthology（UVA Dataverse のパブリックドメイン歌曲集、CC0）は
+  // tools/build_pdsa.ts が zip 内の MusicXML を .mxl に再パックし、その .mxl から
+  // MuseScore で作った .mid とこの索引を書く（生没年が無い作曲者は上流の
+  // CC0 宣言に従い索引に残る）。
+  "vendor/PublicDomainSongAnthology.json",
   "vendor/lilypond-songs.json",
   "vendor/music-abc.json",
   "vendor/tunebook-abc.json",

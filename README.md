@@ -23,6 +23,7 @@ git submodule update --init --recursive
 | `vendor/hauptstimme` | OpenScore Orchestra コーパス（交響曲・Mass など。配布元リポジトリ名のまま `vendor/hauptstimme`。**注釈を抜いた mxl ＋ midi を採用**） |
 | `vendor/humdrum-polish-scores` | ポーランドの図書館所蔵スコア（Humdrum **kern、約 8,900 曲、CC-BY-4.0。**mxl ＋ midi を採用**） |
 | `vendor/humdrum-chopin-first-editions` | ショパン作品の初版スコア（Humdrum **kern、512 曲、CC-BY-4.0。**mxl ＋ midi を採用**） |
+| `vendor/doi-10.18130-v3-c4rd06.zip` | Public Domain Song Anthology（UVA Dataverse、**CC0、348 曲の MusicXML**。submodule ではなく**手で置く配布 zip**（約 49MB、`.gitignore` 済み）。入手先と置き場所は README の PDSA 節参照。**mxl ＋ midi を採用**） |
 | `vendor/humlib` | Humdrum ツール集（`sic`＝sic 訂正の適用、`shed`＝spine 整形）。上流の makeMidi と同じ工程に必要 |
 | `vendor/humextra` | Humdrum ツール集（`hum2xml`＝**kern → MusicXML 変換に必須**） |
 | `vendor/verovio` | 記譜法レンダラ（`verovio`＝**kern → MIDI 変換に必須**。リソースも同梱） |
@@ -50,10 +51,13 @@ sh build.sh
    sic/shed/hum2xml/verovio をビルド →
    `tools/build_humdrum_polish.ts --collection <id>` →
    `docs/{mxl,mid}/<collection>/`）
-6. ABC 系の `.mxl` 生成（`tools/build_mxl.py`）
-7. JSON ツリー生成（`docs/mid/json`・`docs/mxl/json`）
-8. MIDI 由来の注釈（time / difficulty / bpm / instruments）
-9. 作曲者名の en/ja ローカライズ
+6. Public Domain Song Anthology（UVA Dataverse、CC0、348 曲）の
+   `.mxl`（zip 内の MusicXML を再パック）と `.mid`（MuseScore）生成
+   （`tools/build_pdsa.ts` → `docs/{mxl,mid}/PublicDomainSongAnthology/`）
+7. ABC 系の `.mxl` 生成（`tools/build_mxl.py`）
+8. JSON ツリー生成（`docs/mid/json`・`docs/mxl/json`）
+9. MIDI 由来の注釈（time / difficulty / bpm / instruments）
+10. 作曲者名の en/ja ローカライズ
 
 ### mutopia の `.mid` 生成について
 
@@ -373,6 +377,73 @@ sh build.sh
   ```
 - 作曲者名は 1 名（`Fryderyk Chopin`）で `composer.tsv` 登録済み。
 
+### PublicDomainSongAnthology（Public Domain Song Anthology）の取り込みについて
+
+- コレクション id は **`PublicDomainSongAnthology`**（`docs/{mxl,mid}/PublicDomainSongAnthology/`、
+  索引は `vendor/PublicDomainSongAnthology.json`）。配布元はバージニア大学の研究データ
+  リポジトリ Dataverse、
+  https://dataverse.lib.virginia.edu/dataset.xhtml?persistentId=doi:10.18130/V3/C4RD06
+  （**DOI: 10.18130/V3/C4RD06**）。中身は David Berger / Chuck Israels 編の歌曲集
+  *The Public Domain Song Anthology: With Modern and Traditional Harmonization*
+  （Aperio Press、書籍本体は doi:10.32881/book2）を 1 曲ずつ配布したもの。
+- **ライセンスは CC0-1.0**（Dataverse のメタデータに明記＝`license.rightsIdentifier`）。
+  原歌曲はすべて US でパブリックドメイン、この版に付いた現代のハーモナイズも著作者が
+  CC0 で放棄している。
+- **vendor/ に置くのは zip だけ**（submodule ではない）。https://doi.org/10.18130/V3/C4RD06
+  から `doi-10.18130-v3-c4rd06.zip`（約 49MB）を取得して `vendor/` に置く
+  （`.gitignore` 済み＝リポジトリには含めない）。`--zip <path>` / `PDSA_ZIP=<path>`
+  でも指定できる。zip が無い場合は警告してビルドは続く。
+- zip は 3 系統（PDF 349 / Sibelius `.sib` 351 / MusicXML `.xml` 348）と紹介 PDF を
+  含むが、**採用するのは MusicXML 348 曲だけ**。PDF はこのサイトの配布形式
+  （MIDI / MusicXML）に合わず、`.sib` は Sibelius 専用形式だから。
+- **mxl は MusicXML 本体を無改変で再パック**する（`mimetype` を非圧縮で先頭に置き、
+  `META-INF/container.xml` を付けるだけ＝Sibelius 19.5 直出しの MusicXML 3.0）。
+  さらに `<identification>` に `<rights>`（CC0 の権利表記）と `<source>`
+  （配布元 DOI）を注入する。`YELLOW ROSE OF TEXAS` だけ上流が `Copyright © ` という
+  壊れた `<rights>` を持つので除去して置き換える。
+- **mid は docs/mxl の実物 .mxl から MuseScore で生成**する（OpenScore 系と同じ工程）。
+  音の出ない MIDI は残さず索引にも載せない。mscore が無い環境では `.mxl` だけで
+  索引は作られる。
+- パスは `docs/{mxl,mid}/PublicDomainSongAnthology/<上流の basename>.mxl|.mid`。
+  上流のファイル名は **ALL CAPS で記号が `_` に置換**されたまま採用する
+  （例 `AFTER YOU_VE GONE.mxl` ＝ 原題 "AFTER YOU'VE GONE"。上流 PDF 側は元の記号の
+  ままなので対応は取れる）。曲名はファイル名ではなく索引の `title`
+  （MusicXML の `work-title`、改行は空白に畳む）で読む。
+- **creator は「作曲者/作詞者」の複合表記が大多数**（`Donaldson/Kahn` ＝ 作曲 Walter
+  Donaldson・作詞 Gus Kahn、`Wm. Steffe/Julia Ward Howe`、`Layton/Creamer` など）。
+  `tools/build_pdsa.ts` の `CREDITS` 表で **composer / lyricist / arranger に分離**する。
+  `Spiritual` / `American Folk Song` / `English Nursery Rhyme` などの無名系
+  （`Traditional/W.C. Handy` のように整理者だけ指定されている曲を含む）は composer を
+  `Traditional`（composer.tsv 登録済み ＝「民謡」）に寄せ、人名が残る場合は
+  lyricist / arranger に渡す。表に無い表記は「"/" の前＝作曲者・後ろ＝作詞者」の
+  既定規則に任せる。
+- 同一の creator 表記でも曲によって作曲者が違うことがある（`Von Tilzer` は Harry と
+  Albert の兄弟で、このコーパスには両方の曲がある）。そういう曲だけ `PER_FILE` で
+  上流ファイル名単位の指定にしている（該当 6 曲）。
+- **生没年は確認できる作曲者だけ**入れる（サイト共通の方針）。`build.js` の
+  `filterCopyright`（没年 1925 以降は除外）がそのまま効くので、Irving Berlin
+  （1989 没）・Eubie Blake（1983 没）・W. C. Handy（1958 没）・Gershwin（1937 没）・
+  Jerome Kern（1945 没）などの曲は索引から外れる（ファイルは `docs/` に残す ＝
+  lilypond-songs / OpenScore Orchestra と同じ扱い）。生没年の無い作曲者
+  （大半は姓だけの表記）は上流の CC0 宣言に従って索引に残る。
+  実測: **348 曲中 139 曲に生没年**があり、そのうち **83 曲が没年 1926 以降で
+  索引から外れる**。表示されるのは **265 曲**（.mid / .mxl とも全 348 曲が
+  `docs/` にあるのは変わらない）。
+- **mscore が拒否した曲は救済する**: `CAROL OF THE BELLS` だけ `<time-modification>`
+  が `actual 2 : normal 1`（実在しないタプレット）で MuseScore 4.7 が import に失敗する
+  （exit=40）。配布する `.mxl` は**無改変のまま**、MIDI 生成だけその 2 要素を外した
+  一時 mxl で再試行する（音価は `<duration>` で与えられているので再生時間は変わらない。
+  実測 51 秒・275 音）。救済できた行は `pdsa-rescued.log`（TSV・累積・コミット対象）に
+  「ファイル・対象・段階・理由」で記録する。救済も駄目なら .mid を残さず mxl-only に
+  する（実績 0 曲）。
+- 作曲者名は `composer.tsv` に **181 名を追加**してある（有名作曲者は日本語読み、
+  それ以外は `名前<TAB>名前`）。未登録だと localize.js が `composer` を消す。
+- 手元だけ実行する場合:
+  ```sh
+  deno run -A tools/build_pdsa.ts --no-midi --limit 10   # mxl と索引だけ（動作確認）
+  deno run -A tools/build_pdsa.ts --workers 3            # 全曲（348 曲・mscore で 1〜2 時間）
+  ```
+
 ## 必要環境
 
 - **deno** … メインツール一式（`tools/*.ts`・`build.js`・`annotation.js`・`localize.js`）
@@ -405,3 +476,7 @@ sh build.sh
   抜いた** mxl を配布する）
 - LilyPond 系 `mutopia` / `lilypond-songs` は **midi のみ採用（mxl 不採用）** —
   `ly-to-musicxml` 出力が楽譜アプリの品質基準を満たさないため（詳細は `MXL-STATUS.md`）
+- humdrum 系（`humdrum-polish-scores` / `humdrum-chopin-first-editions`）は
+  **mxl ＋ midi を採用**（変換ツールは `vendor/` 内にビルド）
+- `PublicDomainSongAnthology` は**上流の MusicXML をそのまま mxl に**して
+  **midi を MuseScore で生成**（変換を経ないため忠実度は上流そのもの）
