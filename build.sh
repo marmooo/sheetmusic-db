@@ -60,6 +60,16 @@ deno run -A tools/build_humdrum_polish.ts --collection humdrum-chopin-first-edit
 #     mscore が無い環境では .mxl だけ作られる。
 deno run -A tools/build_pdsa.ts --workers "${PDSA_WORKERS:-3}"
 
+# 1i. GregoBaseCorpus（GregoBase の gabc 楽譜 9,130 曲、CC0）: 自前の gabc
+#     パーサ（tools/gabc.ts）で MusicXML（senza-misura・4 線譜）と SMF を
+#     直接書き出し、docs/{mxl,mid}/gregobasecorpus/ と索引
+#     vendor/gregobasecorpus.json を作る。gregorio / mscore は不要。
+#     配布 zip は vendor/gregobasecorpus-v0.4.zip に手で置く（README.md 参照、
+#     無い場合は警告して継続）。冪等（生成済みはスキップ、--force で再生成）。
+#     音の出ない .mid は索引に載せない。検証は
+#     `deno run -A tools/build_gregobase.ts --verify`（gregorio と全曲突合）。
+deno run -A tools/build_gregobase.ts
+
 # 2. MusicXML (.mxl) for ABC-sourced works only (idempotent; failures are
 #    logged to mxl-failures.log and do not abort the build).
 #    LilyPond-sourced collections (mutopia, lilypond-songs) are MIDI-only:

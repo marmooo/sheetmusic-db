@@ -88,5 +88,13 @@
 		"maintainer": "David Berger & Chuck Israels",
 		"web": "https://doi.org/10.18130/V3/C4RD06",
 		"license": "CC0-1.0"
+	},
+	{
+		"id": "gregobasecorpus",
+		"name": "GregoBaseCorpus",
+		"status": "OPEN",
+		"maintainer": "Bas Cornelissen",
+		"web": "https://github.com/bacor/gregobasecorpus",
+		"license": "CC0-1.0"
 	}
 ]

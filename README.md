@@ -24,6 +24,7 @@ git submodule update --init --recursive
 | `vendor/humdrum-polish-scores` | ポーランドの図書館所蔵スコア（Humdrum **kern、約 8,900 曲、CC-BY-4.0。**mxl ＋ midi を採用**） |
 | `vendor/humdrum-chopin-first-editions` | ショパン作品の初版スコア（Humdrum **kern、512 曲、CC-BY-4.0。**mxl ＋ midi を採用**） |
 | `vendor/doi-10.18130-v3-c4rd06.zip` | Public Domain Song Anthology（UVA Dataverse、**CC0、348 曲の MusicXML**。submodule ではなく**手で置く配布 zip**（約 49MB、`.gitignore` 済み）。入手先と置き場所は README の PDSA 節参照。**mxl ＋ midi を採用**） |
+| `vendor/gregobasecorpus-v0.4.zip` | GregoBaseCorpus（GregoBase の gabc 楽譜 9,130 曲のアーカイブ、**CC0**。submodule ではなく**手で置く配布 zip**（約 32MB、`.gitignore` 済み）。入手先と置き場所は README の gregobasecorpus 節参照。**mxl ＋ midi を採用**） |
 | `vendor/humlib` | Humdrum ツール集（`sic`＝sic 訂正の適用、`shed`＝spine 整形）。上流の makeMidi と同じ工程に必要 |
 | `vendor/humextra` | Humdrum ツール集（`hum2xml`＝**kern → MusicXML 変換に必須**） |
 | `vendor/verovio` | 記譜法レンダラ（`verovio`＝**kern → MIDI 変換に必須**。リソースも同梱） |
@@ -54,10 +55,14 @@ sh build.sh
 6. Public Domain Song Anthology（UVA Dataverse、CC0、348 曲）の
    `.mxl`（zip 内の MusicXML を再パック）と `.mid`（MuseScore）生成
    （`tools/build_pdsa.ts` → `docs/{mxl,mid}/PublicDomainSongAnthology/`）
-7. ABC 系の `.mxl` 生成（`tools/build_mxl.py`）
-8. JSON ツリー生成（`docs/mid/json`・`docs/mxl/json`）
-9. MIDI 由来の注釈（time / difficulty / bpm / instruments）
-10. 作曲者名の en/ja ローカライズ
+7. GregoBaseCorpus（GregoBase の gabc 楽譜 9,130 曲、CC0）の
+   `.mxl` と `.mid` 生成（`tools/build_gregobase.ts` が自前の gabc パーサ
+   `tools/gabc.ts` で MusicXML／SMF を直接書き出し →
+   `docs/{mxl,mid}/gregobasecorpus/`）
+8. ABC 系の `.mxl` 生成（`tools/build_mxl.py`）
+9. JSON ツリー生成（`docs/mid/json`・`docs/mxl/json`）
+10. MIDI 由来の注釈（time / difficulty / bpm / instruments）
+11. 作曲者名の en/ja ローカライズ
 
 ### mutopia の `.mid` 生成について
 
@@ -442,6 +447,70 @@ sh build.sh
   ```sh
   deno run -A tools/build_pdsa.ts --no-midi --limit 10   # mxl と索引だけ（動作確認）
   deno run -A tools/build_pdsa.ts --workers 3            # 全曲（348 曲・mscore で 1〜2 時間）
+  ```
+
+### gregobasecorpus（GregoBaseCorpus）の取り込みについて
+
+- コレクション id は **`gregobasecorpus`**（`docs/{mxl,mid}/gregobasecorpus/`、
+  索引は `vendor/gregobasecorpus.json`）。配布元は GregoBase（グレゴリオ聖歌の
+  オープンデータベース）の Corpus プロジェクト、
+  https://github.com/bacor/gregobasecorpus （メンテナ Bas Cornelissen）。
+  中身は GregoBase から収録・校訂した **gabc 形式の chant 9,130 曲**（v0.4）。
+- **ライセンスは CC0-1.0**（各 gabc ファイルの `gabc-copyright` ヘッダと
+  リポジトリ宣言の両方に明記）。GregoBase 自体の譜面はすべてパブリックドメイン。
+- **vendor/ に置くのは zip だけ**（submodule ではない）。
+  https://github.com/bacor/gregobasecorpus/releases の v0.4 zip
+  （`gregobasecorpus-v0.4.zip`、約 32MB）を取得して `vendor/` に置く
+  （`.gitignore` 済み＝リポジトリには含めない）。`--zip <path>` /
+  `GREGOBASE_ZIP=<path>` でも指定できる。zip が無い場合は警告してビルドは続く。
+- **MusicXML と MIDI は自前の gabc パーサで直接書き出す**（`tools/gabc.ts` ＝
+  `tools/build_gregobase.ts` から利用）。gabc → MusicXML → MIDI という
+  MuseScore 経由の変換はせず、パーサが同一の音符列から
+  **MusicXML（`chantToMusicXml`）と SMF バイナリ（`chantToSmf`）を両方**生成する。
+  そのため mscore は不要で、全 9,130 曲が同一エンジンで処理される。
+- パーサの仕様は **gregorio 本家（v6）の lexer 実装に準拠**している
+  （`gabc-notes-determination.l` を参照）。要点:
+  - 字母 `a`〜`n`・`p`（`o` は oriscus 記号）＝譜表位置、大文字は
+    punctum inclinatum。クリスムは `[cf]b?[1-5]`、4 線譜の線位置は
+    `linePos() = 6 + 2*(line-1)`、c クリスム＝線上 C4・f クリスム＝線上 F3。
+    モードと終止音の対応（1/2→D3・3/4→E3・5/6→F3・7/8→G3）がコーパス統計と一致。
+  - フラットは位置ごとに持ち、ナチュラルまで有効。`cb`/`fb` クリスムは
+    初期キーに1フラット（B の位置）。
+  - 音価は「四分音符＝プンクトゥム、`.` モラ＝2 倍」だけを採用。`vv`/`vvv`
+    （ビビルガ/トリビルガ）と `ss`/`sss` は gregorio の dump と同じく
+    **同音高の音符を 2/3 個**として展開する。エピセーマ・クイルスマ・
+    リクエスチェンティアなどの字形記号は音価に影響しないので読み飛ばす。
+  - **検証**: `--verify` で全曲を `gregorio -F dump` と突合する（音高列・
+    区切り線列を 4 ワーカーで比較）。最新の実行では **ok=8946 / 音高不一致 3 /
+    区切り不一致 0**。音高不一致の 3 曲は `$...$` TeX 構文を gregorio 自身が
+    読み間違えるケース（ギローム括弧 `$\guillemotright$` を含む 01155・01215、
+    ダガー `$\dag$` を含む 08752。gabc として正しい側＝当方を採用）。
+    gregorio 側の構文エラーで突合不能なのは 181 曲（`m1` 未定義マクロ・
+    エンコード異常など。当方のパーサは警告付きで生成を続ける）。
+- **MusicXML の拍子は `senza-misura`（自由拍）**: 聖歌には拍子概念がなく、
+  gabc の区切り線（`,` `;` `:` `::`）は拍線ではなく句読点。**数値拍子
+  （`<time><beats>…`）を入れると verovio がクラッシュする**（最小 2 小節の
+  テストでも SIGFPE。verovio 6.4.0-dev 実測）ので、全曲 `<senza-misura/>`。
+  小節は divisio maior（`:`）と finalis（`::`）ごとに区切り、譜表は
+  `<staff-lines>4</staff-lines>`。verovio / MuseScore 4.7 の両方が 4 線譜を
+  正しく扱い、MuseScore でインポートしても直接生成した SMF と同一の MIDI に
+  なることを確認済み。区切り線の対応は minima＝`dotted`・minor＝`regular`・
+  major＝`light-light`・finalis＝`light-heavy`（verovio は `light` 非対応）。
+- MIDI は 120 BPM・Choir Aahs（program 52）・480 tpq の SMF。
+- パスは `docs/{mxl,mid}/gregobasecorpus/NNNNN.mid|.mxl`（NNNNN＝gabc の
+  `_gregobase_id` を 5 桁にゼロ埋め）。索引の `title` は gabc の `name`、
+  `source` は `_gregobase_url`（作品ページへのリンク）。**作曲者は持たない**
+  （GregoBase に作曲者情報が無いため `collections.json` にも `composer` を書かない。
+  無くても索引のエントリは消えず、`build.js` は composer を補うだけで、
+  `localize.js` も無いフィールドを触らない）。
+- **除外した 7 曲**（`gregobasecorpus-failures.log` に記録）:
+  本体が空の 6 曲（08025・04191・08490・09171・07685・08249）と、
+  ノート列の中に `|` が入った多声 1 曲（08265）。索引は 9,123 曲。
+- 手元だけ実行する場合:
+  ```sh
+  deno run -A tools/build_gregobase.ts --limit 10   # 動作確認
+  deno run -A tools/build_gregobase.ts              # 全曲（gregorio 不要・数分）
+  deno run -A tools/build_gregobase.ts --verify     # gregorio と全曲突合
   ```
 
 ## 必要環境

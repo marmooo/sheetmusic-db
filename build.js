@@ -99,6 +99,11 @@ const jsonFiles = [
   // MuseScore で作った .mid とこの索引を書く（生没年が無い作曲者は上流の
   // CC0 宣言に従い索引に残る）。
   "vendor/PublicDomainSongAnthology.json",
+  // gregobasecorpus（GregoBase の gabc 楽譜 9,130 曲、CC0）は
+  // tools/build_gregobase.ts が自前の gabc パーサ（tools/gabc.ts）で
+  // MusicXML と SMF を直接書き出し、この索引を書く
+  //（音の出ない .mid は載せない）。
+  "vendor/gregobasecorpus.json",
   "vendor/lilypond-songs.json",
   "vendor/music-abc.json",
   "vendor/tunebook-abc.json",
