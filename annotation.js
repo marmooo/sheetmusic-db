@@ -17,6 +17,7 @@ function processMidi(buffer) {
   const ppq = parsed.header.ticksPerBeat;
   let totalNotes = 0;
   let lastTick = 0;
+  let lastNoteOffTick = 0;
   let fallbackLastTick = 0;
   let currentBpm = 120;
   let firstBpm = 120;
@@ -80,6 +81,9 @@ function processMidi(buffer) {
       if (event.type === "endOfTrack") {
         trackEndTick = tick;
       }
+      if (event.type === "noteOff") {
+        lastNoteOffTick = Math.max(lastNoteOffTick, tick);
+      }
     }
     lastTick = Math.max(lastTick, trackEndTick);
   }
@@ -96,10 +100,11 @@ function processMidi(buffer) {
       }
     }
   }
-  const elapsed = lastTick - tempoTick;
-  const maxTime = tempoTime + elapsed / ppq * (60 / currentBpm);
+  const toSeconds = (tick) =>
+    tempoTime + (tick - tempoTick) / ppq * (60 / currentBpm);
+  const totalSeconds = toSeconds(lastNoteOffTick || lastTick);
   return {
-    totalSeconds: maxTime,
+    totalSeconds,
     noteCount: totalNotes,
     bpm: Math.ceil(firstBpm),
     instruments: Array.from(instruments).sort((a, b) => a - b).join(","),

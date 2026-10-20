@@ -450,7 +450,7 @@
 		"born": "1770",
 		"died": "1827",
 		"source": "IMSLP #515347",
-		"time": "6:45",
+		"time": "6:44",
 		"difficulty": 38,
 		"bpm": 264,
 		"instruments": "32,41,42,43,44,45,47,59"
@@ -486,7 +486,7 @@
 		"born": "1770",
 		"died": "1827",
 		"source": "IMSLP #13850",
-		"time": "5:33",
+		"time": "5:32",
 		"difficulty": 41,
 		"bpm": 348,
 		"instruments": "32,40,41,42,43,44,45,47"
@@ -498,7 +498,7 @@
 		"born": "1770",
 		"died": "1827",
 		"source": "IMSLP #13850",
-		"time": "8:52",
+		"time": "8:51",
 		"difficulty": 35,
 		"bpm": 152,
 		"instruments": "32,40,41,42,43,44,45,56"
@@ -618,7 +618,7 @@
 		"born": "1770",
 		"died": "1827",
 		"source": "IMSLP #516705",
-		"time": "11:08",
+		"time": "11:06",
 		"difficulty": 20,
 		"bpm": 75,
 		"instruments": "40,41,43,44,45"
@@ -654,7 +654,7 @@
 		"born": "1770",
 		"died": "1827",
 		"source": "IMSLP #516705",
-		"time": "8:48",
+		"time": "8:47",
 		"difficulty": 25,
 		"bpm": 90,
 		"instruments": "32,42,43,44,45,56,59"
@@ -762,7 +762,7 @@
 		"born": "1770",
 		"died": "1827",
 		"source": "https://musescore.com/openscore/scores/5733014",
-		"time": "12:26",
+		"time": "12:25",
 		"difficulty": 43,
 		"bpm": 89,
 		"instruments": "32,40,41,42,43,44,45"
@@ -774,7 +774,7 @@
 		"born": "1770",
 		"died": "1827",
 		"source": "http://musescore.com/user/13033246/scores/5733014",
-		"time": "10:54",
+		"time": "10:53",
 		"difficulty": 42,
 		"bpm": 348,
 		"instruments": "32,40,41,43,44,45,59"
@@ -798,7 +798,7 @@
 		"born": "1770",
 		"died": "1827",
 		"source": "https://musescore.com/openscore/scores/5733014",
-		"time": "23:57",
+		"time": "23:56",
 		"difficulty": 35,
 		"bpm": 199,
 		"instruments": "32,40,42,43,44,45,47,52"
@@ -882,7 +882,7 @@
 		"born": "1833",
 		"died": "1897",
 		"source": "IMSLP #317804",
-		"time": "14:45",
+		"time": "14:44",
 		"difficulty": 25,
 		"bpm": 144,
 		"instruments": "32,42,43,44,45,47,56,58"
@@ -1049,8 +1049,8 @@
 		"born": "1824",
 		"died": "1896",
 		"source": "IMSLP #562139",
-		"time": "6:03",
-		"difficulty": 39,
+		"time": "6:02",
+		"difficulty": 40,
 		"bpm": 264,
 		"instruments": "32,42,43,44,45,59"
 	},

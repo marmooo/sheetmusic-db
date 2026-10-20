@@ -20,9 +20,11 @@ vendor/.mxl-tmp/
 vendor/.mutopia-tmp/
 vendor/.humdrum-tmp/
 vendor/.pdsa-tmp/
+vendor/.gregobase-tmp/
 
 # 失敗ログ（ビルドのたびに書き換えられる）
 mxl-failures.log
 mutopia-midi-failures.log
 humdrum-failures*.log
+gregobasecorpus-failures.log*
 vendor/.humtools-build.log

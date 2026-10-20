@@ -706,7 +706,7 @@
 		"source": "https://doi.org/10.18130/V3/C4RD06",
 		"file": "PublicDomainSongAnthology/FRANKIE AND JOHNNY.mid",
 		"time": "0:24",
-		"difficulty": 5,
+		"difficulty": 6,
 		"bpm": 120,
 		"instruments": "0,73"
 	},
@@ -716,7 +716,7 @@
 		"source": "https://doi.org/10.18130/V3/C4RD06",
 		"file": "PublicDomainSongAnthology/FRERE JACQUES.mid",
 		"time": "0:16",
-		"difficulty": 8,
+		"difficulty": 9,
 		"bpm": 120,
 		"instruments": "0,73"
 	},
@@ -1319,7 +1319,7 @@
 		"source": "https://doi.org/10.18130/V3/C4RD06",
 		"file": "PublicDomainSongAnthology/JOSHUA FIT THE BATTLE OF JERICHO.mid",
 		"time": "0:32",
-		"difficulty": 5,
+		"difficulty": 6,
 		"bpm": 120,
 		"instruments": "0,73"
 	},
@@ -1440,7 +1440,7 @@
 		"source": "https://doi.org/10.18130/V3/C4RD06",
 		"file": "PublicDomainSongAnthology/LISTEN TO THE MOCKINGBIRD.mid",
 		"time": "0:16",
-		"difficulty": 5,
+		"difficulty": 6,
 		"bpm": 120,
 		"instruments": "0,73"
 	},

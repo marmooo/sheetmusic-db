@@ -159,8 +159,8 @@
 		"composer": "Stephen Foster",
 		"born": "1826",
 		"died": "1864",
-		"time": "0:18",
-		"difficulty": 8,
+		"time": "0:17",
+		"difficulty": 9,
 		"bpm": 160,
 		"instruments": "73"
 	},
@@ -213,7 +213,7 @@
 		"composer": "Stephen Foster",
 		"born": "1826",
 		"died": "1864",
-		"time": "0:52",
+		"time": "0:51",
 		"difficulty": 6,
 		"bpm": 111,
 		"instruments": "73"
@@ -387,7 +387,7 @@
 		"title": "Am I Not Fondly Thine Own",
 		"composer": "Traditional",
 		"country": "DE",
-		"time": "0:30",
+		"time": "0:29",
 		"difficulty": 5,
 		"bpm": 66,
 		"instruments": "73"
@@ -429,7 +429,7 @@
 		"composer": "Lady John Scott",
 		"born": "1810",
 		"died": "1900",
-		"time": "0:38",
+		"time": "0:37",
 		"difficulty": 6,
 		"bpm": 100,
 		"instruments": "73"
@@ -449,7 +449,7 @@
 		"file": "lilypond-songs/0044.mid",
 		"title": "Auld Lang Syne",
 		"composer": "Traditional",
-		"time": "0:21",
+		"time": "0:20",
 		"difficulty": 10,
 		"bpm": 91,
 		"instruments": "73"
@@ -530,7 +530,7 @@
 		"composer": "Julius Benedict",
 		"born": "1804",
 		"died": "1885",
-		"time": "0:30",
+		"time": "0:29",
 		"difficulty": 11,
 		"bpm": 60,
 		"instruments": "73"
@@ -610,7 +610,7 @@
 		"file": "lilypond-songs/0061.mid",
 		"title": "Could I a maiden find",
 		"composer": "Traditional",
-		"time": "0:24",
+		"time": "0:23",
 		"difficulty": 7,
 		"bpm": 120,
 		"instruments": "73"
@@ -673,7 +673,7 @@
 		"composer": "John P. Ordway",
 		"born": "1824",
 		"died": "1880",
-		"time": "1:03",
+		"time": "1:02",
 		"difficulty": 6,
 		"bpm": 91,
 		"instruments": "73"
@@ -683,7 +683,7 @@
 		"title": "Drink to Me Only With Thine Eyes",
 		"lyricist": "Ben Jonson (1572-1637)",
 		"date": "1616",
-		"time": "0:36",
+		"time": "0:35",
 		"difficulty": 7,
 		"bpm": 80,
 		"instruments": "73"
@@ -858,7 +858,7 @@
 		"composer": "Jeremiah E. Rankin (1828-1904), William G. Tomer (1833–1896)",
 		"born": "1828",
 		"died": "1904",
-		"time": "0:42",
+		"time": "0:41",
 		"difficulty": 6,
 		"bpm": 91,
 		"instruments": "73"
@@ -913,7 +913,7 @@
 		"composer": "Stephen Foster",
 		"born": "1826",
 		"died": "1864",
-		"time": "0:45",
+		"time": "0:44",
 		"difficulty": 7,
 		"bpm": 86,
 		"instruments": "73"
@@ -968,7 +968,7 @@
 		"composer": "Henry Bishop",
 		"born": "1786",
 		"died": "1855",
-		"time": "0:50",
+		"time": "0:49",
 		"difficulty": 5,
 		"bpm": 116,
 		"instruments": "73"
@@ -1086,7 +1086,7 @@
 		"composer": "John Sinclair",
 		"born": "1791",
 		"died": "1857",
-		"time": "0:51",
+		"time": "0:50",
 		"difficulty": 11,
 		"bpm": 141,
 		"instruments": "73"
@@ -1097,7 +1097,7 @@
 		"composer": "Michael William Balfe",
 		"born": "1808",
 		"died": "1870",
-		"time": "0:52",
+		"time": "0:51",
 		"difficulty": 7,
 		"bpm": 111,
 		"instruments": "73"
@@ -1108,7 +1108,7 @@
 		"composer": "Wolfgang Amadeus Mozart",
 		"born": "1756",
 		"died": "1791",
-		"time": "2:17",
+		"time": "2:15",
 		"difficulty": 7,
 		"bpm": 80,
 		"instruments": "73"
@@ -1141,7 +1141,7 @@
 		"composer": "Septimus Winner (1827–1902), Richard Milburn",
 		"born": "1827",
 		"died": "1902",
-		"time": "0:48",
+		"time": "0:47",
 		"difficulty": 9,
 		"bpm": 120,
 		"instruments": "73"
@@ -1173,7 +1173,7 @@
 		"composer": "Thomas Haynes Bayly",
 		"born": "1797",
 		"died": "1839",
-		"time": "0:42",
+		"time": "0:41",
 		"difficulty": 7,
 		"bpm": 91,
 		"instruments": "73"
@@ -1224,7 +1224,7 @@
 		"composer": "Henry Robinson Allen",
 		"born": "1809",
 		"died": "1876",
-		"time": "1:00",
+		"time": "0:58",
 		"difficulty": 5,
 		"bpm": 80,
 		"instruments": "73"
@@ -1340,7 +1340,7 @@
 		"composer": "Alfred Scott-Gatty",
 		"born": "1847",
 		"died": "1918",
-		"time": "1:59",
+		"time": "1:58",
 		"difficulty": 6,
 		"bpm": 127,
 		"instruments": "73"
@@ -1511,7 +1511,7 @@
 		"composer": "James Nares",
 		"born": "1715",
 		"died": "1783",
-		"time": "0:36",
+		"time": "0:35",
 		"difficulty": 6,
 		"bpm": 106,
 		"instruments": "73"
@@ -1520,7 +1520,7 @@
 		"file": "lilypond-songs/0153.mid",
 		"title": "Robin Adair",
 		"date": "17th",
-		"time": "0:24",
+		"time": "0:23",
 		"difficulty": 8,
 		"bpm": 120,
 		"instruments": "73"
@@ -1542,7 +1542,7 @@
 		"composer": "Thomas Arne",
 		"born": "1710",
 		"died": "1778",
-		"time": "0:48",
+		"time": "0:47",
 		"difficulty": 8,
 		"bpm": 181,
 		"instruments": "73"
@@ -1631,8 +1631,8 @@
 		"born": "1759",
 		"died": "1796",
 		"lyricist": "Robert Burns",
-		"time": "0:21",
-		"difficulty": 9,
+		"time": "0:20",
+		"difficulty": 10,
 		"bpm": 91,
 		"instruments": "73"
 	},
@@ -1760,7 +1760,7 @@
 		"composer": "Friedrich Heinrich Himmel",
 		"born": "1765",
 		"died": "1814",
-		"time": "0:58",
+		"time": "0:57",
 		"difficulty": 5,
 		"bpm": 91,
 		"instruments": "0,73"
@@ -1899,7 +1899,7 @@
 		"composer": "James Lynam Molloy",
 		"born": "1837",
 		"died": "1909",
-		"time": "0:52",
+		"time": "0:51",
 		"difficulty": 7,
 		"bpm": 111,
 		"instruments": "73"
@@ -1909,7 +1909,7 @@
 		"title": "The Lords of Creation",
 		"date": "1838",
 		"composer": "J.S.R.",
-		"time": "0:28",
+		"time": "0:27",
 		"difficulty": 12,
 		"bpm": 120,
 		"instruments": "73"
@@ -1920,7 +1920,7 @@
 		"composer": "Friedrich Silcher",
 		"born": "1789",
 		"died": "1860",
-		"time": "0:48",
+		"time": "0:47",
 		"difficulty": 6,
 		"bpm": 60,
 		"instruments": "73"
@@ -1929,7 +1929,7 @@
 		"file": "lilypond-songs/0193.mid",
 		"title": "The March of Prohibition",
 		"composer": "Jas. L. Orr",
-		"time": "0:52",
+		"time": "0:51",
 		"difficulty": 7,
 		"bpm": 111,
 		"instruments": "73"
@@ -1963,7 +1963,7 @@
 		"composer": "Stephen Foster",
 		"born": "1826",
 		"died": "1864",
-		"time": "0:52",
+		"time": "0:51",
 		"difficulty": 6,
 		"bpm": 111,
 		"instruments": "73"
@@ -2018,7 +2018,7 @@
 		"born": "1852",
 		"died": "1925",
 		"time": "1:03",
-		"difficulty": 6,
+		"difficulty": 7,
 		"bpm": 181,
 		"instruments": "73"
 	},
@@ -2132,7 +2132,7 @@
 		"composer": "Johann Rudolf Zumsteeg",
 		"born": "1760",
 		"died": "1802",
-		"time": "0:47",
+		"time": "0:46",
 		"difficulty": 6,
 		"bpm": 111,
 		"instruments": "73"

@@ -289,7 +289,7 @@
 		"corpus": "lieder",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:45",
+		"time": "3:42",
 		"difficulty": 6,
 		"bpm": 50,
 		"instruments": "0,68"
@@ -313,7 +313,7 @@
 		"corpus": "lieder",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:43",
+		"time": "3:42",
 		"difficulty": 8,
 		"bpm": 138,
 		"instruments": "0,68"
@@ -325,7 +325,7 @@
 		"corpus": "lieder",
 		"born": "1847",
 		"died": "1903",
-		"time": "4:06",
+		"time": "4:05",
 		"difficulty": 8,
 		"bpm": 114,
 		"instruments": "0,68"
@@ -337,7 +337,7 @@
 		"corpus": "lieder",
 		"born": "1847",
 		"died": "1903",
-		"time": "2:09",
+		"time": "2:08",
 		"difficulty": 5,
 		"bpm": 41,
 		"instruments": "0,68"
@@ -349,7 +349,7 @@
 		"corpus": "lieder",
 		"born": "1847",
 		"died": "1903",
-		"time": "2:36",
+		"time": "2:35",
 		"difficulty": 14,
 		"bpm": 92,
 		"instruments": "0,70"
@@ -362,7 +362,7 @@
 		"opus": "Contes divins",
 		"born": "1847",
 		"died": "1903",
-		"time": "4:10",
+		"time": "4:08",
 		"difficulty": 7,
 		"bpm": 92,
 		"instruments": "0,52,68"
@@ -375,7 +375,7 @@
 		"opus": "Contes divins",
 		"born": "1847",
 		"died": "1903",
-		"time": "2:32",
+		"time": "2:31",
 		"difficulty": 3,
 		"bpm": 92,
 		"instruments": "0,68"
@@ -388,7 +388,7 @@
 		"opus": "Contes divins",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:45",
+		"time": "3:44",
 		"difficulty": 7,
 		"bpm": 101,
 		"instruments": "0,68"
@@ -401,7 +401,7 @@
 		"opus": "Contes divins",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:11",
+		"time": "3:09",
 		"difficulty": 6,
 		"bpm": 92,
 		"instruments": "0,68"
@@ -414,7 +414,7 @@
 		"opus": "Contes divins",
 		"born": "1847",
 		"died": "1903",
-		"time": "5:30",
+		"time": "5:26",
 		"difficulty": 8,
 		"bpm": 59,
 		"instruments": "0,68"
@@ -427,7 +427,7 @@
 		"opus": "Contes divins",
 		"born": "1847",
 		"died": "1903",
-		"time": "1:46",
+		"time": "1:45",
 		"difficulty": 9,
 		"bpm": 98,
 		"instruments": "0,68"
@@ -440,7 +440,7 @@
 		"opus": "Les Heures",
 		"born": "1847",
 		"died": "1903",
-		"time": "4:47",
+		"time": "4:44",
 		"difficulty": 4,
 		"bpm": 44,
 		"instruments": "0,68"
@@ -479,7 +479,7 @@
 		"opus": "Les Heures",
 		"born": "1847",
 		"died": "1903",
-		"time": "2:34",
+		"time": "2:33",
 		"difficulty": 12,
 		"bpm": 120,
 		"instruments": "0,68"
@@ -492,7 +492,7 @@
 		"opus": "Les Sept Ivresses",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:03",
+		"time": "3:01",
 		"difficulty": 5,
 		"bpm": 53,
 		"instruments": "0,68"
@@ -505,7 +505,7 @@
 		"opus": "Les Sept Ivresses",
 		"born": "1847",
 		"died": "1903",
-		"time": "7:32",
+		"time": "7:27",
 		"difficulty": 11,
 		"bpm": 108,
 		"instruments": "0,68"
@@ -518,8 +518,8 @@
 		"opus": "Les Sept Ivresses",
 		"born": "1847",
 		"died": "1903",
-		"time": "2:47",
-		"difficulty": 10,
+		"time": "2:35",
+		"difficulty": 11,
 		"bpm": 120,
 		"instruments": "0,68"
 	},
@@ -531,7 +531,7 @@
 		"opus": "Les Sept Ivresses",
 		"born": "1847",
 		"died": "1903",
-		"time": "2:42",
+		"time": "2:40",
 		"difficulty": 8,
 		"bpm": 92,
 		"instruments": "0,68"
@@ -544,7 +544,7 @@
 		"opus": "Les Sept Ivresses",
 		"born": "1847",
 		"died": "1903",
-		"time": "2:58",
+		"time": "2:55",
 		"difficulty": 6,
 		"bpm": 73,
 		"instruments": "0,68"
@@ -571,7 +571,7 @@
 		"born": "1847",
 		"died": "1903",
 		"time": "2:38",
-		"difficulty": 20,
+		"difficulty": 21,
 		"bpm": 209,
 		"instruments": "0,68"
 	},
@@ -596,7 +596,7 @@
 		"opus": "Les Sérénades",
 		"born": "1847",
 		"died": "1903",
-		"time": "2:57",
+		"time": "2:54",
 		"difficulty": 4,
 		"bpm": 53,
 		"instruments": "0,68"
@@ -609,7 +609,7 @@
 		"opus": "Les Sérénades",
 		"born": "1847",
 		"died": "1903",
-		"time": "1:55",
+		"time": "1:54",
 		"difficulty": 9,
 		"bpm": 63,
 		"instruments": "0,68"
@@ -635,7 +635,7 @@
 		"opus": "Les Sérénades",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:07",
+		"time": "3:05",
 		"difficulty": 8,
 		"bpm": 59,
 		"instruments": "0,68"
@@ -648,7 +648,7 @@
 		"opus": "Mélodies",
 		"born": "1847",
 		"died": "1903",
-		"time": "2:45",
+		"time": "2:44",
 		"difficulty": 9,
 		"bpm": 127,
 		"instruments": "0,52"
@@ -661,7 +661,7 @@
 		"opus": "Mélodies",
 		"born": "1847",
 		"died": "1903",
-		"time": "4:12",
+		"time": "4:09",
 		"difficulty": 5,
 		"bpm": 50,
 		"instruments": "0,68"
@@ -674,7 +674,7 @@
 		"opus": "Mélodies",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:39",
+		"time": "3:38",
 		"difficulty": 7,
 		"bpm": 70,
 		"instruments": "0,68"
@@ -713,7 +713,7 @@
 		"opus": "Mélodies",
 		"born": "1847",
 		"died": "1903",
-		"time": "4:08",
+		"time": "4:05",
 		"difficulty": 5,
 		"bpm": 80,
 		"instruments": "0,68"
@@ -726,7 +726,7 @@
 		"opus": "Mélodies",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:41",
+		"time": "3:40",
 		"difficulty": 7,
 		"bpm": 92,
 		"instruments": "0,68"
@@ -739,7 +739,7 @@
 		"opus": "Mélodies",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:19",
+		"time": "3:18",
 		"difficulty": 13,
 		"bpm": 114,
 		"instruments": "0,68"
@@ -753,7 +753,7 @@
 		"born": "1847",
 		"died": "1903",
 		"time": "5:17",
-		"difficulty": 8,
+		"difficulty": 9,
 		"bpm": 66,
 		"instruments": "0,68"
 	},
@@ -778,7 +778,7 @@
 		"opus": "Mélodies",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:44",
+		"time": "3:41",
 		"difficulty": 3,
 		"bpm": 41,
 		"instruments": "0,68"
@@ -804,7 +804,7 @@
 		"opus": "Mélodies",
 		"born": "1847",
 		"died": "1903",
-		"time": "2:11",
+		"time": "2:09",
 		"difficulty": 10,
 		"bpm": 92,
 		"instruments": "0,68"
@@ -817,7 +817,7 @@
 		"opus": "Mélodies",
 		"born": "1847",
 		"died": "1903",
-		"time": "2:15",
+		"time": "2:13",
 		"difficulty": 12,
 		"bpm": 120,
 		"instruments": "0,68"
@@ -830,7 +830,7 @@
 		"opus": "Mélodies",
 		"born": "1847",
 		"died": "1903",
-		"time": "2:47",
+		"time": "2:45",
 		"difficulty": 7,
 		"bpm": 66,
 		"instruments": "0,68"
@@ -856,7 +856,7 @@
 		"opus": "Mélodies",
 		"born": "1847",
 		"died": "1903",
-		"time": "2:32",
+		"time": "2:30",
 		"difficulty": 5,
 		"bpm": 60,
 		"instruments": "0,68"
@@ -869,7 +869,7 @@
 		"opus": "Mélodies",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:03",
+		"time": "2:59",
 		"difficulty": 7,
 		"bpm": 43,
 		"instruments": "0,68"
@@ -882,7 +882,7 @@
 		"opus": "Mélodies",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:51",
+		"time": "3:46",
 		"difficulty": 2,
 		"bpm": 50,
 		"instruments": "0,68"
@@ -895,7 +895,7 @@
 		"opus": "Mélodies",
 		"born": "1847",
 		"died": "1903",
-		"time": "1:23",
+		"time": "1:22",
 		"difficulty": 17,
 		"bpm": 116,
 		"instruments": "0,68"
@@ -921,7 +921,7 @@
 		"opus": "Mélodies pour piano et chant",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:17",
+		"time": "3:16",
 		"difficulty": 9,
 		"bpm": 144,
 		"instruments": "0,68"
@@ -947,7 +947,7 @@
 		"opus": "Mélodies pour piano et chant",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:54",
+		"time": "3:52",
 		"difficulty": 10,
 		"bpm": 116,
 		"instruments": "0,68,69"
@@ -960,7 +960,7 @@
 		"opus": "Mélodies pour piano et chant",
 		"born": "1847",
 		"died": "1903",
-		"time": "1:39",
+		"time": "1:38",
 		"difficulty": 15,
 		"bpm": 90,
 		"instruments": "0,68"
@@ -973,7 +973,7 @@
 		"opus": "Mélodies pour piano et chant",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:59",
+		"time": "3:57",
 		"difficulty": 7,
 		"bpm": 88,
 		"instruments": "0,68"
@@ -999,7 +999,7 @@
 		"opus": "Mélodies pour piano et chant",
 		"born": "1847",
 		"died": "1903",
-		"time": "2:03",
+		"time": "2:02",
 		"difficulty": 13,
 		"bpm": 114,
 		"instruments": "0,68"
@@ -1012,7 +1012,7 @@
 		"opus": "Mélodies pour piano et chant",
 		"born": "1847",
 		"died": "1903",
-		"time": "4:18",
+		"time": "4:17",
 		"difficulty": 4,
 		"bpm": 50,
 		"instruments": "0,68"
@@ -1051,7 +1051,7 @@
 		"opus": "Mélodies pour piano et chant",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:23",
+		"time": "3:21",
 		"difficulty": 10,
 		"bpm": 120,
 		"instruments": "0,68"
@@ -1077,7 +1077,7 @@
 		"opus": "Mélodies pour piano et chant",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:26",
+		"time": "3:25",
 		"difficulty": 13,
 		"bpm": 144,
 		"instruments": "0,68"
@@ -1116,7 +1116,7 @@
 		"opus": "Mélodies pour piano et chant",
 		"born": "1847",
 		"died": "1903",
-		"time": "2:17",
+		"time": "2:14",
 		"difficulty": 6,
 		"bpm": 70,
 		"instruments": "0,68"
@@ -1129,7 +1129,7 @@
 		"opus": "Mélodies pour piano et chant",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:10",
+		"time": "3:06",
 		"difficulty": 8,
 		"bpm": 53,
 		"instruments": "0,68"
@@ -1142,7 +1142,7 @@
 		"opus": "Mélodies pour piano et chant",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:09",
+		"time": "3:08",
 		"difficulty": 8,
 		"bpm": 116,
 		"instruments": "0,68"
@@ -1155,7 +1155,7 @@
 		"opus": "Mélodies pour piano et chant",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:19",
+		"time": "3:17",
 		"difficulty": 15,
 		"bpm": 110,
 		"instruments": "0,68,70"
@@ -1168,7 +1168,7 @@
 		"opus": "Paysages d’amour",
 		"born": "1847",
 		"died": "1903",
-		"time": "2:29",
+		"time": "2:28",
 		"difficulty": 14,
 		"bpm": 199,
 		"instruments": "0,68"
@@ -1181,7 +1181,7 @@
 		"opus": "Paysages d’amour",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:10",
+		"time": "3:09",
 		"difficulty": 8,
 		"bpm": 120,
 		"instruments": "0,68"
@@ -1194,7 +1194,7 @@
 		"opus": "Paysages d’amour",
 		"born": "1847",
 		"died": "1903",
-		"time": "2:28",
+		"time": "2:26",
 		"difficulty": 9,
 		"bpm": 133,
 		"instruments": "0,68"
@@ -1207,7 +1207,7 @@
 		"opus": "Paysages d’amour",
 		"born": "1847",
 		"died": "1903",
-		"time": "3:35",
+		"time": "3:34",
 		"difficulty": 5,
 		"bpm": 50,
 		"instruments": "0,68"
@@ -1219,7 +1219,7 @@
 		"corpus": "lieder",
 		"born": "1818",
 		"died": "1893",
-		"time": "4:35",
+		"time": "4:34",
 		"difficulty": 8,
 		"bpm": 70,
 		"instruments": "0,68"
@@ -1322,7 +1322,7 @@
 		"opus": "A Cycle of Songs, Op.68",
 		"born": "1852",
 		"died": "1924",
-		"time": "3:09",
+		"time": "3:08",
 		"difficulty": 7,
 		"bpm": 80,
 		"instruments": "0,52"
@@ -1361,7 +1361,7 @@
 		"opus": "A Cycle of Songs, Op.68",
 		"born": "1852",
 		"died": "1924",
-		"time": "2:24",
+		"time": "2:22",
 		"difficulty": 14,
 		"bpm": 144,
 		"instruments": "0,52"
@@ -1426,8 +1426,8 @@
 		"opus": "A Cycle of Songs, Op.68",
 		"born": "1852",
 		"died": "1924",
-		"time": "1:11",
-		"difficulty": 12,
+		"time": "1:10",
+		"difficulty": 13,
 		"bpm": 160,
 		"instruments": "0,52"
 	},
@@ -1478,7 +1478,7 @@
 		"opus": "Songs of a Roving Celt, Op.157",
 		"born": "1852",
 		"died": "1924",
-		"time": "2:13",
+		"time": "2:11",
 		"difficulty": 10,
 		"bpm": 119,
 		"instruments": "0,68"
@@ -1569,7 +1569,7 @@
 		"opus": "Songs of the Fleet (Piano), Op.117",
 		"born": "1852",
 		"died": "1924",
-		"time": "3:01",
+		"time": "3:00",
 		"difficulty": 19,
 		"bpm": 168,
 		"instruments": "0,41,52"
@@ -1653,7 +1653,7 @@
 		"corpus": "lieder",
 		"born": "1819",
 		"died": "1896",
-		"time": "3:37",
+		"time": "3:35",
 		"difficulty": 11,
 		"bpm": 120,
 		"instruments": "0,68"
@@ -1860,8 +1860,8 @@
 		"corpus": "lieder",
 		"born": "1862",
 		"died": "1918",
-		"time": "1:08",
-		"difficulty": 17,
+		"time": "1:07",
+		"difficulty": 18,
 		"bpm": 95,
 		"instruments": "0,68"
 	},
@@ -1886,7 +1886,7 @@
 		"opus": "Ariettes Oubliées",
 		"born": "1862",
 		"died": "1918",
-		"time": "2:36",
+		"time": "2:35",
 		"difficulty": 4,
 		"bpm": 41,
 		"instruments": "0,68"
@@ -2042,7 +2042,7 @@
 		"opus": "Cinq Poëmes de Baudelaire",
 		"born": "1862",
 		"died": "1918",
-		"time": "5:13",
+		"time": "5:12",
 		"difficulty": 4,
 		"bpm": 46,
 		"instruments": "0,68"
@@ -2094,7 +2094,7 @@
 		"opus": "Trois Chansons de Bilitis",
 		"born": "1862",
 		"died": "1918",
-		"time": "1:41",
+		"time": "1:40",
 		"difficulty": 9,
 		"bpm": 65,
 		"instruments": "0,68"
@@ -2191,7 +2191,7 @@
 		"corpus": "lieder",
 		"born": "1828",
 		"died": "1907",
-		"time": "4:01",
+		"time": "4:00",
 		"difficulty": 8,
 		"bpm": 114,
 		"instruments": "0,68,73"
@@ -2230,7 +2230,7 @@
 		"opus": "Nouvelles mélodies",
 		"born": "1828",
 		"died": "1907",
-		"time": "4:56",
+		"time": "4:55",
 		"difficulty": 13,
 		"bpm": 119,
 		"instruments": "0,68"
@@ -2243,7 +2243,7 @@
 		"opus": "Nouvelles mélodies",
 		"born": "1828",
 		"died": "1907",
-		"time": "3:06",
+		"time": "3:05",
 		"difficulty": 9,
 		"bpm": 137,
 		"instruments": "0,68"
@@ -2594,7 +2594,7 @@
 		"opus": "Lieder",
 		"born": "1751",
 		"died": "1802",
-		"time": "0:30",
+		"time": "0:29",
 		"difficulty": 7,
 		"bpm": 92,
 		"instruments": "0,68"
@@ -3045,7 +3045,7 @@
 		"opus": "Ludions",
 		"born": "1866",
 		"died": "1925",
-		"time": "0:48",
+		"time": "0:47",
 		"difficulty": 10,
 		"bpm": 100,
 		"instruments": "0,68"
@@ -3565,7 +3565,7 @@
 		"opus": "Lieder, Op.10",
 		"born": "1805",
 		"died": "1847",
-		"time": "2:09",
+		"time": "2:08",
 		"difficulty": 13,
 		"bpm": 181,
 		"instruments": "0,68"
@@ -3643,7 +3643,7 @@
 		"opus": "Lieder, Op.7",
 		"born": "1805",
 		"died": "1847",
-		"time": "1:25",
+		"time": "1:24",
 		"difficulty": 16,
 		"bpm": 80,
 		"instruments": "0,68"
@@ -3760,7 +3760,7 @@
 		"opus": "Songs",
 		"born": "1805",
 		"died": "1847",
-		"time": "1:23",
+		"time": "1:22",
 		"difficulty": 11,
 		"bpm": 116,
 		"instruments": "0,68"
@@ -3837,7 +3837,7 @@
 		"opus": "Duets, Op.63",
 		"born": "1809",
 		"died": "1847",
-		"time": "2:00",
+		"time": "1:59",
 		"difficulty": 16,
 		"bpm": 144,
 		"instruments": "0,68"
@@ -3876,7 +3876,7 @@
 		"opus": "Gesänge, Op.86",
 		"born": "1809",
 		"died": "1847",
-		"time": "1:47",
+		"time": "1:46",
 		"difficulty": 10,
 		"bpm": 113,
 		"instruments": "0,68"
@@ -3889,7 +3889,7 @@
 		"opus": "Gesänge, Op.86",
 		"born": "1809",
 		"died": "1847",
-		"time": "1:47",
+		"time": "1:46",
 		"difficulty": 10,
 		"bpm": 113,
 		"instruments": "0,68"
@@ -3953,7 +3953,7 @@
 		"corpus": "lieder",
 		"born": "1843",
 		"died": "1922",
-		"time": "2:14",
+		"time": "2:13",
 		"difficulty": 14,
 		"bpm": 120,
 		"instruments": "0,68"
@@ -4038,7 +4038,7 @@
 		"corpus": "lieder",
 		"born": "1797",
 		"died": "1828",
-		"time": "2:30",
+		"time": "2:29",
 		"difficulty": 16,
 		"bpm": 120,
 		"instruments": "0,68"
@@ -4602,7 +4602,7 @@
 		"opus": "Op.52",
 		"born": "1797",
 		"died": "1828",
-		"time": "2:40",
+		"time": "2:39",
 		"difficulty": 11,
 		"bpm": 120,
 		"instruments": "0,68"
@@ -4823,7 +4823,7 @@
 		"opus": "Schwanengesang, D.957",
 		"born": "1797",
 		"died": "1828",
-		"time": "2:34",
+		"time": "2:33",
 		"difficulty": 6,
 		"bpm": 60,
 		"instruments": "0,68"
@@ -5264,7 +5264,7 @@
 		"corpus": "lieder",
 		"born": "1845",
 		"died": "1924",
-		"time": "2:07",
+		"time": "2:06",
 		"difficulty": 6,
 		"bpm": 60,
 		"instruments": "0,73"
@@ -5290,7 +5290,7 @@
 		"opus": "Cinq Mélodies, Op.58",
 		"born": "1845",
 		"died": "1924",
-		"time": "2:37",
+		"time": "2:36",
 		"difficulty": 9,
 		"bpm": 60,
 		"instruments": "0,68"
@@ -5303,7 +5303,7 @@
 		"opus": "Cinq Mélodies, Op.58",
 		"born": "1845",
 		"died": "1924",
-		"time": "2:57",
+		"time": "2:56",
 		"difficulty": 5,
 		"bpm": 63,
 		"instruments": "0,68"
@@ -5316,7 +5316,7 @@
 		"opus": "Cinq Mélodies, Op.58",
 		"born": "1845",
 		"died": "1924",
-		"time": "1:36",
+		"time": "1:35",
 		"difficulty": 10,
 		"bpm": 70,
 		"instruments": "0,68"
@@ -5329,7 +5329,7 @@
 		"opus": "Cinq Mélodies, Op.58",
 		"born": "1845",
 		"died": "1924",
-		"time": "1:51",
+		"time": "1:50",
 		"difficulty": 9,
 		"bpm": 84,
 		"instruments": "0,68"
@@ -5560,7 +5560,7 @@
 		"opus": "Bredon Hill and Other Songs",
 		"born": "1885",
 		"died": "1916",
-		"time": "4:38",
+		"time": "4:37",
 		"difficulty": 6,
 		"bpm": 93,
 		"instruments": "0,68"
@@ -5586,7 +5586,7 @@
 		"opus": "Bredon Hill and Other Songs",
 		"born": "1885",
 		"died": "1916",
-		"time": "2:28",
+		"time": "2:25",
 		"difficulty": 6,
 		"bpm": 73,
 		"instruments": "0,68"
@@ -5638,7 +5638,7 @@
 		"opus": "Songs from A Shropshire Lad",
 		"born": "1885",
 		"died": "1916",
-		"time": "2:18",
+		"time": "2:17",
 		"difficulty": 4,
 		"bpm": 92,
 		"instruments": "0,68"
@@ -5716,7 +5716,7 @@
 		"opus": "Feuilles d’album",
 		"born": "1838",
 		"died": "1875",
-		"time": "4:04",
+		"time": "4:03",
 		"difficulty": 9,
 		"bpm": 113,
 		"instruments": "0,68"
@@ -5755,7 +5755,7 @@
 		"opus": "Feuilles d’album",
 		"born": "1838",
 		"died": "1875",
-		"time": "5:01",
+		"time": "4:59",
 		"difficulty": 7,
 		"bpm": 50,
 		"instruments": "0,68"
@@ -5924,7 +5924,7 @@
 		"opus": "Mélodies, Op.21",
 		"born": "1838",
 		"died": "1875",
-		"time": "3:45",
+		"time": "3:44",
 		"difficulty": 11,
 		"bpm": 228,
 		"instruments": "0,68"
@@ -5937,7 +5937,7 @@
 		"opus": "Mélodies, Op.21",
 		"born": "1838",
 		"died": "1875",
-		"time": "5:02",
+		"time": "5:01",
 		"difficulty": 9,
 		"bpm": 73,
 		"instruments": "0,68"
@@ -5989,7 +5989,7 @@
 		"opus": "Mélodies, Op.21",
 		"born": "1838",
 		"died": "1875",
-		"time": "3:03",
+		"time": "3:02",
 		"difficulty": 4,
 		"bpm": 78,
 		"instruments": "0,68"
@@ -6184,7 +6184,7 @@
 		"opus": "Lieder eines fahrenden Gesellen",
 		"born": "1860",
 		"died": "1911",
-		"time": "2:24",
+		"time": "2:23",
 		"difficulty": 8,
 		"bpm": 120,
 		"instruments": "0,68"
@@ -6221,7 +6221,7 @@
 		"opus": "Les nuits d’été, Op.7",
 		"born": "1803",
 		"died": "1869",
-		"time": "4:33",
+		"time": "4:31",
 		"difficulty": 3,
 		"bpm": 44,
 		"instruments": "0,68"
@@ -6234,7 +6234,7 @@
 		"opus": "Les nuits d’été, Op.7",
 		"born": "1803",
 		"died": "1869",
-		"time": "6:22",
+		"time": "6:20",
 		"difficulty": 7,
 		"bpm": 48,
 		"instruments": "0,73"
@@ -6528,7 +6528,7 @@
 		"born": "1848",
 		"died": "1918",
 		"time": "2:16",
-		"difficulty": 6,
+		"difficulty": 7,
 		"bpm": 90,
 		"instruments": "0,68"
 	},
@@ -6670,7 +6670,7 @@
 		"opus": "Eichendorff-Lieder",
 		"born": "1860",
 		"died": "1903",
-		"time": "2:26",
+		"time": "2:25",
 		"difficulty": 10,
 		"bpm": 56,
 		"instruments": "0,68"
@@ -6992,7 +6992,7 @@
 		"opus": "Gedichte, Op.8",
 		"born": "1810",
 		"died": "1858",
-		"time": "4:20",
+		"time": "4:17",
 		"difficulty": 41,
 		"bpm": 61,
 		"instruments": "0,68"
@@ -7044,7 +7044,7 @@
 		"opus": "Lieder, Op.10",
 		"born": "1810",
 		"died": "1858",
-		"time": "1:07",
+		"time": "1:06",
 		"difficulty": 5,
 		"bpm": 60,
 		"instruments": "0,68"
@@ -7330,7 +7330,7 @@
 		"opus": "Lieder, Op.6",
 		"born": "1810",
 		"died": "1858",
-		"time": "2:25",
+		"time": "2:24",
 		"difficulty": 10,
 		"bpm": 108,
 		"instruments": "0,68"
@@ -7512,7 +7512,7 @@
 		"opus": "Gesänge, Op.46",
 		"born": "1833",
 		"died": "1897",
-		"time": "2:05",
+		"time": "2:04",
 		"difficulty": 8,
 		"bpm": 119,
 		"instruments": "0,68"
@@ -7681,7 +7681,7 @@
 		"opus": "Lieder und Gesänge, Op.32",
 		"born": "1833",
 		"died": "1897",
-		"time": "1:19",
+		"time": "1:18",
 		"difficulty": 10,
 		"bpm": 101,
 		"instruments": "0,68"
@@ -7850,7 +7850,7 @@
 		"opus": "Lieder und Gesänge, Op.57",
 		"born": "1833",
 		"died": "1897",
-		"time": "3:38",
+		"time": "3:37",
 		"difficulty": 7,
 		"bpm": 56,
 		"instruments": "0,68"
@@ -8084,7 +8084,7 @@
 		"opus": "Lieder und Gesänge, Op.59",
 		"born": "1833",
 		"died": "1897",
-		"time": "3:56",
+		"time": "3:55",
 		"difficulty": 9,
 		"bpm": 160,
 		"instruments": "0,68"
@@ -8604,7 +8604,7 @@
 		"opus": "Serious Songs, Op.121",
 		"born": "1833",
 		"died": "1897",
-		"time": "2:31",
+		"time": "2:30",
 		"difficulty": 6,
 		"bpm": 92,
 		"instruments": "0,70"
@@ -8617,7 +8617,7 @@
 		"opus": "Serious Songs, Op.121",
 		"born": "1833",
 		"died": "1897",
-		"time": "3:02",
+		"time": "3:01",
 		"difficulty": 5,
 		"bpm": 90,
 		"instruments": "0,70"
@@ -8656,7 +8656,7 @@
 		"opus": "Songs, Op.3",
 		"born": "1833",
 		"died": "1897",
-		"time": "1:27",
+		"time": "1:26",
 		"difficulty": 6,
 		"bpm": 101,
 		"instruments": "0,68"
@@ -8760,7 +8760,7 @@
 		"opus": "Songs, Op.43",
 		"born": "1833",
 		"died": "1897",
-		"time": "4:32",
+		"time": "4:31",
 		"difficulty": 7,
 		"bpm": 95,
 		"instruments": "0,68"
@@ -9276,7 +9276,7 @@
 		"opus": "Lieder, Op.10",
 		"born": "1815",
 		"died": "1880",
-		"time": "1:39",
+		"time": "1:37",
 		"difficulty": 14,
 		"bpm": 120,
 		"instruments": "0,68"
@@ -9328,7 +9328,7 @@
 		"opus": "Lieder, Op.12",
 		"born": "1815",
 		"died": "1880",
-		"time": "2:34",
+		"time": "2:33",
 		"difficulty": 17,
 		"bpm": 140,
 		"instruments": "0,68"
@@ -9471,7 +9471,7 @@
 		"opus": "Lieder, Op.23",
 		"born": "1815",
 		"died": "1880",
-		"time": "3:50",
+		"time": "3:48",
 		"difficulty": 17,
 		"bpm": 116,
 		"instruments": "0,68"
@@ -9549,7 +9549,7 @@
 		"opus": "Lieder, Op.25",
 		"born": "1815",
 		"died": "1880",
-		"time": "2:21",
+		"time": "2:20",
 		"difficulty": 14,
 		"bpm": 110,
 		"instruments": "0,68"
@@ -9769,7 +9769,7 @@
 		"opus": "Poème pastoral",
 		"born": "1842",
 		"died": "1912",
-		"time": "2:42",
+		"time": "2:39",
 		"difficulty": 10,
 		"bpm": 138,
 		"instruments": "0,68"
@@ -9870,8 +9870,8 @@
 		"opus": "Clairières dans le ciel",
 		"born": "1893",
 		"died": "1918",
-		"time": "1:29",
-		"difficulty": 7,
+		"time": "1:28",
+		"difficulty": 8,
 		"bpm": 60,
 		"instruments": "0,68"
 	},
@@ -9948,7 +9948,7 @@
 		"opus": "Clairières dans le ciel",
 		"born": "1893",
 		"died": "1918",
-		"time": "1:27",
+		"time": "1:26",
 		"difficulty": 5,
 		"bpm": 50,
 		"instruments": "0,68"
@@ -9974,8 +9974,8 @@
 		"opus": "Clairières dans le ciel",
 		"born": "1893",
 		"died": "1918",
-		"time": "1:12",
-		"difficulty": 9,
+		"time": "1:10",
+		"difficulty": 10,
 		"bpm": 77,
 		"instruments": "0,68"
 	},
@@ -10155,7 +10155,7 @@
 		"opus": "Songs of a “Flapper”",
 		"born": "1862",
 		"died": "1918",
-		"time": "2:11",
+		"time": "2:10",
 		"difficulty": 4,
 		"bpm": 84,
 		"instruments": "0,68"
@@ -10324,7 +10324,7 @@
 		"opus": "Songs of Love and Spring",
 		"born": "1862",
 		"died": "1918",
-		"time": "2:13",
+		"time": "2:12",
 		"difficulty": 14,
 		"bpm": 119,
 		"instruments": "0,68,70"
@@ -10447,7 +10447,7 @@
 		"corpus": "lieder",
 		"born": "1830",
 		"died": "1911",
-		"time": "2:35",
+		"time": "2:34",
 		"difficulty": 8,
 		"bpm": 114,
 		"instruments": "0,68"
@@ -10495,7 +10495,7 @@
 		"corpus": "lieder",
 		"born": "1804",
 		"died": "1875",
-		"time": "1:15",
+		"time": "1:14",
 		"difficulty": 6,
 		"bpm": 116,
 		"instruments": "24,68"
@@ -10794,7 +10794,7 @@
 		"opus": "Gesänge",
 		"born": "1779",
 		"died": "1826",
-		"time": "0:49",
+		"time": "0:48",
 		"difficulty": 8,
 		"bpm": 90,
 		"instruments": "0,68"
@@ -10885,7 +10885,7 @@
 		"opus": "Gesänge, Op.3",
 		"born": "1779",
 		"died": "1826",
-		"time": "1:03",
+		"time": "1:01",
 		"difficulty": 6,
 		"bpm": 80,
 		"instruments": "0,68"
@@ -11041,7 +11041,7 @@
 		"opus": "Lieder von Novalis, Op.4",
 		"born": "1779",
 		"died": "1826",
-		"time": "0:16",
+		"time": "0:15",
 		"difficulty": 6,
 		"bpm": 120,
 		"instruments": "0,68"
@@ -11794,7 +11794,7 @@
 		"opus": "Mélodies et une havanaise",
 		"born": "1821",
 		"died": "1910",
-		"time": "1:38",
+		"time": "1:36",
 		"difficulty": 6,
 		"bpm": 92,
 		"instruments": "0,68"
@@ -11975,7 +11975,7 @@
 		"opus": "An Bertha, Op.15",
 		"born": "1824",
 		"died": "1874",
-		"time": "2:00",
+		"time": "1:59",
 		"difficulty": 6,
 		"bpm": 60,
 		"instruments": "0,68"
@@ -12079,7 +12079,7 @@
 		"opus": "Lieder, Op.1",
 		"born": "1824",
 		"died": "1874",
-		"time": "1:29",
+		"time": "1:27",
 		"difficulty": 6,
 		"bpm": 65,
 		"instruments": "0,68"
@@ -12469,8 +12469,8 @@
 		"opus": "Gesänge, Op.1",
 		"born": "1815",
 		"died": "1892",
-		"time": "1:18",
-		"difficulty": 5,
+		"time": "1:17",
+		"difficulty": 6,
 		"bpm": 65,
 		"instruments": "0,68"
 	},
@@ -12495,7 +12495,7 @@
 		"opus": "Gesänge, Op.1",
 		"born": "1815",
 		"died": "1892",
-		"time": "0:58",
+		"time": "0:57",
 		"difficulty": 14,
 		"bpm": 101,
 		"instruments": "0,68"
@@ -12534,7 +12534,7 @@
 		"opus": "Gesänge, Op.1",
 		"born": "1815",
 		"died": "1892",
-		"time": "2:14",
+		"time": "2:13",
 		"difficulty": 11,
 		"bpm": 120,
 		"instruments": "0,68"
@@ -13015,7 +13015,7 @@
 		"opus": "Lieder, Op.25",
 		"born": "1815",
 		"died": "1892",
-		"time": "0:49",
+		"time": "0:48",
 		"difficulty": 8,
 		"bpm": 120,
 		"instruments": "0,68"
@@ -13431,7 +13431,7 @@
 		"opus": "Lieder und Gesänge, Op.127",
 		"born": "1810",
 		"died": "1856",
-		"time": "2:19",
+		"time": "2:18",
 		"difficulty": 12,
 		"bpm": 120,
 		"instruments": "0,68"
@@ -13769,7 +13769,7 @@
 		"opus": "Myrthen, Op.25",
 		"born": "1810",
 		"died": "1856",
-		"time": "1:08",
+		"time": "1:07",
 		"difficulty": 13,
 		"bpm": 120,
 		"instruments": "0,68"
@@ -14263,7 +14263,7 @@
 		"corpus": "lieder",
 		"born": "1710",
 		"died": "1778",
-		"time": "5:52",
+		"time": "5:51",
 		"difficulty": 12,
 		"bpm": 90,
 		"instruments": "0,52"
@@ -14275,7 +14275,7 @@
 		"corpus": "lieder",
 		"born": "1710",
 		"died": "1778",
-		"time": "1:36",
+		"time": "1:35",
 		"difficulty": 2,
 		"bpm": 240,
 		"instruments": "52"
@@ -14299,7 +14299,7 @@
 		"corpus": "lieder",
 		"born": "1710",
 		"died": "1778",
-		"time": "2:08",
+		"time": "2:07",
 		"difficulty": 2,
 		"bpm": 120,
 		"instruments": "52"
@@ -14311,7 +14311,7 @@
 		"corpus": "lieder",
 		"born": "1710",
 		"died": "1778",
-		"time": "5:42",
+		"time": "5:41",
 		"difficulty": 4,
 		"bpm": 80,
 		"instruments": "6,52"

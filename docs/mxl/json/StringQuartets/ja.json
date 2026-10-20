@@ -30,7 +30,7 @@
 		"corpus": "stringquartets",
 		"born": "1853",
 		"died": "1894",
-		"time": "11:12",
+		"time": "11:11",
 		"difficulty": 8,
 		"bpm": 60,
 		"instruments": "40,41,42"
@@ -186,7 +186,7 @@
 		"corpus": "stringquartets",
 		"born": "1841",
 		"died": "1904",
-		"time": "29:31",
+		"time": "29:30",
 		"difficulty": 10,
 		"bpm": 108,
 		"instruments": "40,41,42"
@@ -198,7 +198,7 @@
 		"corpus": "stringquartets",
 		"born": "1841",
 		"died": "1904",
-		"time": "32:05",
+		"time": "32:03",
 		"difficulty": 13,
 		"bpm": 144,
 		"instruments": "40,41,42"
@@ -258,7 +258,7 @@
 		"corpus": "stringquartets",
 		"born": "1824",
 		"died": "1884",
-		"time": "22:30",
+		"time": "22:29",
 		"difficulty": 14,
 		"bpm": 160,
 		"instruments": "40,41,42"
@@ -1422,7 +1422,7 @@
 		"corpus": "stringquartets",
 		"born": "1770",
 		"died": "1827",
-		"time": "14:44",
+		"time": "14:43",
 		"difficulty": 17,
 		"bpm": 144,
 		"instruments": "40,41,42"
@@ -1446,7 +1446,7 @@
 		"corpus": "stringquartets",
 		"born": "1770",
 		"died": "1827",
-		"time": "32:56",
+		"time": "32:55",
 		"difficulty": 12,
 		"bpm": 64,
 		"instruments": "40,41,42"
@@ -1458,7 +1458,7 @@
 		"corpus": "stringquartets",
 		"born": "1770",
 		"died": "1827",
-		"time": "30:34",
+		"time": "30:33",
 		"difficulty": 14,
 		"bpm": 71,
 		"instruments": "40,41,42"
@@ -1470,7 +1470,7 @@
 		"corpus": "stringquartets",
 		"born": "1770",
 		"died": "1827",
-		"time": "40:18",
+		"time": "40:16",
 		"difficulty": 9,
 		"bpm": 71,
 		"instruments": "40,41,42"
@@ -1482,7 +1482,7 @@
 		"corpus": "stringquartets",
 		"born": "1770",
 		"died": "1827",
-		"time": "27:36",
+		"time": "27:35",
 		"difficulty": 9,
 		"bpm": 116,
 		"instruments": "40,41,42"
@@ -1494,7 +1494,7 @@
 		"corpus": "stringquartets",
 		"born": "1770",
 		"died": "1827",
-		"time": "19:18",
+		"time": "19:17",
 		"difficulty": 12,
 		"bpm": 120,
 		"instruments": "40,41,42"
@@ -1506,7 +1506,7 @@
 		"corpus": "stringquartets",
 		"born": "1770",
 		"died": "1827",
-		"time": "27:15",
+		"time": "27:14",
 		"difficulty": 9,
 		"bpm": 144,
 		"instruments": "40,41,42"
@@ -1518,7 +1518,7 @@
 		"corpus": "stringquartets",
 		"born": "1770",
 		"died": "1827",
-		"time": "31:15",
+		"time": "31:12",
 		"difficulty": 9,
 		"bpm": 108,
 		"instruments": "40,41,42"
@@ -1830,7 +1830,7 @@
 		"corpus": "stringquartets",
 		"born": "1756",
 		"died": "1791",
-		"time": "12:25",
+		"time": "12:24",
 		"difficulty": 7,
 		"bpm": 48,
 		"instruments": "40,41,42"
