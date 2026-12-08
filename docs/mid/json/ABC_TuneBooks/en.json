@@ -1793,6 +1793,15 @@
 		"instruments": "0"
 	},
 	{
+		"id": "ABC_TuneBooks/HammondVWML.abc:X:532181",
+		"source": "HAM-05-32-18.abc",
+		"file": "ABC_TuneBooks/0181.mid",
+		"time": "3:41",
+		"difficulty": 0,
+		"bpm": 120,
+		"instruments": "0"
+	},
+	{
 		"id": "ABC_TuneBooks/HammondVWML.abc:X:53219",
 		"source": "HAM-05-32-19.abc",
 		"file": "ABC_TuneBooks/0182.mid",

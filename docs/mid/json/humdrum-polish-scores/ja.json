@@ -19240,6 +19240,19 @@
 		"instruments": "52"
 	},
 	{
+		"title": "Il Primo libro de madrigali spirituali a cinque voci (17). Se s’acquettasse",
+		"composer": "ルカ・マレンツィオ",
+		"born": "1553",
+		"died": "1599",
+		"source": "https://polish.musicsources.pl/pl/lokalizacje/galeria/klocki-introligatorskie/655",
+		"date": "1588",
+		"file": "humdrum-polish-scores/pl-gd/pl-gd--ee-1638--005-017_marenzio-luca--il-primo-libro-de-madrigali-spirituali-a-cinque-voci-se-s-acquettasse.mid",
+		"time": "25:45",
+		"difficulty": 0,
+		"bpm": 120,
+		"instruments": "52"
+	},
+	{
 		"title": "Il Primo libro de madrigali spirituali a cinque voci (18). Ma las’io sento",
 		"composer": "ルカ・マレンツィオ",
 		"born": "1553",
@@ -29217,6 +29230,19 @@
 		"instruments": "52"
 	},
 	{
+		"title": "Benedictus (5)",
+		"composer": "バルトウォミェイ・ペンキェル",
+		"born": "1633",
+		"died": "1670",
+		"source": "https://polish.musicsources.pl/pl/lokalizacje/galeria/rekopisy/5828",
+		"date": "1661",
+		"file": "humdrum-polish-scores/pl-kk/pl-kk--kk-i-2--051-005_pekiel-bartlomiej--missa-brevis-benedictus.mid",
+		"time": "25:48",
+		"difficulty": 0,
+		"bpm": 120,
+		"instruments": "52"
+	},
+	{
 		"title": "Agnus Dei (6)",
 		"composer": "バルトウォミェイ・ペンキェル",
 		"born": "1633",
@@ -35229,6 +35255,16 @@
 		"file": "humdrum-polish-scores/pl-kk/pl-kk--kk-i-382--016_schopf--sanctus.mid",
 		"time": "1:32",
 		"difficulty": 6,
+		"bpm": 120,
+		"instruments": "52"
+	},
+	{
+		"title": "Pater noster",
+		"composer": "Anonymous",
+		"source": "https://polish.musicsources.pl/pl/lokalizacje/galeria/rekopisy/5994",
+		"file": "humdrum-polish-scores/pl-kk/pl-kk--kk-i-382--017_anonim--pater-noster.mid",
+		"time": "20:23",
+		"difficulty": 0,
 		"bpm": 120,
 		"instruments": "52"
 	},
@@ -46445,6 +46481,30 @@
 		"instruments": "52"
 	},
 	{
+		"title": "Regina terrae Regina caeli",
+		"composer": "ヤツェク・ルジツキ",
+		"born": "1635",
+		"died": "1703",
+		"source": "https://polish.musicsources.pl/pl/lokalizacje/galeria/rekopisy/6141",
+		"file": "humdrum-polish-scores/pl-kk/pl-kk--kk-i-8--005_rozycki-jacek--regina-terrae-regina-caeli.mid",
+		"time": "15:26",
+		"difficulty": 0,
+		"bpm": 120,
+		"instruments": "52"
+	},
+	{
+		"title": "Regi nitentis",
+		"composer": "ヤツェク・ルジツキ",
+		"born": "1635",
+		"died": "1703",
+		"source": "https://polish.musicsources.pl/pl/lokalizacje/galeria/rekopisy/6141",
+		"file": "humdrum-polish-scores/pl-kk/pl-kk--kk-i-8--006_rozycki-jacek--regi-nitentis.mid",
+		"time": "27:54",
+		"difficulty": 0,
+		"bpm": 120,
+		"instruments": "52"
+	},
+	{
 		"title": "Salve mundi Domina",
 		"composer": "Anonymous",
 		"source": "https://polish.musicsources.pl/pl/lokalizacje/galeria/rekopisy/6141",
@@ -47667,6 +47727,18 @@
 		"difficulty": 18,
 		"bpm": 120,
 		"instruments": "2"
+	},
+	{
+		"title": "Kyrie (1)",
+		"composer": "ヨゼフ・ステファニ",
+		"born": "1800",
+		"died": "1876",
+		"source": "https://polish.musicsources.pl/pl/lokalizacje/galeria/rekopisy/460/4",
+		"file": "humdrum-polish-scores/pl-kozmzk/pl-kozmzk--mzk-m-26--001-001_stefani-jozef--msza-swieta-kyrie.mid",
+		"time": "28:27",
+		"difficulty": 0,
+		"bpm": 203,
+		"instruments": "19"
 	},
 	{
 		"title": "Gloria (2)",
@@ -49284,6 +49356,16 @@
 		"file": "humdrum-polish-scores/pl-sa/pl-sa--101-a-iii-1--001-001_anonim--litania-kyrie.mid",
 		"time": "8:40",
 		"difficulty": 2,
+		"bpm": 120,
+		"instruments": "19"
+	},
+	{
+		"title": "Sancta Trinitas (2)",
+		"composer": "Anonymous",
+		"source": "https://bc.bdsandomierz.pl/dlibra/publication/1457/edition/1425/content",
+		"file": "humdrum-polish-scores/pl-sa/pl-sa--101-a-iii-1--001-002_anonim--litania-sancta-trinitas.mid",
+		"time": "15:33",
+		"difficulty": 0,
 		"bpm": 120,
 		"instruments": "19"
 	},
@@ -56318,6 +56400,18 @@
 		"file": "humdrum-polish-scores/pl-sa/pl-sa--400-a-viii-40--005-003_pugnani-gaetano--trio-in-a-allegro.mid",
 		"time": "1:34",
 		"difficulty": 11,
+		"bpm": 120,
+		"instruments": "40"
+	},
+	{
+		"title": "Largo (1)",
+		"composer": "ガエターノ・プニャーニ",
+		"born": "1731",
+		"died": "1798",
+		"source": "https://bc.bdsandomierz.pl/dlibra/publication/1703/edition/1671/content",
+		"file": "humdrum-polish-scores/pl-sa/pl-sa--400-a-viii-40--006-001_pugnani-gaetano--trio-in-c-largo.mid",
+		"time": "25:11",
+		"difficulty": 0,
 		"bpm": 120,
 		"instruments": "40"
 	},
@@ -67958,6 +68052,18 @@
 		"time": "5:42",
 		"difficulty": 9,
 		"bpm": 128,
+		"instruments": "42"
+	},
+	{
+		"title": "Andante (2)",
+		"composer": "Feliks Janiewicz",
+		"born": "1762",
+		"died": "1848",
+		"source": "https://polona2.pl/item/six-trios-pour-deux-violons-basse,MTAxMDA3MzY2/0/#item",
+		"file": "humdrum-polish-scores/pl-wn/pl-wn--mus-iii-601--006-002_janiewicz-feliks--vie-trio-andante.mid",
+		"time": "21:00",
+		"difficulty": 0,
+		"bpm": 133,
 		"instruments": "42"
 	},
 	{
@@ -91879,6 +91985,19 @@
 		"instruments": "0"
 	},
 	{
+		"title": "Kołysanka",
+		"composer": "スタニスワフ・モニウシュコ",
+		"born": "1819",
+		"died": "1872",
+		"source": "https://polish.musicsources.pl/pl/lokalizacje/galeria/rekopisy/8819/1",
+		"date": "1872",
+		"file": "humdrum-polish-scores/pl-wtm/pl-wtm--r-427-m_moniuszko-stanislaw--kolysanka.mid",
+		"time": "16:07",
+		"difficulty": 0,
+		"bpm": 120,
+		"instruments": "0"
+	},
+	{
 		"title": "Duet do opery Flis",
 		"composer": "スタニスワフ・モニウシュコ",
 		"born": "1819",
@@ -94906,6 +95025,45 @@
 		"difficulty": 12,
 		"bpm": 117,
 		"instruments": "19"
+	},
+	{
+		"title": "Dixit Dominus (1)",
+		"composer": "ヨゼフ・ヴワディスワフ・クログルスキ",
+		"born": "1815",
+		"died": "1842",
+		"source": "https://polish.musicsources.pl/pl/lokalizacje/galeria/rekopisy/9240/10",
+		"date": "1836",
+		"file": "humdrum-polish-scores/pl-wtm/pl-wtm--r-996-2--001-001_krogulski-jozef-wladyslaw--nieszpory-dixit-dominus.mid",
+		"time": "2:38",
+		"difficulty": 0,
+		"bpm": 89,
+		"instruments": "56"
+	},
+	{
+		"title": "Magnificat (2)",
+		"composer": "ヨゼフ・ヴワディスワフ・クログルスキ",
+		"born": "1815",
+		"died": "1842",
+		"source": "https://polish.musicsources.pl/pl/lokalizacje/galeria/rekopisy/9240/10",
+		"date": "1836",
+		"file": "humdrum-polish-scores/pl-wtm/pl-wtm--r-996-2--001-002_krogulski-jozef-wladyslaw--nieszpory-magnificat.mid",
+		"time": "4:04",
+		"difficulty": 0,
+		"bpm": 89,
+		"instruments": "56"
+	},
+	{
+		"title": "Salve Regina (3)",
+		"composer": "ヨゼフ・ヴワディスワフ・クログルスキ",
+		"born": "1815",
+		"died": "1842",
+		"source": "https://polish.musicsources.pl/pl/lokalizacje/galeria/rekopisy/9240/10",
+		"date": "1836",
+		"file": "humdrum-polish-scores/pl-wtm/pl-wtm--r-996-2--001-003_krogulski-jozef-wladyslaw--nieszpory-salve-regina.mid",
+		"time": "2:52",
+		"difficulty": 0,
+		"bpm": 117,
+		"instruments": "56"
 	},
 	{
 		"title": "Hymn żałobny",

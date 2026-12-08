@@ -115,6 +115,10 @@ function annotateDir(dir) {
   const midPath = `docs/mid/json/${dir}/list.json`;
   const json = Deno.readTextFileSync(midPath);
   const db = JSON.parse(json);
+  // 保持可否は difficulty (ノート数/秒を四捨五入) では決めない。四捨五入で 0
+  // になるほどテンポの遅い曲 (0.5 ノート/秒未満のアンビエント等) まで丸ごと消え
+  // てしまうため、ノートが実在するか (ノートあり & 長さあり) で判定する。
+  const keep = [];
   for (const info of db) {
     const midiFile = "docs/mid/" + info.file;
     console.log(midiFile);
@@ -126,8 +130,9 @@ function annotateDir(dir) {
       : 0;
     info.bpm = result.bpm;
     info.instruments = result.instruments;
+    keep.push(result.noteCount > 0 && result.totalSeconds > 0);
   }
-  const filtered = db.filter((info) => info.difficulty > 0);
+  const filtered = db.filter((_, i) => keep[i]);
   Deno.writeTextFileSync(midPath, JSON.stringify(filtered, null, "\t"));
 
   // Mirror the MIDI-derived annotations into the parallel MXL tree.
